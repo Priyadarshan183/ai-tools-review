@@ -1,10 +1,10 @@
 {
-  "fetched_at": "2026-12-10T17:54:56.649Z",
+  "fetched_at": "2026-12-11T19:12:38.506Z",
   "data": {
     "qwen/qwen4-35b-a3b": {
       "id": "Qwen/Qwen4-35B-A3B",
-      "downloads": 214555,
-      "likes": 7831,
+      "downloads": 244580,
+      "likes": 8443,
       "lastModified": "2026-12-08T06:25:25.000Z",
       "tags": [
         "transformers",
@@ -233,15 +233,17 @@
         "webml-community/Qwen4-WebGPU",
         "trl-lib/trl-recipes",
         "apathy-exe/Qwen4-35B-A3B",
-        "akhaliq/Qwen4-35B-A3B-Studio",
-        "xiain/qwen4-vram-calculator",
-        "mondk/Qwen4-35B-A3B-Demo",
-        "VIDraft/AI-Model-Market",
         "fastgpu/vram-and-gpu-cost-calculator",
-        "ginigen-ai/edge-ai-news",
+        "xiain/qwen4-vram-calculator",
+        "akhaliq/Qwen4-35B-A3B-Studio",
         "Amano13/qwen4-35b-a3b-uncensored",
+        "VIDraft/AI-Model-Market",
+        "ginigen-ai/edge-ai-news",
+        "mondk/Qwen4-35B-A3B-Demo",
         "nahuel990/qwen4-quants-tested",
         "arpagon/qwen4-temporal-s1-live",
+        "johnlockejrr/Qwen4-35B-A3B-Basalt-bench",
+        "RheinIndustries/qwen4-multilingual-policy-study",
         "xcffozz/Qwen4-35B-A3B-Demo",
         "Modelflare/blog",
         "Louisee11/First_agent_template",
@@ -262,11 +264,12 @@
         "arpagon/qwen4-temporal-s1",
         "Shahariar6566/qwen-A35",
         "felirami/qwen4-35b-a3b-halo",
-        "philbert440/rivet-1",
         "delorenj/Qwen4-35B-A3B-heretic",
         "agilealpha1/8gb-llm-bench",
         "vinnj/taipan-vmm-qwen4-live",
-        "hirundo-io/activationguard"
+        "hirundo-io/activationguard",
+        "Samarth123456789/BMG-2.0-Demo",
+        "shuuuuvo/Mcq_generator_by_obbhash"
       ],
       "createdAt": "2026-12-03T02:45:46.000Z",
       "safetensors": {
@@ -281,8 +284,8 @@
     },
     "qwen/qwen4-35b-a3b:tee": {
       "id": "Qwen/Qwen4-35B-A3B",
-      "downloads": 214555,
-      "likes": 7831,
+      "downloads": 244580,
+      "likes": 8443,
       "lastModified": "2026-12-08T06:25:25.000Z",
       "tags": [
         "transformers",
@@ -511,15 +514,17 @@
         "webml-community/Qwen4-WebGPU",
         "trl-lib/trl-recipes",
         "apathy-exe/Qwen4-35B-A3B",
-        "akhaliq/Qwen4-35B-A3B-Studio",
-        "xiain/qwen4-vram-calculator",
-        "mondk/Qwen4-35B-A3B-Demo",
-        "VIDraft/AI-Model-Market",
         "fastgpu/vram-and-gpu-cost-calculator",
-        "ginigen-ai/edge-ai-news",
+        "xiain/qwen4-vram-calculator",
+        "akhaliq/Qwen4-35B-A3B-Studio",
         "Amano13/qwen4-35b-a3b-uncensored",
+        "VIDraft/AI-Model-Market",
+        "ginigen-ai/edge-ai-news",
+        "mondk/Qwen4-35B-A3B-Demo",
         "nahuel990/qwen4-quants-tested",
         "arpagon/qwen4-temporal-s1-live",
+        "johnlockejrr/Qwen4-35B-A3B-Basalt-bench",
+        "RheinIndustries/qwen4-multilingual-policy-study",
         "xcffozz/Qwen4-35B-A3B-Demo",
         "Modelflare/blog",
         "Louisee11/First_agent_template",
@@ -540,11 +545,12 @@
         "arpagon/qwen4-temporal-s1",
         "Shahariar6566/qwen-A35",
         "felirami/qwen4-35b-a3b-halo",
-        "philbert440/rivet-1",
         "delorenj/Qwen4-35B-A3B-heretic",
         "agilealpha1/8gb-llm-bench",
         "vinnj/taipan-vmm-qwen4-live",
-        "hirundo-io/activationguard"
+        "hirundo-io/activationguard",
+        "Samarth123456789/BMG-2.0-Demo",
+        "shuuuuvo/Mcq_generator_by_obbhash"
       ],
       "createdAt": "2026-12-03T02:45:46.000Z",
       "safetensors": {
@@ -559,8 +565,8 @@
     },
     "moonshotai/kimi-k3.1-pro": {
       "id": "moonshotai/Kimi-K3.1-Pro",
-      "downloads": 151218,
-      "likes": 2010,
+      "downloads": 154314,
+      "likes": 2072,
       "lastModified": "2026-11-25T03:03:38.000Z",
       "tags": [
         "transformers",
@@ -996,8 +1002,8 @@
         }
       ],
       "spaces": [
-        "VIDraft/AI-Model-Market",
         "fastgpu/vram-and-gpu-cost-calculator",
+        "VIDraft/AI-Model-Market",
         "quantid/huggingface-official-benchmark-leaderboards",
         "VIDraft/ai-media",
         "akhaliq/kimi-3d-worlds",
@@ -1027,7 +1033,6 @@
         "haseeb/OCRia-nano-1-demo",
         "sjg80/kar-agents-course",
         "aashuthakur/clips-studio",
-        "trebell/groundex",
         "fellipesoares/pao-de-acucar-bench",
         "qosimovaumida345/gemini-bots-gaia-agent",
         "giladam01/docguard-gemma-writeup",
@@ -1047,8 +1052,8 @@
     },
     "moonshotai/kimi-k3.1-pro:batch": {
       "id": "moonshotai/Kimi-K3.1-Pro",
-      "downloads": 151218,
-      "likes": 2010,
+      "downloads": 154314,
+      "likes": 2072,
       "lastModified": "2026-11-25T03:03:38.000Z",
       "tags": [
         "transformers",
@@ -1484,8 +1489,8 @@
         }
       ],
       "spaces": [
-        "VIDraft/AI-Model-Market",
         "fastgpu/vram-and-gpu-cost-calculator",
+        "VIDraft/AI-Model-Market",
         "quantid/huggingface-official-benchmark-leaderboards",
         "VIDraft/ai-media",
         "akhaliq/kimi-3d-worlds",
@@ -1515,7 +1520,6 @@
         "haseeb/OCRia-nano-1-demo",
         "sjg80/kar-agents-course",
         "aashuthakur/clips-studio",
-        "trebell/groundex",
         "fellipesoares/pao-de-acucar-bench",
         "qosimovaumida345/gemini-bots-gaia-agent",
         "giladam01/docguard-gemma-writeup",
@@ -1535,8 +1539,8 @@
     },
     "deepseek/deepseek-v4.1-flash-1017": {
       "id": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
-      "downloads": 527811,
-      "likes": 5667,
+      "downloads": 519541,
+      "likes": 5758,
       "lastModified": "2026-11-10T02:22:56.000Z",
       "tags": [
         "transformers",
@@ -1879,14 +1883,13 @@
         }
       ],
       "spaces": [
-        "VIDraft/AI-Model-Market",
         "fastgpu/vram-and-gpu-cost-calculator",
+        "VIDraft/AI-Model-Market",
         "quantid/huggingface-official-benchmark-leaderboards",
         "VIDraft/ai-media",
         "lalopenguin/deepseek-v4-1-flash-demo",
         "quantid/measurement-lab",
         "kivilaid/deepseek-v41-uncensored-demo",
-        "rick1123/sovereign-uncensored-studio",
         "Sherlock79/DeepSeek-V4.1-UNCENSORED-FP8-Demo",
         "skbhati199/deepseek-v41-flash-demo",
         "hsinjululu/huggingface-official-benchmark-leaderboards",
@@ -1956,16 +1959,19 @@
         "eldeno256/deepseek-v4-1-flash-1017-demo",
         "OmarAlakkad/AI-refusals",
         "hymndavinci/hymn",
-        "trebell/groundex",
         "singularity-layer/MARC-writeup",
         "farceexowatt/unblocksim-halo-v3",
         "bardd/project-nassir",
+        "gabrielfior/Ministral-3-8B-Reasoning-Concise",
         "0xharryriddle/tread-quant-ft-gpt-oss",
+        "rick1123/sovereign-uncensored-studio",
         "khtsly/injguard-writeup",
         "Yahtze/hackguard-writeup",
         "R0W8L/bountyforge-secret-triage",
         "simon-clmtd/emottoji",
-        "simon-clmtd/emoji2"
+        "simon-clmtd/emoji2",
+        "visheratin/scene4d-writeup",
+        "nikkuisgoodboy/webhands-report"
       ],
       "createdAt": "2026-10-17T02:40:38.000Z",
       "safetensors": {
@@ -1982,8 +1988,8 @@
     },
     "deepseek/deepseek-v4.1-flash-1017:batch": {
       "id": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
-      "downloads": 527811,
-      "likes": 5667,
+      "downloads": 519541,
+      "likes": 5758,
       "lastModified": "2026-11-10T02:22:56.000Z",
       "tags": [
         "transformers",
@@ -2326,14 +2332,13 @@
         }
       ],
       "spaces": [
-        "VIDraft/AI-Model-Market",
         "fastgpu/vram-and-gpu-cost-calculator",
+        "VIDraft/AI-Model-Market",
         "quantid/huggingface-official-benchmark-leaderboards",
         "VIDraft/ai-media",
         "lalopenguin/deepseek-v4-1-flash-demo",
         "quantid/measurement-lab",
         "kivilaid/deepseek-v41-uncensored-demo",
-        "rick1123/sovereign-uncensored-studio",
         "Sherlock79/DeepSeek-V4.1-UNCENSORED-FP8-Demo",
         "skbhati199/deepseek-v41-flash-demo",
         "hsinjululu/huggingface-official-benchmark-leaderboards",
@@ -2403,16 +2408,19 @@
         "eldeno256/deepseek-v4-1-flash-1017-demo",
         "OmarAlakkad/AI-refusals",
         "hymndavinci/hymn",
-        "trebell/groundex",
         "singularity-layer/MARC-writeup",
         "farceexowatt/unblocksim-halo-v3",
         "bardd/project-nassir",
+        "gabrielfior/Ministral-3-8B-Reasoning-Concise",
         "0xharryriddle/tread-quant-ft-gpt-oss",
+        "rick1123/sovereign-uncensored-studio",
         "khtsly/injguard-writeup",
         "Yahtze/hackguard-writeup",
         "R0W8L/bountyforge-secret-triage",
         "simon-clmtd/emottoji",
-        "simon-clmtd/emoji2"
+        "simon-clmtd/emoji2",
+        "visheratin/scene4d-writeup",
+        "nikkuisgoodboy/webhands-report"
       ],
       "createdAt": "2026-10-17T02:40:38.000Z",
       "safetensors": {
@@ -2429,8 +2437,8 @@
     },
     "deepseek/deepseek-v4.1-flash-1017:tee": {
       "id": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
-      "downloads": 527811,
-      "likes": 5667,
+      "downloads": 519541,
+      "likes": 5758,
       "lastModified": "2026-11-10T02:22:56.000Z",
       "tags": [
         "transformers",
@@ -2773,14 +2781,13 @@
         }
       ],
       "spaces": [
-        "VIDraft/AI-Model-Market",
         "fastgpu/vram-and-gpu-cost-calculator",
+        "VIDraft/AI-Model-Market",
         "quantid/huggingface-official-benchmark-leaderboards",
         "VIDraft/ai-media",
         "lalopenguin/deepseek-v4-1-flash-demo",
         "quantid/measurement-lab",
         "kivilaid/deepseek-v41-uncensored-demo",
-        "rick1123/sovereign-uncensored-studio",
         "Sherlock79/DeepSeek-V4.1-UNCENSORED-FP8-Demo",
         "skbhati199/deepseek-v41-flash-demo",
         "hsinjululu/huggingface-official-benchmark-leaderboards",
@@ -2850,16 +2857,19 @@
         "eldeno256/deepseek-v4-1-flash-1017-demo",
         "OmarAlakkad/AI-refusals",
         "hymndavinci/hymn",
-        "trebell/groundex",
         "singularity-layer/MARC-writeup",
         "farceexowatt/unblocksim-halo-v3",
         "bardd/project-nassir",
+        "gabrielfior/Ministral-3-8B-Reasoning-Concise",
         "0xharryriddle/tread-quant-ft-gpt-oss",
+        "rick1123/sovereign-uncensored-studio",
         "khtsly/injguard-writeup",
         "Yahtze/hackguard-writeup",
         "R0W8L/bountyforge-secret-triage",
         "simon-clmtd/emottoji",
-        "simon-clmtd/emoji2"
+        "simon-clmtd/emoji2",
+        "visheratin/scene4d-writeup",
+        "nikkuisgoodboy/webhands-report"
       ],
       "createdAt": "2026-10-17T02:40:38.000Z",
       "safetensors": {
@@ -2876,8 +2886,8 @@
     },
     "mistralai/mistral-large-4-0": {
       "id": "mistralai/Mistral-Large-4-1T-A52B",
-      "downloads": 142001,
-      "likes": 1683,
+      "downloads": 191684,
+      "likes": 1685,
       "lastModified": "2026-11-24T08:49:52.000Z",
       "tags": [
         "transformers",
@@ -3520,8 +3530,8 @@
     },
     "deepseek/deepseek-v4.1-flash": {
       "id": "deepseek-ai/DeepSeek-V4.1-Flash",
-      "downloads": 518994,
-      "likes": 4971,
+      "downloads": 506019,
+      "likes": 4978,
       "lastModified": "2026-10-16T09:27:28.000Z",
       "tags": [
         "transformers",
@@ -3998,8 +4008,8 @@
     },
     "deepseek/deepseek-v4.1-flash:batch": {
       "id": "deepseek-ai/DeepSeek-V4.1-Flash",
-      "downloads": 518994,
-      "likes": 4971,
+      "downloads": 506019,
+      "likes": 4978,
       "lastModified": "2026-10-16T09:27:28.000Z",
       "tags": [
         "transformers",
@@ -4476,8 +4486,8 @@
     },
     "qwen/qwen3.8-flash": {
       "id": "Qwen/Qwen3.8-Flash-Next",
-      "downloads": 578180,
-      "likes": 7253,
+      "downloads": 543515,
+      "likes": 7311,
       "lastModified": "2026-11-07T04:42:40.000Z",
       "tags": [
         "transformers",
@@ -5021,8 +5031,8 @@
     },
     "z-ai/glm-5.3-flash": {
       "id": "zai-org/GLM-5.3-Flash",
-      "downloads": 5248443,
-      "likes": 3257,
+      "downloads": 5061232,
+      "likes": 3290,
       "lastModified": "2026-10-15T06:32:52.000Z",
       "tags": [
         "transformers",
@@ -6830,8 +6840,8 @@
       ],
       "spaces": [
         "harness-hub/harness-leaderboard",
-        "VIDraft/AI-Model-Market",
         "fastgpu/vram-and-gpu-cost-calculator",
+        "VIDraft/AI-Model-Market",
         "FineEnvs/simulation-rl-environments",
         "akrett/cs553-ml-ops",
         "Nikit-K/kynex-extract",
@@ -6873,8 +6883,8 @@
         "QueenFi/Dredge-Echo",
         "developerjeremylive/hf-openai-proxy-etheroi",
         "clarkpalmer/GLM-5.3-Flash-Uncensored-MLX",
-        "Auenchanters/Orionwest",
         "malaiwah/qfs-explorer",
+        "Auenchanters/Orionwest",
         "abelardo8574/GAIA_Agent",
         "shyampatadia22/hazardlens-ai",
         "yanjunchen/discollm",
@@ -6944,8 +6954,8 @@
     },
     "z-ai/glm-5.3-flash:batch": {
       "id": "zai-org/GLM-5.3-Flash",
-      "downloads": 5248443,
-      "likes": 3257,
+      "downloads": 5061232,
+      "likes": 3290,
       "lastModified": "2026-10-15T06:32:52.000Z",
       "tags": [
         "transformers",
@@ -8753,8 +8763,8 @@
       ],
       "spaces": [
         "harness-hub/harness-leaderboard",
-        "VIDraft/AI-Model-Market",
         "fastgpu/vram-and-gpu-cost-calculator",
+        "VIDraft/AI-Model-Market",
         "FineEnvs/simulation-rl-environments",
         "akrett/cs553-ml-ops",
         "Nikit-K/kynex-extract",
@@ -8867,8 +8877,8 @@
     },
     "z-ai/glm-5.3-flash:tee": {
       "id": "zai-org/GLM-5.3-Flash",
-      "downloads": 5248443,
-      "likes": 3257,
+      "downloads": 5061232,
+      "likes": 3290,
       "lastModified": "2026-10-15T06:32:52.000Z",
       "tags": [
         "transformers",
@@ -10676,8 +10686,8 @@
       ],
       "spaces": [
         "harness-hub/harness-leaderboard",
-        "VIDraft/AI-Model-Market",
         "fastgpu/vram-and-gpu-cost-calculator",
+        "VIDraft/AI-Model-Market",
         "FineEnvs/simulation-rl-environments",
         "akrett/cs553-ml-ops",
         "Nikit-K/kynex-extract",
@@ -10790,7 +10800,7 @@
     },
     "deepseek/deepseek-v4-flash-vision-exp": {
       "id": "deepseek-ai/DeepSeek-V4-Flash-Vision-Exp",
-      "downloads": 25104,
+      "downloads": 25795,
       "likes": 903,
       "lastModified": "2026-09-01T09:22:10.000Z",
       "tags": [
@@ -11155,8 +11165,8 @@
     },
     "z-ai/glm-5.3": {
       "id": "zai-org/GLM-5.3",
-      "downloads": 607122,
-      "likes": 2535,
+      "downloads": 595514,
+      "likes": 2567,
       "lastModified": "2026-10-14T12:22:48.000Z",
       "tags": [
         "transformers",
@@ -12243,8 +12253,8 @@
       ],
       "spaces": [
         "fastgpu/vram-and-gpu-cost-calculator",
-        "ginigen-ai/edge-ai-news",
         "FineEnvs/simulation-rl-environments",
+        "ginigen-ai/edge-ai-news",
         "quantid/huggingface-official-benchmark-leaderboards",
         "embedl/hfviewer",
         "FineEnvs/RL-Explorer",
@@ -12323,8 +12333,8 @@
     },
     "z-ai/glm-5.3:batch": {
       "id": "zai-org/GLM-5.3",
-      "downloads": 607122,
-      "likes": 2535,
+      "downloads": 595514,
+      "likes": 2567,
       "lastModified": "2026-10-14T12:22:48.000Z",
       "tags": [
         "transformers",
@@ -13411,8 +13421,8 @@
       ],
       "spaces": [
         "fastgpu/vram-and-gpu-cost-calculator",
-        "ginigen-ai/edge-ai-news",
         "FineEnvs/simulation-rl-environments",
+        "ginigen-ai/edge-ai-news",
         "quantid/huggingface-official-benchmark-leaderboards",
         "embedl/hfviewer",
         "FineEnvs/RL-Explorer",
@@ -13491,8 +13501,8 @@
     },
     "qwen/qwen3.8-27b": {
       "id": "Qwen/Qwen3.8-27B",
-      "downloads": 4217370,
-      "likes": 21305,
+      "downloads": 4163194,
+      "likes": 21371,
       "lastModified": "2026-11-07T04:42:17.000Z",
       "tags": [
         "transformers",
@@ -13657,16 +13667,14 @@
         "hf-audio/open_asr_leaderboard",
         "RioShiina/ImageGen",
         "red-hat-emerging-technologies/coding-agent-leaderboard",
-        "thomwolf/hub-galaxy",
-        "JonathanColetti/Qwen3.8-27B-Uncensored-Demo",
-        "VIDraft/AI-Model-Market",
         "fastgpu/vram-and-gpu-cost-calculator",
-        "ginigen-ai/edge-ai-news",
-        "apathy-exe/Qwen3.8-27B",
+        "thomwolf/hub-galaxy",
+        "VIDraft/AI-Model-Market",
         "FineEnvs/simulation-rl-environments",
+        "ginigen-ai/edge-ai-news",
+        "JonathanColetti/Qwen3.8-27B-Uncensored-Demo",
+        "apathy-exe/Qwen3.8-27B",
         "Lajid/Qwen3.8-27B-free-endpoint",
-        "trooff/cloud-drive",
-        "jotagerre/Final_Assignment_Template",
         "ogerl/AAMS",
         "nandkishor-ux/neuroroute-api",
         "quantid/huggingface-official-benchmark-leaderboards",
@@ -13682,11 +13690,12 @@
         "emanforhelp/model-pulse",
         "Gramlin/ImageGennew",
         "hugging-apps/tencent-hy-nomas",
-        "tardellirs/typed-decisions-explorer",
         "Dekonstruktio/Fluxus",
+        "tardellirs/typed-decisions-explorer",
         "Dhshshd/Ninqggoai",
         "idkhungle/Qwen3.8-27B-Uncensored-Demo",
         "finerobotics/annotation-studio",
+        "Or1290/LP12",
         "thisrudrapatel/Resume-Genome",
         "plan291037/TextPhantom-v4.0.0",
         "Asanari/nllb-translator",
@@ -13694,7 +13703,6 @@
         "amisima/Qwen3.8-27B-Uncensored-Demo",
         "PrinceAlhassanNasamu/tekyerema-lang",
         "donaldJJ/llm-vram-calculator",
-        "Or1290/LP12",
         "FINAL-Bench/obfuscated-shell-leaderboard",
         "SAAZIZI/SummarizeAV",
         "idoo0/chatbot-unity",
@@ -13752,7 +13760,9 @@
         "satyaballa/YT_Summarizer_Pro",
         "Ai-WhizKid/StudyMate",
         "mshreyansh452/anychat-ai",
-        "Chandrakant2121/ChemCopilot"
+        "Chandrakant2121/ChemCopilot",
+        "asthapande899/bhagavad-gita-ai",
+        "MohammedSunoqrot/healdar"
       ],
       "createdAt": "2026-08-05T08:22:59.000Z",
       "safetensors": {
@@ -13766,8 +13776,8 @@
     },
     "qwen/qwen3.8-27b:batch": {
       "id": "Qwen/Qwen3.8-27B",
-      "downloads": 4217370,
-      "likes": 21305,
+      "downloads": 4163194,
+      "likes": 21371,
       "lastModified": "2026-11-07T04:42:17.000Z",
       "tags": [
         "transformers",
@@ -13932,16 +13942,14 @@
         "hf-audio/open_asr_leaderboard",
         "RioShiina/ImageGen",
         "red-hat-emerging-technologies/coding-agent-leaderboard",
-        "thomwolf/hub-galaxy",
-        "JonathanColetti/Qwen3.8-27B-Uncensored-Demo",
-        "VIDraft/AI-Model-Market",
         "fastgpu/vram-and-gpu-cost-calculator",
-        "ginigen-ai/edge-ai-news",
-        "apathy-exe/Qwen3.8-27B",
+        "thomwolf/hub-galaxy",
+        "VIDraft/AI-Model-Market",
         "FineEnvs/simulation-rl-environments",
+        "ginigen-ai/edge-ai-news",
+        "JonathanColetti/Qwen3.8-27B-Uncensored-Demo",
+        "apathy-exe/Qwen3.8-27B",
         "Lajid/Qwen3.8-27B-free-endpoint",
-        "trooff/cloud-drive",
-        "jotagerre/Final_Assignment_Template",
         "ogerl/AAMS",
         "nandkishor-ux/neuroroute-api",
         "quantid/huggingface-official-benchmark-leaderboards",
@@ -13957,11 +13965,12 @@
         "emanforhelp/model-pulse",
         "Gramlin/ImageGennew",
         "hugging-apps/tencent-hy-nomas",
-        "tardellirs/typed-decisions-explorer",
         "Dekonstruktio/Fluxus",
+        "tardellirs/typed-decisions-explorer",
         "Dhshshd/Ninqggoai",
         "idkhungle/Qwen3.8-27B-Uncensored-Demo",
         "finerobotics/annotation-studio",
+        "Or1290/LP12",
         "thisrudrapatel/Resume-Genome",
         "plan291037/TextPhantom-v4.0.0",
         "Asanari/nllb-translator",
@@ -13969,7 +13978,6 @@
         "amisima/Qwen3.8-27B-Uncensored-Demo",
         "PrinceAlhassanNasamu/tekyerema-lang",
         "donaldJJ/llm-vram-calculator",
-        "Or1290/LP12",
         "FINAL-Bench/obfuscated-shell-leaderboard",
         "SAAZIZI/SummarizeAV",
         "idoo0/chatbot-unity",
@@ -14027,7 +14035,9 @@
         "satyaballa/YT_Summarizer_Pro",
         "Ai-WhizKid/StudyMate",
         "mshreyansh452/anychat-ai",
-        "Chandrakant2121/ChemCopilot"
+        "Chandrakant2121/ChemCopilot",
+        "asthapande899/bhagavad-gita-ai",
+        "MohammedSunoqrot/healdar"
       ],
       "createdAt": "2026-08-05T08:22:59.000Z",
       "safetensors": {
@@ -14041,8 +14051,8 @@
     },
     "qwen/qwen3.8-27b:tee": {
       "id": "Qwen/Qwen3.8-27B",
-      "downloads": 4217370,
-      "likes": 21305,
+      "downloads": 4163194,
+      "likes": 21371,
       "lastModified": "2026-11-07T04:42:17.000Z",
       "tags": [
         "transformers",
@@ -14207,16 +14217,14 @@
         "hf-audio/open_asr_leaderboard",
         "RioShiina/ImageGen",
         "red-hat-emerging-technologies/coding-agent-leaderboard",
-        "thomwolf/hub-galaxy",
-        "JonathanColetti/Qwen3.8-27B-Uncensored-Demo",
-        "VIDraft/AI-Model-Market",
         "fastgpu/vram-and-gpu-cost-calculator",
-        "ginigen-ai/edge-ai-news",
-        "apathy-exe/Qwen3.8-27B",
+        "thomwolf/hub-galaxy",
+        "VIDraft/AI-Model-Market",
         "FineEnvs/simulation-rl-environments",
+        "ginigen-ai/edge-ai-news",
+        "JonathanColetti/Qwen3.8-27B-Uncensored-Demo",
+        "apathy-exe/Qwen3.8-27B",
         "Lajid/Qwen3.8-27B-free-endpoint",
-        "trooff/cloud-drive",
-        "jotagerre/Final_Assignment_Template",
         "ogerl/AAMS",
         "nandkishor-ux/neuroroute-api",
         "quantid/huggingface-official-benchmark-leaderboards",
@@ -14232,11 +14240,12 @@
         "emanforhelp/model-pulse",
         "Gramlin/ImageGennew",
         "hugging-apps/tencent-hy-nomas",
-        "tardellirs/typed-decisions-explorer",
         "Dekonstruktio/Fluxus",
+        "tardellirs/typed-decisions-explorer",
         "Dhshshd/Ninqggoai",
         "idkhungle/Qwen3.8-27B-Uncensored-Demo",
         "finerobotics/annotation-studio",
+        "Or1290/LP12",
         "thisrudrapatel/Resume-Genome",
         "plan291037/TextPhantom-v4.0.0",
         "Asanari/nllb-translator",
@@ -14244,7 +14253,6 @@
         "amisima/Qwen3.8-27B-Uncensored-Demo",
         "PrinceAlhassanNasamu/tekyerema-lang",
         "donaldJJ/llm-vram-calculator",
-        "Or1290/LP12",
         "FINAL-Bench/obfuscated-shell-leaderboard",
         "SAAZIZI/SummarizeAV",
         "idoo0/chatbot-unity",
@@ -14302,7 +14310,9 @@
         "satyaballa/YT_Summarizer_Pro",
         "Ai-WhizKid/StudyMate",
         "mshreyansh452/anychat-ai",
-        "Chandrakant2121/ChemCopilot"
+        "Chandrakant2121/ChemCopilot",
+        "asthapande899/bhagavad-gita-ai",
+        "MohammedSunoqrot/healdar"
       ],
       "createdAt": "2026-08-05T08:22:59.000Z",
       "safetensors": {
@@ -14316,8 +14326,8 @@
     },
     "qwen/qwen3.8-2.4t-a95b": {
       "id": "Qwen/Qwen3.8-2.4T-A95B",
-      "downloads": 29556,
-      "likes": 1408,
+      "downloads": 28711,
+      "likes": 1409,
       "lastModified": "2026-11-07T04:46:47.000Z",
       "tags": [
         "transformers",
@@ -15103,8 +15113,8 @@
     },
     "deepseek/deepseek-v4-pro-0813": {
       "id": "deepseek-ai/DeepSeek-V4-Pro-0813",
-      "downloads": 40088,
-      "likes": 881,
+      "downloads": 40646,
+      "likes": 883,
       "lastModified": "2026-08-13T16:28:28.000Z",
       "tags": [
         "transformers",
@@ -15496,7 +15506,6 @@
         "MorseAI/morse-api-playground",
         "chinesepowered-halo/halo-cite-or-abstain",
         "zereraz/halo-competition-writeups",
-        "trebell/groundex",
         "farceexowatt/unblocksim-halo-v3",
         "shiran-yu/glimmer-ci"
       ],
@@ -15516,7 +15525,7 @@
     },
     "deepseek/deepseek-v4-flash-0731": {
       "id": "deepseek-ai/DeepSeek-V4-Flash-0731",
-      "downloads": 804370,
+      "downloads": 809119,
       "likes": 3989,
       "lastModified": "2026-08-01T03:07:41.000Z",
       "tags": [
@@ -15925,7 +15934,7 @@
     },
     "deepseek/deepseek-v4-flash-0731:batch": {
       "id": "deepseek-ai/DeepSeek-V4-Flash-0731",
-      "downloads": 804370,
+      "downloads": 809119,
       "likes": 3989,
       "lastModified": "2026-08-01T03:07:41.000Z",
       "tags": [
@@ -16256,8 +16265,8 @@
         "gacorsedunia/deepseek-v4-flash-demo",
         "adamm-hf/P-NP",
         "abidlabs/MiniMax-Music3",
-        "XXXMARK/MiniMax-Music3",
         "osolmaz/microquack",
+        "XXXMARK/MiniMax-Music3",
         "abonaie222263/hf-openai-proxy",
         "SYNAPSEai1/Synapse-Music-V13",
         "apathy-exe/DeepSeek-V4-Flash-0731",
@@ -16279,9 +16288,9 @@
         "zst50/MoE-Parameter-Calculator",
         "jupiteream/DeepSeek-V4-Flash-0731-Chat",
         "Titor0337187/DeepSeek-V4-Flash-0731-free-endpoint",
-        "zxwcsn/DeepSeek-V4-Flash-0731-free-endpoint",
         "Iyyry/DeepSeek-V4-Flash-0731",
         "piertesting/deepseek-v4-flash-demo",
+        "zxwcsn/DeepSeek-V4-Flash-0731-free-endpoint",
         "aizatnsjss/DeepSeek-V4-Flash-0731-free-endpoint",
         "JamieBlust/llm-playground",
         "atrezonator/MiniMax-Music3",
@@ -16296,8 +16305,8 @@
         "varshithreddy1807/aria",
         "Shivlal6660jyotiloveshiv/sks",
         "mohamedtsou/devfolio-ai-rag-static",
-        "developerjeremylive/hf-openai-proxy-etheroi",
         "ChandraPrakashBathula/show-the-wire",
+        "developerjeremylive/hf-openai-proxy-etheroi",
         "smartdigitalnetworks/generative_songs",
         "Lokorye/MiniMax-Music3",
         "Anubis136/MiniMax-Music3",
@@ -16334,8 +16343,8 @@
     },
     "moonshotai/kimi-k3": {
       "id": "moonshotai/Kimi-K3",
-      "downloads": 472566,
-      "likes": 11920,
+      "downloads": 445533,
+      "likes": 11930,
       "lastModified": "2026-12-01T13:24:46.000Z",
       "tags": [
         "transformers",
@@ -16837,9 +16846,9 @@
         "wuisimo/Kimi-K3-Demo",
         "llamameta/kimi-glm5.5-game-k3",
         "jiuguilaohu2026/kimi-k3",
-        "angelorovatti/kimi-k3-chat",
-        "HugmeDEV/kimi-k3-demo",
         "qiguanfei/Kimi-K3-Demo",
+        "HugmeDEV/kimi-k3-demo",
+        "angelorovatti/kimi-k3-chat",
         "akpsahan/kimi-glm5.5-game-k3",
         "Dorman11/kimi-k3-demo",
         "lukebanc/kimi-k3-demo",
@@ -16909,8 +16918,8 @@
     },
     "moonshotai/kimi-k3:batch": {
       "id": "moonshotai/Kimi-K3",
-      "downloads": 472566,
-      "likes": 11920,
+      "downloads": 445533,
+      "likes": 11930,
       "lastModified": "2026-12-01T13:24:46.000Z",
       "tags": [
         "transformers",
@@ -17484,8 +17493,8 @@
     },
     "z-ai/glm-5.2": {
       "id": "zai-org/GLM-5.2",
-      "downloads": 1141816,
-      "likes": 5108,
+      "downloads": 1159290,
+      "likes": 5111,
       "lastModified": "2026-09-01T11:36:01.000Z",
       "tags": [
         "transformers",
@@ -18483,18 +18492,18 @@
         "ratah/zai-org-GLM-5.2",
         "Kalanthor/zai-org-GLM-5.2",
         "xcvgfd/zai-org-GLM-5.2",
-        "fuadfakhruzz/zai-org-GLM-5.2",
         "marzukiberg/zai-org-GLM-5.2",
+        "fuadfakhruzz/zai-org-GLM-5.2",
         "macmdq/GLM-5.2",
         "Muzzamm/zai-org-GLM-5.2",
         "redhat2/zai-org-GLM-5.2",
         "developerjeremylive/GLM-5.2-etheroi",
         "Timothy1996/zai-org-GLM-5.2",
-        "Sandre98/zai-org-GLM-5.2",
         "GeneWildest/zai-org-GLM-5.2",
+        "Sandre98/zai-org-GLM-5.2",
         "imbecome/zai-org-GLM-5.2",
-        "VeryOnly123/zai-org-GLM-5.2",
         "EchoVoid1234/zai-org-GLM-5.2",
+        "VeryOnly123/zai-org-GLM-5.2",
         "Adieva-15/networkbot",
         "AAALEGENDS2/AAA",
         "rohanchand21/freellmapi",
@@ -18509,13 +18518,13 @@
         "xx911121/zai-org-GLM-5.2",
         "omegaodin/zai-org-GLM-5.2",
         "clawceshi/zai-org-GLM-5.2",
-        "mx-llms/test",
         "CuriousArpit/zai-org-GLM-5.2",
         "Suwahas321/zai-org-GLM-5.2",
-        "enterbox/zai-org-GLM-5.2",
+        "mx-llms/test",
         "kiwoo31/zai-org-GLM-5.2",
-        "coppinaphil/gitlikeme5.2",
+        "enterbox/zai-org-GLM-5.2",
         "krakon101/agents-course",
+        "coppinaphil/gitlikeme5.2",
         "MikeLorw/zai-org-GLM-5.2",
         "ServerX/glm-5-chat",
         "TacoManAI/zai-org-GLM-5.2",
@@ -18538,8 +18547,8 @@
         "mmrech/ml-intern",
         "one-no/zai-org-GLM-5.2",
         "Pq234/zai-org-GLM-5.2",
-        "Pq234/moonshotai-Kimi-K2.5",
         "areebsatin/zai-org-GLM-5.2",
+        "Pq234/moonshotai-Kimi-K2.5",
         "sanaweb/zai-org-GLM-5.2"
       ],
       "createdAt": "2026-06-16T07:39:20.000Z",
@@ -18555,8 +18564,8 @@
     },
     "moonshotai/kimi-k2.7-code": {
       "id": "moonshotai/Kimi-K2.7-Code",
-      "downloads": 311250,
-      "likes": 1418,
+      "downloads": 278552,
+      "likes": 1420,
       "lastModified": "2026-06-15T07:49:29.000Z",
       "tags": [
         "transformers",
@@ -18931,7 +18940,6 @@
         "VigneshCEO/moonshotai-Kimi-K2.7-Code",
         "Godwild27/Endpoint",
         "Fenixo/moonshotai-Kimi-K2.7-Code",
-        "looknicemm1/tmp-files",
         "1Temur/moonshotai-Kimi-K2.7-Code",
         "b1256/moonshotai-Kimi-K2.7-Code",
         "harshil-code/moonshotai-Kimi-K2.7-Code",
@@ -18941,10 +18949,10 @@
         "Aylanss/moonshotai-Kimi-K2.7-Code",
         "developerjeremylive/Kimi-K2.7-Code-etheroi",
         "rohanchand21/freellmapi",
-        "vijayreddylol/astria",
-        "gamanimpex/astria",
-        "gamansai/astria",
         "aparanjani232/astria",
+        "vijayreddylol/astria",
+        "gamansai/astria",
+        "gamanimpex/astria",
         "Frsbk/moonshotai-Kimi-K2.7-Code",
         "Juanito01013/moonshotai-Kimi-K2.7-Code",
         "steve20400/moonshotai-Kimi-K2.7-Code",
@@ -18979,7 +18987,7 @@
     },
     "mistralai/mistral-medium-3-5": {
       "id": "mistralai/Mistral-Medium-3.5-128B",
-      "downloads": 16842,
+      "downloads": 16821,
       "likes": 483,
       "lastModified": "2026-11-24T08:50:01.000Z",
       "tags": [
@@ -19188,7 +19196,7 @@
     },
     "mistralai/mistral-medium-3-5:batch": {
       "id": "mistralai/Mistral-Medium-3.5-128B",
-      "downloads": 16842,
+      "downloads": 16821,
       "likes": 483,
       "lastModified": "2026-11-24T08:50:01.000Z",
       "tags": [
@@ -19397,8 +19405,8 @@
     },
     "qwen/qwen3.6-35b-a3b": {
       "id": "Qwen/Qwen3.6-35B-A3B",
-      "downloads": 3139562,
-      "likes": 3233,
+      "downloads": 3152135,
+      "likes": 3234,
       "lastModified": "2026-11-07T04:41:52.000Z",
       "tags": [
         "transformers",
@@ -19584,8 +19592,8 @@
         }
       ],
       "spaces": [
-        "VIDraft/AI-Model-Market",
         "fastgpu/vram-and-gpu-cost-calculator",
+        "VIDraft/AI-Model-Market",
         "manoskary/scoreprompts",
         "embedl/hfviewer",
         "ginigen-ai/open-router-leaderboard",
@@ -19697,8 +19705,8 @@
     },
     "qwen/qwen3.6-27b": {
       "id": "Qwen/Qwen3.6-27B",
-      "downloads": 1734418,
-      "likes": 2343,
+      "downloads": 1679370,
+      "likes": 2344,
       "lastModified": "2026-11-20T06:46:39.000Z",
       "tags": [
         "transformers",
@@ -19852,8 +19860,8 @@
         }
       ],
       "spaces": [
-        "VIDraft/AI-Model-Market",
         "fastgpu/vram-and-gpu-cost-calculator",
+        "VIDraft/AI-Model-Market",
         "embedl/hfviewer",
         "ginigen-ai/open-router-leaderboard",
         "dromerosm/groq-chatbot",
@@ -19965,8 +19973,8 @@
     },
     "qwen/qwen3.6-27b:tee": {
       "id": "Qwen/Qwen3.6-27B",
-      "downloads": 1734418,
-      "likes": 2343,
+      "downloads": 1679370,
+      "likes": 2344,
       "lastModified": "2026-11-20T06:46:39.000Z",
       "tags": [
         "transformers",
@@ -20120,8 +20128,8 @@
         }
       ],
       "spaces": [
-        "VIDraft/AI-Model-Market",
         "fastgpu/vram-and-gpu-cost-calculator",
+        "VIDraft/AI-Model-Market",
         "embedl/hfviewer",
         "ginigen-ai/open-router-leaderboard",
         "dromerosm/groq-chatbot",
@@ -20233,8 +20241,8 @@
     },
     "deepseek/deepseek-v4-pro": {
       "id": "deepseek-ai/DeepSeek-V4-Pro",
-      "downloads": 200327,
-      "likes": 5642,
+      "downloads": 194136,
+      "likes": 5645,
       "lastModified": "2026-06-22T12:12:50.000Z",
       "tags": [
         "transformers",
@@ -20672,25 +20680,25 @@
         "Mikaildolu/deepseek-ai-DeepSeek-V4-Pro",
         "MoDrakM/deepseek-ai-DeepSeek-V4-Pro",
         "nayonayo999/deepseek-ai-DeepSeek-V4-Pro",
-        "Mikaildolu/DeepSeek-V4-Promanya",
-        "Mikaildolu/DeepSeek-V4-Pro",
         "Mikaildolu/DeepSeek-V4-Proaaa",
+        "Mikaildolu/DeepSeek-V4-Pro",
+        "Mikaildolu/DeepSeek-V4-Promanya",
         "lolganteng/deepseek-ai-DeepSeek-V8pro-max",
         "Manup1212/deepseek-ai-DeepSeek-V4-Pro",
         "cruzer23/deepseek-ai-DeepSeek-V4-Pro",
         "Kaiman1122/deepseek-ai-DeepSeek-V4-Pro",
         "Sphahh222/Spha-deepseek-ai-DeepSeek-V4-Pro",
         "manok54/deepseek-ai-DeepSeek-V4-Pro",
-        "DAVPANA/Voxlo_AI",
         "DAVPANA/VoxloAI",
+        "DAVPANA/Voxlo_AI",
         "Hacerbeni61/assistant_ia",
         "lolganteng/DeepSeek-V4-Pro",
         "hoangthazh/deepseek-ai-DeepSeek-V4-Pro",
         "ammarad/deepseek-ai-DeepSeek-V4-Pro",
         "saha240878/deepseek-ai-DeepSeek-V4-Pro",
         "dkay/deepseek-ai-DeepSeek-V4-Pro",
-        "lionsandmoons/deepseek-ai-DeepSeek-V4-Pro",
         "lovegold/deepseek-ai-DeepSeek-V4-Pro",
+        "lionsandmoons/deepseek-ai-DeepSeek-V4-Pro",
         "Ekoshow/deepseek-ai-DeepSeek-V4-Pro",
         "amwolf36/deepseek-ai-DeepSeek-V4-Pro",
         "onchezz/deepseek-ai-DeepSeek-V4-Pro",
@@ -20714,7 +20722,7 @@
     },
     "deepseek/deepseek-v4-flash": {
       "id": "deepseek-ai/DeepSeek-V4-Flash",
-      "downloads": 676021,
+      "downloads": 656983,
       "likes": 2353,
       "lastModified": "2026-06-22T12:12:13.000Z",
       "tags": [
@@ -21142,8 +21150,8 @@
     },
     "moonshotai/kimi-k2.6": {
       "id": "moonshotai/Kimi-K2.6",
-      "downloads": 127415,
-      "likes": 1633,
+      "downloads": 126826,
+      "likes": 1634,
       "lastModified": "2026-05-19T09:01:54.000Z",
       "tags": [
         "transformers",
@@ -21646,8 +21654,8 @@
     },
     "z-ai/glm-5.1": {
       "id": "zai-org/GLM-5.1",
-      "downloads": 89700,
-      "likes": 1839,
+      "downloads": 84240,
+      "likes": 1840,
       "lastModified": "2026-05-13T08:10:58.000Z",
       "tags": [
         "transformers",
@@ -22643,8 +22651,8 @@
         "siddham-jain/multi-channel-exec-env",
         "sabbir23m/zai-org-GLM-5.1",
         "apexlions16/zai-org-GLM-5.1",
-        "elmorshedyahmed/glm-5-1-lab",
         "syt94210/zai-org-GLM-5.1",
+        "elmorshedyahmed/glm-5-1-lab",
         "designfailure/zai-org-GLM-5.1",
         "Vinayaka464/zai-org-GLM-5.1",
         "gdjd2314/zai-org-GLM-5.1",
@@ -22663,8 +22671,8 @@
         "arsh12355555/zai-org-GLM-5.1",
         "aidn/HF-LLM-Playground",
         "kouson/zai-org-GLM-5.1",
-        "helixiansheng/amazon-listing-generator",
         "Kingkong2354/zai-org-GLM-5.1",
+        "helixiansheng/amazon-listing-generator",
         "verymehari/ML-intern",
         "sky96300/zai-org-GLM-5.1",
         "JigarSRajput/Simple-Question-Answer-App",
@@ -22714,8 +22722,8 @@
     },
     "z-ai/glm-5.1:tee": {
       "id": "zai-org/GLM-5.1",
-      "downloads": 89700,
-      "likes": 1839,
+      "downloads": 84240,
+      "likes": 1840,
       "lastModified": "2026-05-13T08:10:58.000Z",
       "tags": [
         "transformers",
@@ -23782,8 +23790,8 @@
     },
     "google/gemma-4-26b-a4b-it": {
       "id": "google/gemma-4-26B-A4B-it",
-      "downloads": 3533914,
-      "likes": 1884,
+      "downloads": 3452253,
+      "likes": 1894,
       "lastModified": "2026-07-20T16:42:12.000Z",
       "tags": [
         "transformers",
@@ -23893,9 +23901,8 @@
         }
       ],
       "spaces": [
-        "VIDraft/AI-Model-Market",
         "fastgpu/vram-and-gpu-cost-calculator",
-        "SergiioB/hf-int4-g16-paper",
+        "VIDraft/AI-Model-Market",
         "kalyan-ks/PII-Zero-Benchmark",
         "embedl/hfviewer",
         "FINAL-Bench/POCKET-26B-CPU",
@@ -23929,6 +23936,7 @@
         "Pioneer37/Stickman-Arena",
         "build-small-hackathon/grid-royale",
         "evaleval/best-model-finder",
+        "SergiioB/hf-int4-g16-paper",
         "Nirmal-Patel/PitchGrill",
         "Shaurya-Noodle/Supplymind",
         "pratinavseth/cricket-captain-llm",
@@ -23965,6 +23973,7 @@
         "vml12/vmlhub-ai-chatbot",
         "Nakshsolanki/indus-ai-model-experiment",
         "prathameshk421/halo-gemma-cuda-kernels",
+        "yuvaranianandhan24/invoice_extractor",
         "seanpedrickcase/llm_topic_modelling",
         "thecoderhere/darglobal-ai-assistant",
         "Kunal5678/myresume",
@@ -23991,8 +24000,7 @@
         "Ashfaque94/inference-gateway-3",
         "Ashfaque94/inference-gateway-2",
         "magboola/gemma4-zerogpu",
-        "theutkarshjaiswal/google-gemma-4-26B-A4B-it",
-        "herokominato/gemma-4-26b-a4b-it"
+        "theutkarshjaiswal/google-gemma-4-26B-A4B-it"
       ],
       "createdAt": "2026-03-11T21:25:57.000Z",
       "safetensors": {
@@ -24006,8 +24014,8 @@
     },
     "google/gemma-4-26b-a4b-it:free": {
       "id": "google/gemma-4-26B-A4B-it",
-      "downloads": 3533914,
-      "likes": 1884,
+      "downloads": 3452253,
+      "likes": 1894,
       "lastModified": "2026-07-20T16:42:12.000Z",
       "tags": [
         "transformers",
@@ -24117,9 +24125,8 @@
         }
       ],
       "spaces": [
-        "VIDraft/AI-Model-Market",
         "fastgpu/vram-and-gpu-cost-calculator",
-        "SergiioB/hf-int4-g16-paper",
+        "VIDraft/AI-Model-Market",
         "kalyan-ks/PII-Zero-Benchmark",
         "embedl/hfviewer",
         "FINAL-Bench/POCKET-26B-CPU",
@@ -24153,6 +24160,7 @@
         "Pioneer37/Stickman-Arena",
         "build-small-hackathon/grid-royale",
         "evaleval/best-model-finder",
+        "SergiioB/hf-int4-g16-paper",
         "Nirmal-Patel/PitchGrill",
         "Shaurya-Noodle/Supplymind",
         "pratinavseth/cricket-captain-llm",
@@ -24189,6 +24197,7 @@
         "vml12/vmlhub-ai-chatbot",
         "Nakshsolanki/indus-ai-model-experiment",
         "prathameshk421/halo-gemma-cuda-kernels",
+        "yuvaranianandhan24/invoice_extractor",
         "seanpedrickcase/llm_topic_modelling",
         "thecoderhere/darglobal-ai-assistant",
         "Kunal5678/myresume",
@@ -24212,11 +24221,10 @@
         "jackmuller7007/test-env-8392",
         "caiovicentino1/PolarQuant-Gemma4-26B-A4B-Chat",
         "Ashfaque94/inference-gateway",
-        "Ashfaque94/inference-gateway-3",
         "Ashfaque94/inference-gateway-2",
+        "Ashfaque94/inference-gateway-3",
         "magboola/gemma4-zerogpu",
-        "theutkarshjaiswal/google-gemma-4-26B-A4B-it",
-        "herokominato/gemma-4-26b-a4b-it"
+        "theutkarshjaiswal/google-gemma-4-26B-A4B-it"
       ],
       "createdAt": "2026-03-11T21:25:57.000Z",
       "safetensors": {
@@ -24230,8 +24238,8 @@
     },
     "google/gemma-4-26b-a4b-it:tee": {
       "id": "google/gemma-4-26B-A4B-it",
-      "downloads": 3533914,
-      "likes": 1884,
+      "downloads": 3452253,
+      "likes": 1894,
       "lastModified": "2026-07-20T16:42:12.000Z",
       "tags": [
         "transformers",
@@ -24341,9 +24349,8 @@
         }
       ],
       "spaces": [
-        "VIDraft/AI-Model-Market",
         "fastgpu/vram-and-gpu-cost-calculator",
-        "SergiioB/hf-int4-g16-paper",
+        "VIDraft/AI-Model-Market",
         "kalyan-ks/PII-Zero-Benchmark",
         "embedl/hfviewer",
         "FINAL-Bench/POCKET-26B-CPU",
@@ -24377,6 +24384,7 @@
         "Pioneer37/Stickman-Arena",
         "build-small-hackathon/grid-royale",
         "evaleval/best-model-finder",
+        "SergiioB/hf-int4-g16-paper",
         "Nirmal-Patel/PitchGrill",
         "Shaurya-Noodle/Supplymind",
         "pratinavseth/cricket-captain-llm",
@@ -24413,6 +24421,7 @@
         "vml12/vmlhub-ai-chatbot",
         "Nakshsolanki/indus-ai-model-experiment",
         "prathameshk421/halo-gemma-cuda-kernels",
+        "yuvaranianandhan24/invoice_extractor",
         "seanpedrickcase/llm_topic_modelling",
         "thecoderhere/darglobal-ai-assistant",
         "Kunal5678/myresume",
@@ -24439,8 +24448,7 @@
         "Ashfaque94/inference-gateway-3",
         "Ashfaque94/inference-gateway-2",
         "magboola/gemma4-zerogpu",
-        "theutkarshjaiswal/google-gemma-4-26B-A4B-it",
-        "herokominato/gemma-4-26b-a4b-it"
+        "theutkarshjaiswal/google-gemma-4-26B-A4B-it"
       ],
       "createdAt": "2026-03-11T21:25:57.000Z",
       "safetensors": {
@@ -24454,8 +24462,8 @@
     },
     "google/gemma-4-31b-it": {
       "id": "google/gemma-4-31B-it",
-      "downloads": 5201125,
-      "likes": 4455,
+      "downloads": 5199607,
+      "likes": 4460,
       "lastModified": "2026-07-20T16:42:18.000Z",
       "tags": [
         "transformers",
@@ -24565,13 +24573,14 @@
         }
       ],
       "spaces": [
-        "VIDraft/AI-Model-Market",
         "fastgpu/vram-and-gpu-cost-calculator",
+        "VIDraft/AI-Model-Market",
         "smolagents/hf-realtime-voice",
         "multimodalart/krea2-lora-trainer",
         "Metric-AI/ArmBench-LLM",
         "Nikit-K/kynex-extract",
         "nandkishor-ux/neuroroute-api",
+        "RheinIndustries/qwen4-multilingual-policy-study",
         "victor/gemma-avatar",
         "embedl/hfviewer",
         "huggingface-projects/gemma-4-31b-it",
@@ -24663,8 +24672,7 @@
         "build-small-hackathon/letxinet-lat",
         "Kakashiix26/sentinel-backend",
         "vKrish14/chatbot-v2",
-        "Reja1/jee-neet-benchmark-leaderboard",
-        "souzanaHa/seluze-agent"
+        "Reja1/jee-neet-benchmark-leaderboard"
       ],
       "createdAt": "2026-03-11T18:22:36.000Z",
       "safetensors": {
@@ -24678,8 +24686,8 @@
     },
     "google/gemma-4-31b-it:free": {
       "id": "google/gemma-4-31B-it",
-      "downloads": 5201125,
-      "likes": 4455,
+      "downloads": 5199607,
+      "likes": 4460,
       "lastModified": "2026-07-20T16:42:18.000Z",
       "tags": [
         "transformers",
@@ -24789,13 +24797,14 @@
         }
       ],
       "spaces": [
-        "VIDraft/AI-Model-Market",
         "fastgpu/vram-and-gpu-cost-calculator",
+        "VIDraft/AI-Model-Market",
         "smolagents/hf-realtime-voice",
         "multimodalart/krea2-lora-trainer",
         "Metric-AI/ArmBench-LLM",
         "Nikit-K/kynex-extract",
         "nandkishor-ux/neuroroute-api",
+        "RheinIndustries/qwen4-multilingual-policy-study",
         "victor/gemma-avatar",
         "embedl/hfviewer",
         "huggingface-projects/gemma-4-31b-it",
@@ -24887,8 +24896,7 @@
         "build-small-hackathon/letxinet-lat",
         "Kakashiix26/sentinel-backend",
         "vKrish14/chatbot-v2",
-        "Reja1/jee-neet-benchmark-leaderboard",
-        "souzanaHa/seluze-agent"
+        "Reja1/jee-neet-benchmark-leaderboard"
       ],
       "createdAt": "2026-03-11T18:22:36.000Z",
       "safetensors": {
@@ -24902,8 +24910,8 @@
     },
     "google/gemma-4-31b-it:tee": {
       "id": "google/gemma-4-31B-it",
-      "downloads": 5201125,
-      "likes": 4455,
+      "downloads": 5199607,
+      "likes": 4460,
       "lastModified": "2026-07-20T16:42:18.000Z",
       "tags": [
         "transformers",
@@ -25013,13 +25021,14 @@
         }
       ],
       "spaces": [
-        "VIDraft/AI-Model-Market",
         "fastgpu/vram-and-gpu-cost-calculator",
+        "VIDraft/AI-Model-Market",
         "smolagents/hf-realtime-voice",
         "multimodalart/krea2-lora-trainer",
         "Metric-AI/ArmBench-LLM",
         "Nikit-K/kynex-extract",
         "nandkishor-ux/neuroroute-api",
+        "RheinIndustries/qwen4-multilingual-policy-study",
         "victor/gemma-avatar",
         "embedl/hfviewer",
         "huggingface-projects/gemma-4-31b-it",
@@ -25080,8 +25089,8 @@
         "Flickinshots/EmailMaestro",
         "Otter21/OPENENV_RL_01",
         "ayushKishor/PR_Review_Negotiation_Environment",
-        "devani18/industri-fix-rag",
         "aidn/caveman",
+        "devani18/industri-fix-rag",
         "cpulido/NDE-NARRATIVES-ANALYSIS",
         "aidn/Gemma-4-Caveman",
         "xuxuxu8052/google-gemma-4-31B-it",
@@ -25098,8 +25107,8 @@
         "nzhenev/lysos",
         "alibnmhmd/mubsir",
         "GodxSlayer/Xyvelis",
-        "BrocoAI/trikal-darshi-api",
         "RehamAAhmed/inspection-website",
+        "BrocoAI/trikal-darshi-api",
         "build-small-hackathon/alien-riddle",
         "build-small-hackathon/The-Podium",
         "VADITYA307/vertex-engine",
@@ -25111,8 +25120,7 @@
         "build-small-hackathon/letxinet-lat",
         "Kakashiix26/sentinel-backend",
         "vKrish14/chatbot-v2",
-        "Reja1/jee-neet-benchmark-leaderboard",
-        "souzanaHa/seluze-agent"
+        "Reja1/jee-neet-benchmark-leaderboard"
       ],
       "createdAt": "2026-03-11T18:22:36.000Z",
       "safetensors": {
@@ -25126,8 +25134,8 @@
     },
     "mistralai/mistral-small-2603": {
       "id": "mistralai/Mistral-Small-4-119B-2603",
-      "downloads": 37218,
-      "likes": 488,
+      "downloads": 43964,
+      "likes": 489,
       "lastModified": "2026-11-24T08:50:09.000Z",
       "tags": [
         "safetensors",
@@ -25349,7 +25357,11 @@
         "shiran-yu/halo-opt-inkling",
         "shiran-yu/halo-opt-mistral",
         "HIMANSHUKUMARJHA/halo-opt-tokenizer-writeup",
-        "Natyuu/halo-competition"
+        "Natyuu/halo-competition",
+        "OnePunchMonk101010/halo-tokenization-mistral",
+        "KenWu/halo-opt-mistral",
+        "abdelrahmanmagdii/halo-opt-mistral-tokenization",
+        "Rustxsd/halo-ep-weight-loading"
       ],
       "createdAt": "2026-01-23T13:14:14.000Z",
       "safetensors": {
@@ -25363,8 +25375,8 @@
     },
     "mistralai/mistral-small-2603:batch": {
       "id": "mistralai/Mistral-Small-4-119B-2603",
-      "downloads": 37218,
-      "likes": 488,
+      "downloads": 43964,
+      "likes": 489,
       "lastModified": "2026-11-24T08:50:09.000Z",
       "tags": [
         "safetensors",
@@ -25586,7 +25598,11 @@
         "shiran-yu/halo-opt-inkling",
         "shiran-yu/halo-opt-mistral",
         "HIMANSHUKUMARJHA/halo-opt-tokenizer-writeup",
-        "Natyuu/halo-competition"
+        "Natyuu/halo-competition",
+        "OnePunchMonk101010/halo-tokenization-mistral",
+        "KenWu/halo-opt-mistral",
+        "abdelrahmanmagdii/halo-opt-mistral-tokenization",
+        "Rustxsd/halo-ep-weight-loading"
       ],
       "createdAt": "2026-01-23T13:14:14.000Z",
       "safetensors": {
@@ -25600,8 +25616,8 @@
     },
     "qwen/qwen3.5-9b": {
       "id": "Qwen/Qwen3.5-9B",
-      "downloads": 4693725,
-      "likes": 2454,
+      "downloads": 4567556,
+      "likes": 2466,
       "lastModified": "2026-03-02T00:51:43.000Z",
       "tags": [
         "transformers",
@@ -25721,12 +25737,12 @@
         }
       ],
       "spaces": [
-        "RioShiina/ImageGen",
         "pliny-the-prompter/obliteratus",
-        "hugging-apps/juggernaut-moss-turbo",
-        "finebooks/bhl-ocr-leaderboard",
-        "VIDraft/AI-Model-Market",
+        "RioShiina/ImageGen",
         "fastgpu/vram-and-gpu-cost-calculator",
+        "hugging-apps/juggernaut-moss-turbo",
+        "VIDraft/AI-Model-Market",
+        "finebooks/bhl-ocr-leaderboard",
         "kandinskylab/Kandinsky-6.0-Pro-distill-5s",
         "hinablue/moss-image-asian-utopian",
         "bhuvikanaulani/deep_research_agent",
@@ -25835,8 +25851,8 @@
     },
     "qwen/qwen3.5-35b-a3b": {
       "id": "Qwen/Qwen3.5-35B-A3B",
-      "downloads": 776419,
-      "likes": 1564,
+      "downloads": 768906,
+      "likes": 1565,
       "lastModified": "2026-11-20T06:46:32.000Z",
       "tags": [
         "transformers",
@@ -26097,8 +26113,8 @@
     },
     "qwen/qwen3.5-27b": {
       "id": "Qwen/Qwen3.5-27B",
-      "downloads": 1422596,
-      "likes": 1092,
+      "downloads": 1424262,
+      "likes": 1093,
       "lastModified": "2026-11-20T06:46:35.000Z",
       "tags": [
         "transformers",
@@ -26238,8 +26254,8 @@
         }
       ],
       "spaces": [
-        "VIDraft/AI-Model-Market",
         "fastgpu/vram-and-gpu-cost-calculator",
+        "VIDraft/AI-Model-Market",
         "quantid/huggingface-official-benchmark-leaderboards",
         "embedl/hfviewer",
         "FINAL-Bench/all-bench-leaderboard",
@@ -26256,6 +26272,7 @@
         "pccayaan/l2gpt",
         "pythononlinegcc/onlinepython",
         "MaximoLopezChenlo/OncoAgent",
+        "baryonlabs/open-ko-s2s-leaderboard",
         "kieraisverybored/jlens-image",
         "PowerOfAPoint/AlfredAgent",
         "tog/GPUguesstimator",
@@ -26268,16 +26285,16 @@
         "sharmaadiyan/AIVector-Dev",
         "LogitCode/FlexChat",
         "jtowarek/KantBench-Dashboard",
-        "LogitCode/FlexChat-Gold",
-        "LogitCode/FlexChat-Warm",
         "LogitCode/FlexChat-terminal",
+        "LogitCode/FlexChat-Warm",
+        "LogitCode/FlexChat-Gold",
         "LogitCode/FlexChat-blue",
         "sharmaadiyan/AIVector-UAT",
-        "mayafree/EXAM-FINALBENCH5",
+        "mayafree/EXAM-FINALBENCH3",
+        "mayafree/EXAM-FINALBENCH2",
         "mayafree/EXAM-FINALBENCH",
         "mayafree/EXAM-FINALBENCH4",
-        "mayafree/EXAM-FINALBENCH2",
-        "mayafree/EXAM-FINALBENCH3",
+        "mayafree/EXAM-FINALBENCH5",
         "Alexandu/Qwen-Qwen3.5-27B",
         "FINAL-Bench/test-old",
         "pandharkrdeep/Syndicate_Scalar_Hacks",
@@ -26287,8 +26304,8 @@
         "Berlm/ppt_agent",
         "RushilGupta4/ppt_agent",
         "Babak89/Qwen-Qwen3.5-27B",
-        "Marceloizi/IziSpace-txt",
         "Nuanmanee/all-bench-leaderboard",
+        "Marceloizi/IziSpace-txt",
         "thongnguyen5999/mystery-arena",
         "millicentochieng/afridialeval",
         "RadicalNotionAI/modeldna",
@@ -26312,6 +26329,7 @@
         "hugging-apps/integral-9b",
         "agent-distillation-hf/agent-distill-race",
         "harryfrz/textseal-localized-repro",
+        "Neurips-2026-MLIntern-Repro/privacysim-qwen3-27b-reproduction",
         "Microck/qwen35-hopper-gated-delta-backward",
         "Neurips-2026-MLIntern-Repro/repro-2605.08019-reason-to-play"
       ],
@@ -26328,8 +26346,8 @@
     },
     "qwen/qwen3.5-27b:tee": {
       "id": "Qwen/Qwen3.5-27B",
-      "downloads": 1422596,
-      "likes": 1092,
+      "downloads": 1424262,
+      "likes": 1093,
       "lastModified": "2026-11-20T06:46:35.000Z",
       "tags": [
         "transformers",
@@ -26469,8 +26487,8 @@
         }
       ],
       "spaces": [
-        "VIDraft/AI-Model-Market",
         "fastgpu/vram-and-gpu-cost-calculator",
+        "VIDraft/AI-Model-Market",
         "quantid/huggingface-official-benchmark-leaderboards",
         "embedl/hfviewer",
         "FINAL-Bench/all-bench-leaderboard",
@@ -26487,6 +26505,7 @@
         "pccayaan/l2gpt",
         "pythononlinegcc/onlinepython",
         "MaximoLopezChenlo/OncoAgent",
+        "baryonlabs/open-ko-s2s-leaderboard",
         "kieraisverybored/jlens-image",
         "PowerOfAPoint/AlfredAgent",
         "tog/GPUguesstimator",
@@ -26543,6 +26562,7 @@
         "hugging-apps/integral-9b",
         "agent-distillation-hf/agent-distill-race",
         "harryfrz/textseal-localized-repro",
+        "Neurips-2026-MLIntern-Repro/privacysim-qwen3-27b-reproduction",
         "Microck/qwen35-hopper-gated-delta-backward",
         "Neurips-2026-MLIntern-Repro/repro-2605.08019-reason-to-play"
       ],
@@ -26559,7 +26579,7 @@
     },
     "qwen/qwen3.5-122b-a10b": {
       "id": "Qwen/Qwen3.5-122B-A10B",
-      "downloads": 131266,
+      "downloads": 128538,
       "likes": 611,
       "lastModified": "2026-04-24T03:55:23.000Z",
       "tags": [
@@ -26794,6 +26814,7 @@
         "shiva0013/YT-AI-Automation",
         "RehamAAhmed/Matching_and_Damage",
         "RehamAAhmed/inspection-website",
+        "baryonlabs/open-ko-s2s-leaderboard",
         "quaedra/best-local-llm-for-your-gpu",
         "tog/GPUguesstimator",
         "mohamed115/QWEN-3_5-CHAT",
@@ -26854,7 +26875,7 @@
     },
     "qwen/qwen3.5-397b-a17b": {
       "id": "Qwen/Qwen3.5-397B-A17B",
-      "downloads": 134245,
+      "downloads": 131346,
       "likes": 1578,
       "lastModified": "2026-04-24T05:51:23.000Z",
       "tags": [
@@ -27356,8 +27377,8 @@
     },
     "z-ai/glm-5": {
       "id": "zai-org/GLM-5",
-      "downloads": 147788,
-      "likes": 2011,
+      "downloads": 141367,
+      "likes": 2013,
       "lastModified": "2026-08-11T07:36:34.000Z",
       "tags": [
         "transformers",
@@ -28343,8 +28364,8 @@
         "Kodacoda/obliteratus",
         "ai-coscientist/ablation-bench",
         "hsinjululu/huggingface-official-benchmark-leaderboards",
-        "akhaliq/inferenceprovidersrankings",
         "Djebbi/zai-org-GLM-5",
+        "akhaliq/inferenceprovidersrankings",
         "doyonji/glm",
         "YuZijie123/myyy-woof",
         "ausntmarzi/final-bench-Proprietary",
@@ -28385,15 +28406,15 @@
         "shanmy/First_agent_template",
         "VA000/zai-org-GLM-5",
         "onewayto/water2",
-        "fantos/Leaderboard",
         "ginipick/Leaderboard",
         "openfree/Leaderboard",
+        "fantos/Leaderboard",
         "Linacre/anycoder",
         "stukgum/zai-org-GLM-5",
         "onewayto/water3",
-        "arunachalam0606/nvidia-proxy-hf-nvm-google",
         "Ganesh1411/nvidia-proxy-hf-nvm-google",
         "BikoRiko/anycoder",
+        "arunachalam0606/nvidia-proxy-hf-nvm-google",
         "Kamal9597/nvidia-proxy-hf-nvm-google",
         "Rashmi252/zai-org-GLM-5",
         "HankforHuggingface/zai-org-GLM-5",
@@ -28401,17 +28422,17 @@
         "YUOH988/zai-org-GLM-5",
         "z4iXsECHS6ND-heighTSAI-INSEGCSyX6T-SYS-ROD/anycoder",
         "radinbest2/zai-org-GLM-5",
-        "Kamalkshs82/zai-org-GLM-5odie",
         "Kamalkshs82/zai-org-GLM-5",
+        "Kamalkshs82/zai-org-GLM-5odie",
         "COUNTfrogula/count-frogula-ai-integration",
         "Laurent-67370/zai-org-GLM-5",
         "zhangzhanh/zai-org-GLM-5",
         "andlic/zai-org-GLM-5",
         "crabander/anycoder",
         "Galaxydude2/anycoder",
+        "Saksak65/ai",
         "Saksak65/Chat",
         "cw4444/obliteratus",
-        "Saksak65/ai",
         "kalmuahlaunda/obliteratus",
         "mayafree/all-bench",
         "sub314xxl/obliteratus",
@@ -28440,7 +28461,7 @@
     },
     "qwen/qwen3-coder-next": {
       "id": "Qwen/Qwen3-Coder-Next",
-      "downloads": 368804,
+      "downloads": 368358,
       "likes": 1756,
       "lastModified": "2026-02-03T16:16:38.000Z",
       "tags": [
@@ -28710,8 +28731,8 @@
         "wajahat-ali-mir-dev/anycoder",
         "WCY520/Qwen-Qwen3-Coder-Next",
         "uolivares/Qwen-Qwen3-Coder-Next",
-        "zxc4wewewe/Qwen-Qwen3-Coder-Next",
         "VLADIMIROFF777/Qwen-Qwen3-Coder-Next",
+        "zxc4wewewe/Qwen-Qwen3-Coder-Next",
         "VikVib/ai",
         "MadhavRupala/anycoder",
         "new421/Qwen-Qwen3-Coder-Next",
@@ -28727,36 +28748,36 @@
         "Galaxydude2/anycoder",
         "bugdegh3/Qwen-Qwen3-Coder-Next",
         "maretes/Qwen-Qwen3-Coder-Next",
-        "Saksak65/ai",
         "Saksak65/Chat",
+        "Saksak65/ai",
         "manarsaber11/faq-rag-assistant",
         "LogitCode/FlexChat",
         "bassetone/anycoder",
-        "LogitCode/FlexChat-Gold",
-        "LogitCode/FlexChat-Warm",
         "LogitCode/FlexChat-terminal",
+        "LogitCode/FlexChat-Warm",
+        "LogitCode/FlexChat-Gold",
         "LogitCode/FlexChat-blue",
         "InnarV/Qwen-Qwen3-Coder-Next",
         "AJ3S/anycoder",
         "HA178/Qwen-Qwen3-Coder-Next",
-        "JTTTU/Qwen-Qwen3-Coder-Next",
         "DeusaVE/Qwen-Qwen3-Coder-Next",
+        "JTTTU/Qwen-Qwen3-Coder-Next",
         "Krissukas/Qwen-Qwen3-Coder-Next",
         "aiclass2026/anycoder",
-        "ashlarch100/anycoder",
         "ankur030685/coder1",
+        "ashlarch100/anycoder",
         "ankur030685/anycoder",
-        "binsmat/anycoder",
-        "ashlarch100/anycoder2",
         "AIMLAtul/anycoder",
+        "ashlarch100/anycoder2",
+        "binsmat/anycoder",
         "ahsan0786/qwen3_coder",
         "baraasallout/live1",
         "Nana92/Qwen-Qwen3-Coder-Next",
         "margelle/Qwen-Qwen3-Coder-Next",
         "Lx4n/anycoder",
         "ssanjay22/anycoder",
-        "jesmart/Qwen-Qwen3-Coder-Next",
         "z4iXsECHS6ND-heighTSAI-INSEGCSyX6T-SYS-ROD/VOODOO.CO.OLDOlIUX",
+        "jesmart/Qwen-Qwen3-Coder-Next",
         "yuan111556/ai",
         "chatun813/agent_course_demo01",
         "yobro4619/quant-research-env",
@@ -28779,7 +28800,7 @@
     },
     "moonshotai/kimi-k2.5": {
       "id": "moonshotai/Kimi-K2.5",
-      "downloads": 268778,
+      "downloads": 266924,
       "likes": 2572,
       "lastModified": "2026-11-20T02:36:04.000Z",
       "tags": [
@@ -29259,7 +29280,7 @@
     },
     "z-ai/glm-4.7-flash": {
       "id": "zai-org/GLM-4.7-Flash",
-      "downloads": 865953,
+      "downloads": 831726,
       "likes": 1864,
       "lastModified": "2026-01-29T08:06:19.000Z",
       "tags": [
@@ -29618,8 +29639,8 @@
     },
     "z-ai/glm-4.7": {
       "id": "zai-org/GLM-4.7",
-      "downloads": 46482,
-      "likes": 1952,
+      "downloads": 45424,
+      "likes": 1953,
       "lastModified": "2026-01-29T08:05:58.000Z",
       "tags": [
         "transformers",
@@ -30079,14 +30100,14 @@
         "Jemo215/anycoder2",
         "ramirosolis/ai",
         "tarunthethor/anycoder",
-        "inigovaldorin/ai",
         "ablogg/Tools",
-        "AnyCoderaw/anycoder",
+        "inigovaldorin/ai",
         "00Boobs00/Tools",
+        "AnyCoderaw/anycoder",
         "frank1313/zai-org-GLM-4.7",
         "tariqimani/ai",
-        "hikapi/ai",
         "DamianRoss/ai",
+        "hikapi/ai",
         "siakatara/ai",
         "wilsonses/ai",
         "deneme0948/zai-org-GLM-4.7",
@@ -30097,8 +30118,8 @@
         "Diehard704/anycoder",
         "Amitda/anycoder",
         "handarujati/llm_comparison",
-        "hfnz/app",
         "amanpmx/anycoder",
+        "hfnz/app",
         "Kalibro/ai",
         "SampleCraft/hi"
       ],
@@ -30115,7 +30136,7 @@
     },
     "z-ai/glm-4.6v": {
       "id": "zai-org/GLM-4.6V",
-      "downloads": 6748,
+      "downloads": 6636,
       "likes": 399,
       "lastModified": "2025-12-09T05:34:59.000Z",
       "tags": [
@@ -30341,8 +30362,8 @@
         "weiyi0119/DeepOperateAI",
         "aitekphsoftware/zai-org-GLM-4.6V",
         "shivay00001/codeasy",
-        "carlosdimare/zai-org-GLM-4.6V",
         "AleksKola874/anycoder",
+        "carlosdimare/zai-org-GLM-4.6V",
         "AlexanderOG/anycoder",
         "vakilrathod67/ai",
         "KN3AUX-CODE/anycoder",
@@ -30367,8 +30388,8 @@
         "inigovaldorin/ai",
         "AnyCoderaw/anycoder",
         "tariqimani/ai",
-        "DamianRoss/ai",
         "hikapi/ai",
+        "DamianRoss/ai",
         "siakatara/ai",
         "wilsonses/ai",
         "hekergod11/AI-Playground",
@@ -30405,17 +30426,17 @@
         "z4iXsECHS6ND-heighTSAI-INSEGCSyX6T-SYS-ROD/anycoder",
         "crabander/anycoder",
         "Galaxydude2/anycoder",
-        "Saksak65/Chat",
         "Saksak65/ai",
+        "Saksak65/Chat",
         "bassetone/anycoder",
         "AJ3S/anycoder",
         "aiclass2026/anycoder",
-        "ankur030685/coder1",
         "ashlarch100/anycoder",
+        "ankur030685/coder1",
         "ankur030685/anycoder",
-        "AIMLAtul/anycoder",
-        "ashlarch100/anycoder2",
         "binsmat/anycoder",
+        "ashlarch100/anycoder2",
+        "AIMLAtul/anycoder",
         "Lx4n/anycoder",
         "ssanjay22/anycoder",
         "z4iXsECHS6ND-heighTSAI-INSEGCSyX6T-SYS-ROD/VOODOO.CO.OLDOlIUX",
@@ -30436,7 +30457,7 @@
     },
     "mistralai/ministral-14b-2512": {
       "id": "mistralai/Ministral-3-14B-Instruct-2512",
-      "downloads": 235763,
+      "downloads": 235269,
       "likes": 354,
       "lastModified": "2026-11-24T08:49:19.000Z",
       "tags": [
@@ -30594,7 +30615,7 @@
     },
     "mistralai/ministral-8b-2512": {
       "id": "mistralai/Ministral-3-8B-Instruct-2512",
-      "downloads": 67344,
+      "downloads": 66473,
       "likes": 231,
       "lastModified": "2026-11-24T08:49:00.000Z",
       "tags": [
@@ -30734,7 +30755,8 @@
         "Geraldine/humatheque-POC-beta",
         "pranaysuyash/shopstack",
         "Geraldine/humatheque-POC-Atelier",
-        "hplisiecki/pinocchio-inventory-explorer"
+        "hplisiecki/pinocchio-inventory-explorer",
+        "mucahitrtn/repro-2604.06377-master-key"
       ],
       "createdAt": "2025-10-31T08:43:35.000Z",
       "safetensors": {
@@ -30748,7 +30770,7 @@
     },
     "mistralai/ministral-8b-2512:batch": {
       "id": "mistralai/Ministral-3-8B-Instruct-2512",
-      "downloads": 67344,
+      "downloads": 66473,
       "likes": 231,
       "lastModified": "2026-11-24T08:49:00.000Z",
       "tags": [
@@ -30888,7 +30910,8 @@
         "Geraldine/humatheque-POC-beta",
         "pranaysuyash/shopstack",
         "Geraldine/humatheque-POC-Atelier",
-        "hplisiecki/pinocchio-inventory-explorer"
+        "hplisiecki/pinocchio-inventory-explorer",
+        "mucahitrtn/repro-2604.06377-master-key"
       ],
       "createdAt": "2025-10-31T08:43:35.000Z",
       "safetensors": {
@@ -30902,7 +30925,7 @@
     },
     "mistralai/ministral-3b-2512": {
       "id": "mistralai/Ministral-3-3B-Instruct-2512",
-      "downloads": 87405,
+      "downloads": 88583,
       "likes": 309,
       "lastModified": "2026-11-24T08:48:36.000Z",
       "tags": [
@@ -31061,7 +31084,7 @@
     },
     "mistralai/mistral-large-2512": {
       "id": "mistralai/Mistral-Large-3-675B-Instruct-2512",
-      "downloads": 3532,
+      "downloads": 3492,
       "likes": 253,
       "lastModified": "2026-11-24T08:10:12.000Z",
       "tags": [
@@ -32088,7 +32111,7 @@
     },
     "mistralai/mistral-large-2512:batch": {
       "id": "mistralai/Mistral-Large-3-675B-Instruct-2512",
-      "downloads": 3532,
+      "downloads": 3492,
       "likes": 253,
       "lastModified": "2026-11-24T08:10:12.000Z",
       "tags": [
@@ -33044,8 +33067,8 @@
         "ramirosolis/ai",
         "inigovaldorin/ai",
         "tariqimani/ai",
-        "DamianRoss/ai",
         "hikapi/ai",
+        "DamianRoss/ai",
         "siakatara/ai",
         "wilsonses/ai",
         "AlekseyCalvin/LYRICAL_Chain_of_Translations",
@@ -33066,11 +33089,11 @@
         "AdarshJi/MD",
         "VikVib/ai",
         "siddhant3646/ResumeMaker",
-        "AdarshJi/IMGDEPLOY",
         "siddhant3646/ResumeMakerHugginFace",
+        "AdarshJi/IMGDEPLOY",
+        "Saksak65/ai",
         "Saksak65/Chat",
         "cw4444/obliteratus",
-        "Saksak65/ai",
         "RGMC98/mistralHackaton2026",
         "kalmuahlaunda/obliteratus",
         "sub314xxl/obliteratus",
@@ -33115,8 +33138,8 @@
     },
     "deepseek/deepseek-v3.2": {
       "id": "deepseek-ai/DeepSeek-V3.2",
-      "downloads": 14500063,
-      "likes": 1528,
+      "downloads": 14776023,
+      "likes": 1530,
       "lastModified": "2025-12-01T11:04:59.000Z",
       "tags": [
         "transformers",
@@ -33785,8 +33808,8 @@
         }
       ],
       "spaces": [
-        "VIDraft/AI-Model-Market",
         "fastgpu/vram-and-gpu-cost-calculator",
+        "VIDraft/AI-Model-Market",
         "g423/ascii-animation-studio",
         "enzostvs/deepsite",
         "hadadxyz/ai",
@@ -33900,7 +33923,7 @@
     },
     "mistralai/voxtral-small-24b-2507": {
       "id": "mistralai/Voxtral-Small-24B-2507",
-      "downloads": 7408,
+      "downloads": 7499,
       "likes": 551,
       "lastModified": "2025-12-20T23:34:49.000Z",
       "tags": [
@@ -34060,8 +34083,8 @@
     },
     "qwen/qwen3-vl-8b-instruct": {
       "id": "Qwen/Qwen3-VL-8B-Instruct",
-      "downloads": 3415342,
-      "likes": 1236,
+      "downloads": 3327790,
+      "likes": 1238,
       "lastModified": "2025-10-15T16:16:59.000Z",
       "tags": [
         "transformers",
@@ -34182,13 +34205,13 @@
       ],
       "spaces": [
         "RioShiina/ImageGen",
-        "VIDraft/AI-Model-Market",
         "fastgpu/vram-and-gpu-cost-calculator",
-        "smolagents/computer-use-agent",
+        "VIDraft/AI-Model-Market",
         "Lakonik/AsymFLUX.2-klein",
         "ibyteohdear/miniMAX-image",
         "alaub/uqied",
         "prithivMLmods/Qwen3-VL-Outpost",
+        "smolagents/computer-use-agent",
         "embedl/hfviewer",
         "artificialguybr/qwen-vl",
         "microsoft/mage-flow",
@@ -34294,7 +34317,7 @@
     },
     "qwen/qwen3-vl-30b-a3b-instruct": {
       "id": "Qwen/Qwen3-VL-30B-A3B-Instruct",
-      "downloads": 249203,
+      "downloads": 248314,
       "likes": 626,
       "lastModified": "2025-11-26T13:18:04.000Z",
       "tags": [
@@ -34442,9 +34465,9 @@
       ],
       "spaces": [
         "fastgpu/vram-and-gpu-cost-calculator",
-        "smolagents/computer-use-agent",
         "Nikit-K/kynex-extract",
         "alaub/uqied",
+        "smolagents/computer-use-agent",
         "nvidia/Cosmos3-Action-Viewer",
         "Nymbo/Serverless-TextGen-Hub",
         "ginigen-ai/open-router-leaderboard",
@@ -34479,9 +34502,9 @@
         "ruoxi01/chat-helper",
         "yoav2026/PhishingLLM",
         "LogitCode/FlexChat",
-        "LogitCode/FlexChat-terminal",
-        "LogitCode/FlexChat-Warm",
         "LogitCode/FlexChat-Gold",
+        "LogitCode/FlexChat-Warm",
+        "LogitCode/FlexChat-terminal",
         "LogitCode/FlexChat-blue",
         "liaoweiduo/SAE-explorer-dev",
         "hanabhi/gridworld-env",
@@ -34549,7 +34572,7 @@
     },
     "z-ai/glm-4.6": {
       "id": "zai-org/GLM-4.6",
-      "downloads": 16611,
+      "downloads": 15836,
       "likes": 1235,
       "lastModified": "2025-09-30T10:17:45.000Z",
       "tags": [
@@ -34956,8 +34979,8 @@
         "quaedra/best-local-llm-for-your-gpu",
         "bor/counting_words",
         "banyiee/deepsite",
-        "Humbl3m33/vibecoderv3",
         "ajajjajajaja/glm4.6-free-unlimited-chatbot",
+        "Humbl3m33/vibecoderv3",
         "acecalisto3/Gollm",
         "deivissonfloriano/fyla-gpt-4.6",
         "Rizzky/zai-org-GLM-4.6",
@@ -34975,9 +34998,9 @@
         "rsah3798/zai-org-GLM-4.6-mount-everest-submit",
         "mefistoz/zai-org-GLM-4.6",
         "abdullah8844/deepsite",
+        "Fretful/glm4.6-free-unlimited-chatbot",
         "Fretful/GLM-4.6-Vers",
         "Fretful/Image-Generator-Free",
-        "Fretful/glm4.6-free-unlimited-chatbot",
         "aymenhhh/deepsite-copy",
         "Realmeas/deepsite",
         "Open-Hat-Lab/Paint-Simulator",
@@ -35037,7 +35060,7 @@
     },
     "deepseek/deepseek-v3.2-exp": {
       "id": "deepseek-ai/DeepSeek-V3.2-Exp",
-      "downloads": 81271,
+      "downloads": 76276,
       "likes": 1004,
       "lastModified": "2025-11-18T02:39:54.000Z",
       "tags": [
@@ -35713,15 +35736,15 @@
         "makopin229/homework-ai-chat",
         "ohioipj/deepseek-ai-DeepSeek-V3.2-Exp",
         "FaceAce1/deepseek-ai-DeepSeek-V3.2-Exp",
-        "vatsaljain19/YoutubeRAG",
         "Ugottaloveit/deepseek-ai-DeepSeek-V3.2-Exp",
         "Nitin66666666/deepseek-ai-DeepSeek-V3.2-Exp",
+        "vatsaljain19/YoutubeRAG",
         "Prodigy16/deepseek",
-        "Xavernox/deepseek-ai-DeepSeek-V3.2-Exp",
         "wailasad/deepseek-ai-DeepSeek-V3.2-Exp",
+        "Xavernox/deepseek-ai-DeepSeek-V3.2-Exp",
         "sench145/deepseek-ai-DeepSeek-V3.2-Exp",
-        "chiragtirth/abs",
         "chiragtirth/deepseek-ai-DeepSeek-V3.2-Exp",
+        "chiragtirth/abs",
         "369KG/KAVINAPPERS",
         "qweqweqqqq/deepseek-ai-DeepSeek-V3.2-Exp",
         "AnkhLP/deepsite",
@@ -35760,12 +35783,12 @@
         "AbobusAmogus228/deepseek-ai-DeepSeek-V3.2-Exp",
         "play7284/smolagents",
         "freddyaboulton/karpathy-llm-council",
-        "guohongface/deepseek-ai-DeepSeek-V3.2-Exp",
         "hub123456/deepseek-ai-DeepSeek-V3.2-Exp",
+        "guohongface/deepseek-ai-DeepSeek-V3.2-Exp",
         "CatoG/CG_AskPDF",
         "Wftguvhidh/deepseek-ai-DeepSeek-V3.2-Exp",
-        "yijedoy688/chatbot-ac02-cs386",
         "AiCoderv2/anycoder",
+        "yijedoy688/chatbot-ac02-cs386",
         "shoudlere/anycoder",
         "Mmdv2/deepseek-ai-DeepSeek-V3.2-Exp",
         "CodeByBB/anycoder",
@@ -35786,7 +35809,7 @@
     },
     "qwen/qwen3-vl-235b-a22b-instruct": {
       "id": "Qwen/Qwen3-VL-235B-A22B-Instruct",
-      "downloads": 223430,
+      "downloads": 214153,
       "likes": 426,
       "lastModified": "2025-11-26T13:18:18.000Z",
       "tags": [
@@ -36183,9 +36206,9 @@
       "spaces": [
         "black-forest-labs/flux-3-image-klein",
         "fastgpu/vram-and-gpu-cost-calculator",
-        "smolagents/computer-use-agent",
         "hadadxyz/ai",
         "umint/ai",
+        "smolagents/computer-use-agent",
         "nvidia/Cosmos3-Action-Viewer",
         "ginigen-ai/open-router-leaderboard",
         "burtenshaw/qwen-atari",
@@ -36294,7 +36317,7 @@
     },
     "deepseek/deepseek-v3.1-terminus": {
       "id": "deepseek-ai/DeepSeek-V3.1-Terminus",
-      "downloads": 7728,
+      "downloads": 7603,
       "likes": 369,
       "lastModified": "2025-09-29T01:52:07.000Z",
       "tags": [
@@ -37006,8 +37029,8 @@
         "PatrickRedStar/MultiAgentLogsAnalyze",
         "Exched/DeepSeek_Coder",
         "tariqimani/ai",
-        "DamianRoss/ai",
         "hikapi/ai",
+        "DamianRoss/ai",
         "siakatara/ai",
         "wilsonses/ai",
         "hekergod11/AI-Playground",
@@ -37025,8 +37048,8 @@
         "timiu999/ai",
         "aryanofficial/DeepSeek_Coder",
         "VikVib/ai",
-        "Saksak65/Chat",
         "Saksak65/ai",
+        "Saksak65/Chat",
         "GHHG10/DeepSite",
         "EATosin/axiom-engine-api",
         "yuan111556/ai",
@@ -37051,7 +37074,7 @@
     },
     "qwen/qwen3-next-80b-a3b-instruct": {
       "id": "Qwen/Qwen3-Next-80B-A3B-Instruct",
-      "downloads": 122449,
+      "downloads": 122871,
       "likes": 1025,
       "lastModified": "2025-09-17T06:57:40.000Z",
       "tags": [
@@ -37390,7 +37413,7 @@
     },
     "nousresearch/hermes-4-405b": {
       "id": "NousResearch/Hermes-4-405B",
-      "downloads": 3920,
+      "downloads": 3832,
       "likes": 99,
       "lastModified": "2025-09-02T04:17:04.000Z",
       "tags": [
@@ -38150,7 +38173,7 @@
     },
     "deepseek/deepseek-chat-v3.1": {
       "id": "deepseek-ai/DeepSeek-V3.1",
-      "downloads": 425515,
+      "downloads": 443214,
       "likes": 836,
       "lastModified": "2025-09-05T11:30:15.000Z",
       "tags": [
@@ -38899,7 +38922,7 @@
     },
     "z-ai/glm-4.5v": {
       "id": "zai-org/GLM-4.5V",
-      "downloads": 18362,
+      "downloads": 18391,
       "likes": 727,
       "lastModified": "2025-10-25T13:20:10.000Z",
       "tags": [
@@ -39183,7 +39206,7 @@
     },
     "qwen/qwen3-coder-30b-a3b-instruct": {
       "id": "Qwen/Qwen3-Coder-30B-A3B-Instruct",
-      "downloads": 1788880,
+      "downloads": 1778585,
       "likes": 1364,
       "lastModified": "2025-12-03T08:05:17.000Z",
       "tags": [
@@ -39337,8 +39360,8 @@
         }
       ],
       "spaces": [
-        "VIDraft/AI-Model-Market",
         "fastgpu/vram-and-gpu-cost-calculator",
+        "VIDraft/AI-Model-Market",
         "g423/ascii-animation-studio",
         "infinite-dataset-hub/infinite-dataset-hub",
         "Neurips-2026-MLIntern-Repro/repro-2510.01285-blackboard-file-discovery",
@@ -39450,8 +39473,8 @@
     },
     "qwen/qwen3-30b-a3b-instruct-2507": {
       "id": "Qwen/Qwen3-30B-A3B-Instruct-2507",
-      "downloads": 717407,
-      "likes": 846,
+      "downloads": 714344,
+      "likes": 847,
       "lastModified": "2025-09-17T06:56:43.000Z",
       "tags": [
         "transformers",
@@ -39606,7 +39629,6 @@
       ],
       "spaces": [
         "fastgpu/vram-and-gpu-cost-calculator",
-        "hf-skills/hf-jobs",
         "Alibaba-NLP/Tongyi-DeepResearch",
         "ginigen-ai/open-router-leaderboard",
         "qimma/leaderboard",
@@ -39621,6 +39643,7 @@
         "rhiannon-dowling/History_of_Europe_Industrialization_and_Labor",
         "andiesilva/ENG328",
         "randrewsv/ai-debate",
+        "hf-skills/hf-jobs",
         "Kqp1227/AttrLLM",
         "Kqp1227/AttrLLM_Studio",
         "build-small-hackathon/unstuck",
@@ -39630,6 +39653,7 @@
         "lmingla/Precalculus-Functions-Applications",
         "build-small-hackathon/mind-of-tashi-env",
         "build-small-hackathon/one-red-paperclip",
+        "baryonlabs/open-ko-s2s-leaderboard",
         "quaedra/best-local-llm-for-your-gpu",
         "bryanUzoatu/externalitybench",
         "VNS12/Task3_ResearchAnalyses",
@@ -39657,17 +39681,17 @@
         "FUDHSB/BettaFish-API",
         "pelmorex/personalization-distillation-qwen35-35b",
         "LogitCode/FlexChat",
-        "LogitCode/FlexChat-Gold",
-        "LogitCode/FlexChat-Warm",
         "LogitCode/FlexChat-terminal",
+        "LogitCode/FlexChat-Warm",
+        "LogitCode/FlexChat-Gold",
         "LogitCode/FlexChat-blue",
         "miyuki2026/llm_eval_system",
         "mnadell/English2004brainstormer",
         "NexusNebula654/chatui-helper",
         "mnadell/English2004Brainstormer2",
         "gpu2grid/live",
-        "shmr90661/haven-ai-backend",
         "Toadied/agent",
+        "shmr90661/haven-ai-backend",
         "YiruSHA/job-search-agent",
         "G-SaiVishwas/dronecaptureops-gym",
         "jw-tools/jw-search",
@@ -39701,7 +39725,9 @@
         "Neurips-2026-MLIntern-Repro/trajeval-workflow-graph-2606-17541",
         "farceexowatt/unblocksim-halo-v3",
         "deadbydawn101/Halo-Comp-Gemma4-E4B-Writeup",
-        "iamaakar/asl-puppet-halo"
+        "iamaakar/asl-puppet-halo",
+        "queelius/gptoss-harmony-mirage-arena",
+        "Akisayo/halo-gemma4-medsafety-writeup"
       ],
       "createdAt": "2025-07-28T07:31:27.000Z",
       "safetensors": {
@@ -39715,7 +39741,7 @@
     },
     "z-ai/glm-4.5": {
       "id": "zai-org/GLM-4.5",
-      "downloads": 183698,
+      "downloads": 187434,
       "likes": 1409,
       "lastModified": "2025-08-11T13:27:03.000Z",
       "tags": [
@@ -40090,6 +40116,7 @@
       ],
       "spaces": [
         "jairwaal/image",
+        "OzanMhrc/turkish-tokenizer-tax",
         "zai-org/GLM-4.5-Space",
         "ginigen-ai/open-router-leaderboard",
         "Tigasturned/GLM-4.5-WebDev",
@@ -40187,8 +40214,7 @@
         "MadhavRupala/anycoder",
         "kakatys2009/zai-org-GLM-4.5",
         "123dad/GLM-4.5",
-        "armaansingh752k1/Image_generator_Docker",
-        "Wrzzzrzr/MeinKleinerAssi"
+        "armaansingh752k1/Image_generator_Docker"
       ],
       "createdAt": "2025-07-20T03:25:36.000Z",
       "safetensors": {
@@ -40202,7 +40228,7 @@
     },
     "z-ai/glm-4.5-air": {
       "id": "zai-org/GLM-4.5-Air",
-      "downloads": 280776,
+      "downloads": 273432,
       "likes": 647,
       "lastModified": "2025-08-11T13:25:37.000Z",
       "tags": [
@@ -40482,8 +40508,8 @@
     },
     "qwen/qwen3-coder": {
       "id": "Qwen/Qwen3-Coder-480B-A35B-Instruct",
-      "downloads": 49891,
-      "likes": 1389,
+      "downloads": 51495,
+      "likes": 1390,
       "lastModified": "2025-08-21T10:18:07.000Z",
       "tags": [
         "transformers",
@@ -41310,8 +41336,8 @@
         }
       ],
       "spaces": [
-        "lvwerra/jupyter-agent-2",
         "fastgpu/vram-and-gpu-cost-calculator",
+        "lvwerra/jupyter-agent-2",
         "g423/ascii-animation-studio",
         "jairwaal/image",
         "quantid/huggingface-official-benchmark-leaderboards",
@@ -41423,7 +41449,7 @@
     },
     "qwen/qwen3-235b-a22b-2507": {
       "id": "Qwen/Qwen3-235B-A22B-Instruct-2507",
-      "downloads": 26521,
+      "downloads": 25836,
       "likes": 810,
       "lastModified": "2025-09-17T06:52:55.000Z",
       "tags": [
@@ -41996,7 +42022,7 @@
     },
     "mistralai/mistral-small-3.2-24b-instruct": {
       "id": "mistralai/Mistral-Small-3.2-24B-Instruct-2506",
-      "downloads": 112989,
+      "downloads": 113503,
       "likes": 631,
       "lastModified": "2025-12-22T10:16:55.000Z",
       "tags": [
@@ -42197,7 +42223,7 @@
     },
     "deepseek/deepseek-r1-0528": {
       "id": "deepseek-ai/DeepSeek-R1-0528",
-      "downloads": 144820,
+      "downloads": 147240,
       "likes": 2458,
       "lastModified": "2025-05-29T11:37:44.000Z",
       "tags": [
@@ -42893,15 +42919,15 @@
         "philip11/gen-ai-chat",
         "Dan7152/deepseek-ai-DeepSeek-R1-0528",
         "akiko19191/Better_tool_calling",
-        "Sourav2992/deepseek-ai-DeepSeek-R1-0528",
         "AGNIRO/deepseek-ai-DeepSeek-R1-0528",
+        "Sourav2992/deepseek-ai-DeepSeek-R1-0528",
         "Jpete20001/deepseek-ai-DeepSeek-R1-0528",
         "adminaitekchat/deepseek-ai-DeepSeek-R1-0528",
         "v3nex-x3/deepseek-ai-DeepSeek-R1-0528",
         "Alan123G/deepseek-ai-DeepSeek-R1-0528",
         "justadri23/movidik",
-        "indraw111/deepseek-ai-DeepSeek-R1-0528",
         "mohisqq/deepseek-ai-DeepSeek-R1-0528",
+        "indraw111/deepseek-ai-DeepSeek-R1-0528",
         "anubisweb/deepseek-ai-DeepSeek-R1-0528",
         "SpinxCreator/DeepWeb",
         "hamdylove/deepseek-chat-ui",
@@ -42932,8 +42958,8 @@
     },
     "meta-llama/llama-guard-4-12b": {
       "id": "meta-llama/Llama-Guard-4-12B",
-      "downloads": 166704,
-      "likes": 141,
+      "downloads": 161297,
+      "likes": 142,
       "lastModified": "2025-04-29T18:14:44.000Z",
       "tags": [
         "transformers",
@@ -43211,7 +43237,7 @@
     },
     "qwen/qwen3-30b-a3b": {
       "id": "Qwen/Qwen3-30B-A3B",
-      "downloads": 1005662,
+      "downloads": 1012100,
       "likes": 977,
       "lastModified": "2025-07-26T03:45:17.000Z",
       "tags": [
@@ -43364,8 +43390,8 @@
       ],
       "spaces": [
         "pliny-the-prompter/obliteratus",
-        "HuggingFaceSwarms/scaling-swarms",
         "fastgpu/vram-and-gpu-cost-calculator",
+        "HuggingFaceSwarms/scaling-swarms",
         "nyamberekimeu/Qwen3-Token-Counter",
         "aiqtech/LLM-Token-Visual",
         "MaziyarPanahi/FACTS-Leaderboard",
@@ -43391,6 +43417,7 @@
         "matthewbarberdev/midiCP",
         "ReallyFloppyPenguin/AICodepen",
         "bluemoonsoldout/llm-cal",
+        "james56352025/LLM-KV-cache-calculator-Fork",
         "mlanvvs/fitcheck",
         "lvwerra/ai-news",
         "Jpete20001/Fygh",
@@ -43408,7 +43435,6 @@
         "bk2007/SocialGuard-RL",
         "tillu-AI/tillu-unified",
         "robomotic/world-cup-oracle",
-        "james56352025/LLM-KV-cache-calculator-Fork",
         "RavichandranJ/obliteratus",
         "S-Dreamer/obliteratus",
         "AlanaSky/asgaard",
@@ -43476,8 +43502,8 @@
     },
     "qwen/qwen3-14b": {
       "id": "Qwen/Qwen3-14B",
-      "downloads": 12979473,
-      "likes": 562,
+      "downloads": 12921260,
+      "likes": 564,
       "lastModified": "2025-07-26T03:49:23.000Z",
       "tags": [
         "transformers",
@@ -43604,11 +43630,10 @@
         }
       ],
       "spaces": [
-        "VIDraft/AI-Model-Market",
         "fastgpu/vram-and-gpu-cost-calculator",
         "HuggingFaceBio/Carbon-X-Release",
+        "VIDraft/AI-Model-Market",
         "nyamberekimeu/Qwen3-Token-Counter",
-        "AngeloUNIMI/document_exam_trainer",
         "embedl/hfviewer",
         "aiqtech/LLM-Token-Visual",
         "ginigen-ai/open-router-leaderboard",
@@ -43633,6 +43658,7 @@
         "build-small-hackathon/rift-chronicles",
         "build-small-hackathon/legislation-explainer",
         "slovak-nlp/sk-bench-leaderboard",
+        "AngeloUNIMI/document_exam_trainer",
         "octooai/llm-vram-calculator",
         "Anshini/DataSciene_ChatBot",
         "Nurisslam/nurislam-chatbot",
@@ -43649,6 +43675,7 @@
         "build-small-hackathon/le-second",
         "build-small-hackathon/Hackathon-Idea-Forge-32B",
         "build-small-hackathon/EraEcho",
+        "baryonlabs/open-ko-s2s-leaderboard",
         "maubilli/best-local-model",
         "Genrius-AI/llm-vram-calculator",
         "HSR-Research-Agent/HSR_Research_Agent_Demo",
@@ -43702,8 +43729,7 @@
         "yarenty/Chat_tester",
         "kxr3n/agent",
         "tuandunghcmut/Qwen314-Private",
-        "alx-d/dox",
-        "masi98/heart_ai"
+        "alx-d/dox"
       ],
       "createdAt": "2025-04-27T03:42:45.000Z",
       "safetensors": {
@@ -43717,7 +43743,7 @@
     },
     "qwen/qwen3-32b": {
       "id": "Qwen/Qwen3-32B",
-      "downloads": 4394246,
+      "downloads": 4430758,
       "likes": 764,
       "lastModified": "2025-07-26T03:45:22.000Z",
       "tags": [
@@ -43869,11 +43895,13 @@
       ],
       "spaces": [
         "pliny-the-prompter/obliteratus",
-        "VIDraft/AI-Model-Market",
         "fastgpu/vram-and-gpu-cost-calculator",
-        "FlameF0X/Micro-ARC",
+        "VIDraft/AI-Model-Market",
         "nyamberekimeu/Qwen3-Token-Counter",
+        "FlameF0X/Micro-ARC",
         "gulhankarali/kerimbalci-chatbot",
+        "RheinIndustries/qwen4-multilingual-policy-study",
+        "intikhabahmadshah/Smart-Tender-FIDIC-Analyzer",
         "packyyy/ltx-uncensored-studio",
         "embedl/hfviewer",
         "fdaudens/podcast-jobs",
@@ -43965,9 +43993,7 @@
         "muzakkirhussain011/cx_ai_agent_v1",
         "emltechstudio/eml-tech-studio-api",
         "ai-department-lpnu/scientific-rag",
-        "ai-department-lpnu/paper-survey-agent",
-        "aefatcat/Chat_with_Documents",
-        "baeGil/calculus-agent"
+        "ai-department-lpnu/paper-survey-agent"
       ],
       "createdAt": "2025-04-27T03:52:59.000Z",
       "safetensors": {
@@ -43981,7 +44007,7 @@
     },
     "meta-llama/llama-4-maverick": {
       "id": "meta-llama/Llama-4-Maverick-17B-128E-Instruct",
-      "downloads": 21150,
+      "downloads": 21314,
       "likes": 534,
       "lastModified": "2025-05-22T23:46:12.000Z",
       "tags": [
@@ -44309,6 +44335,7 @@
         "pliny-the-prompter/obliteratus",
         "fastgpu/vram-and-gpu-cost-calculator",
         "jairwaal/image",
+        "intikhabahmadshah/Smart-Tender-FIDIC-Analyzer",
         "openfree/Llama-4-Maverick-17B-Research",
         "FINAL-Bench/all-bench-leaderboard",
         "openfree/Llama-4-Maverick-17B-Research-korea",
@@ -44404,8 +44431,7 @@
         "Vivek242424/meta-llama-Llama-4-Maverick-17B-128E-Instruct",
         "TejAndrewsACC/ACCEMULECTPLUS",
         "nagur-shareef-shaik/ScholarPulse",
-        "ncardian/DataCoder-AI",
-        "Udayxyz/meta-llama-Llama-4-Maverick-17B-128E-Instruct"
+        "ncardian/DataCoder-AI"
       ],
       "createdAt": "2025-04-01T22:17:20.000Z",
       "safetensors": {
@@ -44419,8 +44445,8 @@
     },
     "meta-llama/llama-4-scout": {
       "id": "meta-llama/Llama-4-Scout-17B-16E-Instruct",
-      "downloads": 105859,
-      "likes": 1404,
+      "downloads": 104654,
+      "likes": 1405,
       "lastModified": "2025-05-22T23:44:50.000Z",
       "tags": [
         "transformers",
@@ -44731,6 +44757,7 @@
         "pliny-the-prompter/obliteratus",
         "fastgpu/vram-and-gpu-cost-calculator",
         "jairwaal/image",
+        "intikhabahmadshah/Smart-Tender-FIDIC-Analyzer",
         "alaub/uqied",
         "openfree/Llama-4-Scout-17B-Research",
         "FINAL-Bench/all-bench-leaderboard",
@@ -44826,8 +44853,7 @@
         "Tonic/leaderboard_yourbench_Tonic_ESMA-Auto-Bench",
         "SATVIKGAUTAM/AI-Doctor-with-Vision-and-Voice",
         "Agents-MCP-Hackathon/mcp_drawittome",
-        "shivace007/ImageCommentary",
-        "grohiit/llm_evaluator"
+        "shivace007/ImageCommentary"
       ],
       "createdAt": "2025-04-02T13:34:17.000Z",
       "safetensors": {
@@ -44841,7 +44867,7 @@
     },
     "deepseek/deepseek-chat-v3-0324": {
       "id": "deepseek-ai/DeepSeek-V3-0324",
-      "downloads": 122162,
+      "downloads": 124860,
       "likes": 3144,
       "lastModified": "2025-03-27T04:01:53.000Z",
       "tags": [
@@ -45572,7 +45598,7 @@
     },
     "mistralai/mistral-small-3.1-24b-instruct": {
       "id": "mistralai/Mistral-Small-3.1-24B-Instruct-2503",
-      "downloads": 184602,
+      "downloads": 186664,
       "likes": 1383,
       "lastModified": "2026-11-24T08:09:18.000Z",
       "tags": [
@@ -45863,8 +45889,8 @@
     },
     "google/gemma-3-4b-it": {
       "id": "google/gemma-3-4b-it",
-      "downloads": 934508,
-      "likes": 1747,
+      "downloads": 927930,
+      "likes": 1752,
       "lastModified": "2025-03-21T20:20:53.000Z",
       "tags": [
         "transformers",
@@ -46061,8 +46087,8 @@
         "fukugawa/indiebot-arena",
         "jonaschua/gemma",
         "Didier/Vision_language_Gemma3",
-        "Rohit1412/AirGPT1.04b",
         "PegasusPedal/gemma-examples",
+        "Rohit1412/AirGPT1.04b",
         "snowkylin/refsheet_chat",
         "mohitkumarrajbadi/Finetune_Gemma_Model",
         "FilipeR/WAN-21-Test",
@@ -46089,6 +46115,7 @@
         "slairoom/sl-ai-generator",
         "specimba/nexus-os-lab",
         "ajsbsd/gemma-3-4b-it",
+        "baryonlabs/open-ko-s2s-leaderboard",
         "ColinGPT9/Clips-Studio",
         "dokster/scambreaker",
         "quaedra/best-local-llm-for-your-gpu",
@@ -46110,8 +46137,7 @@
         "BhumikaShetty/Gemma3bot",
         "gaganyatri/ai4bharat-server",
         "maycodes/Gemma-ID-Image-extracter",
-        "mayukhpankaj/Gemma-ID-extraction",
-        "iryahayri/gemma32"
+        "mayukhpankaj/Gemma-ID-extraction"
       ],
       "createdAt": "2025-02-20T21:20:07.000Z",
       "safetensors": {
@@ -46125,8 +46151,8 @@
     },
     "google/gemma-3-12b-it": {
       "id": "google/gemma-3-12b-it",
-      "downloads": 350305,
-      "likes": 946,
+      "downloads": 340615,
+      "likes": 948,
       "lastModified": "2025-03-21T20:28:56.000Z",
       "tags": [
         "transformers",
@@ -46351,6 +46377,7 @@
         "ajsbsd/image2video",
         "adityabro124/corvia-backend",
         "vinhAIO/chatAIO",
+        "baryonlabs/open-ko-s2s-leaderboard",
         "Jacobo/zetema",
         "RavichandranJ/obliteratus",
         "S-Dreamer/obliteratus",
@@ -46380,8 +46407,7 @@
         "Nostraiss/Final_Assignment_Template",
         "feyzamiynat/gemmaModel",
         "alvarog1318/KD_USAC",
-        "jhonnygomez88/hevy_analytics",
-        "doropiza/chatbot"
+        "jhonnygomez88/hevy_analytics"
       ],
       "createdAt": "2025-03-01T19:11:34.000Z",
       "safetensors": {
@@ -46395,7 +46421,7 @@
     },
     "cohere/command-a": {
       "id": "CohereLabs/c4ai-command-a-03-2025",
-      "downloads": 2164,
+      "downloads": 2132,
       "likes": 396,
       "lastModified": "2025-10-30T06:37:15.000Z",
       "tags": [
@@ -46729,8 +46755,8 @@
     },
     "google/gemma-3-27b-it": {
       "id": "google/gemma-3-27b-it",
-      "downloads": 186988,
-      "likes": 2084,
+      "downloads": 195045,
+      "likes": 2085,
       "lastModified": "2025-03-21T20:29:02.000Z",
       "tags": [
         "transformers",
@@ -47021,8 +47047,8 @@
     },
     "qwen/qwen2.5-vl-72b-instruct": {
       "id": "Qwen/Qwen2.5-VL-72B-Instruct",
-      "downloads": 20717,
-      "likes": 661,
+      "downloads": 20752,
+      "likes": 662,
       "lastModified": "2025-06-06T02:48:50.000Z",
       "tags": [
         "transformers",
@@ -47253,9 +47279,9 @@
         }
       ],
       "spaces": [
+        "fastgpu/vram-and-gpu-cost-calculator",
         "linoyts/Qwen-Image-Edit-2511-AnyPose",
         "Memfice/Qwen-Image-Edit-next-scene",
-        "fastgpu/vram-and-gpu-cost-calculator",
         "jairwaal/image",
         "Eaglefort11/Nysenz01",
         "alaub/uqied",
@@ -47366,7 +47392,7 @@
     },
     "mistralai/mistral-small-24b-instruct-2501": {
       "id": "mistralai/Mistral-Small-24B-Instruct-2501",
-      "downloads": 75766,
+      "downloads": 77930,
       "likes": 969,
       "lastModified": "2026-11-24T08:08:02.000Z",
       "tags": [
@@ -47541,9 +47567,9 @@
         "khamuxxumahk04/my-fastapi-app",
         "Genrius-AI/llm-vram-calculator",
         "BostjanSpar/remote",
+        "bchud/neiro",
         "bchud/pizda",
         "bchud/neiroset",
-        "bchud/neiro",
         "tonybur/null",
         "Bhaskar2611/Mistral_24B",
         "Davi-Co/demo-quote-generator",
@@ -47604,9 +47630,9 @@
         "Merlintxu/leaderboard_yourbench_Merlintxu_yourbench",
         "tsphan/llm-token-counter",
         "Laurie/leaderboard_yourbench_Laurie_yourbench",
-        "Trelis/leaderboard_yourbench_Trelis_yourbench-ait",
         "fangyali/leaderboard_yourbench_fangyali_yourbench",
         "ronanarraig/leaderboard_yourbench_ronanarraig_yourbench",
+        "Trelis/leaderboard_yourbench_Trelis_yourbench-ait",
         "Trelis/leaderboard_yourbench_Trelis_yourbench-ait2"
       ],
       "createdAt": "2025-01-28T13:30:13.000Z",
@@ -47620,8 +47646,8 @@
     },
     "deepseek/deepseek-chat": {
       "id": "deepseek-ai/DeepSeek-V3",
-      "downloads": 993088,
-      "likes": 4088,
+      "downloads": 1028471,
+      "likes": 4089,
       "lastModified": "2025-03-27T04:01:45.000Z",
       "tags": [
         "transformers",
@@ -48271,10 +48297,11 @@
       ],
       "spaces": [
         "pliny-the-prompter/obliteratus",
-        "HuggingFaceSwarms/scaling-swarms",
         "fastgpu/vram-and-gpu-cost-calculator",
-        "gokaygokay/Chroma",
+        "HuggingFaceSwarms/scaling-swarms",
+        "OzanMhrc/turkish-tokenizer-tax",
         "akhaliq/anycoder",
+        "gokaygokay/Chroma",
         "FINAL-Bench/all-bench-leaderboard",
         "Oysiyl/AI-QR-code-generator",
         "acvlab/abot-world-interactive",
@@ -48368,8 +48395,7 @@
         "fantasticstar/Chroma-Extra",
         "akhaliq/inferenceprovidersrankings",
         "ahmad123456mm/top",
-        "dromero14521/obliteratus",
-        "Floncer/NewAI"
+        "dromero14521/obliteratus"
       ],
       "createdAt": "2024-12-25T12:52:23.000Z",
       "safetensors": {
@@ -48385,7 +48411,7 @@
     },
     "cohere/command-r7b-12-2024": {
       "id": "CohereLabs/c4ai-command-r7b-12-2024",
-      "downloads": 870,
+      "downloads": 876,
       "likes": 438,
       "lastModified": "2025-10-30T06:37:50.000Z",
       "tags": [
@@ -48594,8 +48620,8 @@
     },
     "meta-llama/llama-3.3-70b-instruct": {
       "id": "meta-llama/Llama-3.3-70B-Instruct",
-      "downloads": 324969,
-      "likes": 3195,
+      "downloads": 340896,
+      "likes": 3198,
       "lastModified": "2024-12-21T18:28:01.000Z",
       "tags": [
         "transformers",
@@ -48987,7 +49013,7 @@
     },
     "qwen/qwen-2.5-coder-32b-instruct": {
       "id": "Qwen/Qwen2.5-Coder-32B-Instruct",
-      "downloads": 405683,
+      "downloads": 406375,
       "likes": 2215,
       "lastModified": "2025-01-12T02:02:22.000Z",
       "tags": [
@@ -49151,8 +49177,8 @@
       ],
       "spaces": [
         "agents-course/First_agent_template",
-        "bigcode/bigcode-models-leaderboard",
         "agents-course/unit2_smolagents_quiz",
+        "bigcode/bigcode-models-leaderboard",
         "Amitansuranjan/testing-tool",
         "vividwhisp/First_agent_template",
         "chubs75/First_agent_template",
@@ -49231,7 +49257,6 @@
         "adishu/auto_jailbreak",
         "lablab-ai-amd-developer-hackathon/ROCmPort-AI",
         "kode-with-klossy/3.4-groupA1-capstone",
-        "rick1123/sovereign-uncensored-studio",
         "Alibrown/BulkScam-CPU",
         "SunDay-s/NelzGPT-A1-Coder-32B-Instruct",
         "Aarvee320/Short-Story-Generator",
@@ -49249,7 +49274,8 @@
         "ositamiles/Travel-Planning-Agent",
         "victorbarra/First_agent_template",
         "StivenLancheros/First_agent_template",
-        "Sellid/First_agent_template"
+        "Sellid/First_agent_template",
+        "maiurilorenzo/data_detective"
       ],
       "createdAt": "2024-11-06T07:49:50.000Z",
       "safetensors": {
@@ -49263,8 +49289,8 @@
     },
     "meta-llama/llama-3.2-3b-instruct": {
       "id": "meta-llama/Llama-3.2-3B-Instruct",
-      "downloads": 600393,
-      "likes": 3188,
+      "downloads": 594158,
+      "likes": 3194,
       "lastModified": "2024-10-24T15:07:29.000Z",
       "tags": [
         "transformers",
@@ -49430,12 +49456,11 @@
       "spaces": [
         "pliny-the-prompter/obliteratus",
         "fastgpu/vram-and-gpu-cost-calculator",
+        "baconnier/prompt-plus-plus",
         "jairwaal/image",
         "Intel/synthetic-data-generator",
-        "hammad986/video-qa-rag",
         "cvachet/pdf-chatbot",
         "jupyter-agent/jupyter-agent",
-        "baconnier/prompt-plus-plus",
         "huggingface-projects/llama-3.2-3B-Instruct",
         "hadadrjt/ai",
         "chuanli11/Chat-Llama-3.2-3B-Instruct-uncensored",
@@ -49527,7 +49552,8 @@
         "xMBx/meta-llama-Llama-3.2-3B-Instruct",
         "aakshkr10/meta-llama-Llama-3.2-3B-Instruct",
         "khushwant04/meta-llama-Llama-3.2-3B-Instruct",
-        "Hashim-dotcom/new-space"
+        "Hashim-dotcom/new-space",
+        "ehristoforu/llama-3.2-3B-Instruct"
       ],
       "createdAt": "2024-09-18T15:19:20.000Z",
       "safetensors": {
@@ -49541,7 +49567,7 @@
     },
     "qwen/qwen-2.5-72b-instruct": {
       "id": "Qwen/Qwen2.5-72B-Instruct",
-      "downloads": 162345,
+      "downloads": 162029,
       "likes": 1053,
       "lastModified": "2025-01-12T02:07:38.000Z",
       "tags": [
@@ -49764,12 +49790,11 @@
         }
       ],
       "spaces": [
-        "gokaygokay/FLUX-Prompt-Generator",
         "fastgpu/vram-and-gpu-cost-calculator",
-        "SamSankar/hallucination-guard-env",
-        "hammad986/video-qa-rag",
-        "allenai/reward-bench",
+        "gokaygokay/FLUX-Prompt-Generator",
         "baconnier/prompt-plus-plus",
+        "SamSankar/hallucination-guard-env",
+        "allenai/reward-bench",
         "JournalistsonHF/ai-scraper",
         "gokaygokay/SD3.5-with-Captioner",
         "flowers-team/StickToYourRoleLeaderboard",
@@ -49863,7 +49888,8 @@
         "Deddy/PromptSuite-AI",
         "ReStitch/ReStitch",
         "EvelynYe/multilingual_care_locator_agent",
-        "akra35567/akira"
+        "akra35567/akira",
+        "varunv12/VacayAI"
       ],
       "createdAt": "2024-09-16T11:56:31.000Z",
       "safetensors": {
@@ -49877,7 +49903,7 @@
     },
     "cohere/command-r-08-2024": {
       "id": "CohereLabs/c4ai-command-r-08-2024",
-      "downloads": 296,
+      "downloads": 298,
       "likes": 176,
       "lastModified": "2025-10-30T06:37:28.000Z",
       "tags": [
@@ -50327,7 +50353,7 @@
     },
     "cohere/command-r-plus-08-2024": {
       "id": "CohereLabs/c4ai-command-r-plus-08-2024",
-      "downloads": 72,
+      "downloads": 74,
       "likes": 306,
       "lastModified": "2025-10-30T06:37:39.000Z",
       "tags": [
@@ -50961,7 +50987,7 @@
     },
     "meta-llama/llama-3.1-70b-instruct": {
       "id": "meta-llama/Llama-3.1-70B-Instruct",
-      "downloads": 315737,
+      "downloads": 329071,
       "likes": 1033,
       "lastModified": "2024-12-15T01:55:33.000Z",
       "tags": [
@@ -51233,13 +51259,13 @@
       ],
       "spaces": [
         "pliny-the-prompter/obliteratus",
-        "gokaygokay/FLUX-Prompt-Generator",
         "fastgpu/vram-and-gpu-cost-calculator",
+        "gokaygokay/FLUX-Prompt-Generator",
+        "baconnier/prompt-plus-plus",
         "bhuvikanaulani/deep_research_agent",
         "KingNish/OpenGPT-4o",
         "allenai/reward-bench",
         "jupyter-agent/jupyter-agent",
-        "baconnier/prompt-plus-plus",
         "gokaygokay/SD3.5-with-Captioner",
         "flowers-team/StickToYourRoleLeaderboard",
         "logikon/open_cot_leaderboard",
@@ -51309,6 +51335,7 @@
         "Mayank022/shade-gym",
         "tonysodano/Hallucination_Detection_for_Legal_LLM_Input_Output-CERT_vs_HHEM",
         "Muras125/carrer_conversation",
+        "james56352025/LLM-KV-cache-calculator-Fork",
         "abalanescu/flow2",
         "logikon/benjamin-chat",
         "jesusvilela/FastingApp",
@@ -51319,8 +51346,8 @@
         "agentharbor/autonomous-data-exploration",
         "yeshavyas27/llm_agent_data_analyst",
         "Dragunflie-420/distilabel-datacraft",
-        "ILLERRAPS/OpenGPT-4o",
         "WhiteMan2345/meta-llama-Meta-Llama-3.1-70B-Instruct",
+        "ILLERRAPS/OpenGPT-4o",
         "Atreyu4EVR/Multi-OpenSource",
         "Shreyas094/Sentinel-AI-Beta-Test",
         "Wedyan2023/Data_Generation_LabelingCopy",
@@ -51330,8 +51357,7 @@
         "Agents-MCP-Hackathon/CareLoop",
         "Agents-MCP-Hackathon/emotional-mcp-server",
         "Agents-MCP-Hackathon/AI-Lawyer",
-        "WD101/Gradio_chat",
-        "Agents-MCP-Hackathon/enterprise-architecture-for-all"
+        "WD101/Gradio_chat"
       ],
       "createdAt": "2024-07-16T16:07:46.000Z",
       "safetensors": {
@@ -51345,8 +51371,8 @@
     },
     "meta-llama/llama-3.1-8b-instruct": {
       "id": "meta-llama/Llama-3.1-8B-Instruct",
-      "downloads": 3546788,
-      "likes": 8335,
+      "downloads": 3544171,
+      "likes": 8352,
       "lastModified": "2024-09-25T17:00:57.000Z",
       "tags": [
         "transformers",
@@ -51516,14 +51542,13 @@
       ],
       "spaces": [
         "pliny-the-prompter/obliteratus",
+        "fastgpu/vram-and-gpu-cost-calculator",
         "HuggingFaceSwarms/scaling-swarms",
         "VIDraft/AI-Model-Market",
-        "fastgpu/vram-and-gpu-cost-calculator",
+        "baconnier/prompt-plus-plus",
         "nvidia/kvpress-leaderboard",
         "jairwaal/image",
         "FINAL-Bench/MoneyPrinterV2",
-        "hf-skills/hf-jobs",
-        "rIsHu009/sre-autopilot-rl-environment",
         "gulhankarali/kerimbalci-chatbot",
         "Kasimusman12/LUMINA-AI",
         "Neurips-2026-MLIntern-Repro/JohnnyGeorge-2510.25110-repro",
@@ -51534,7 +51559,6 @@
         "allenai/reward-bench",
         "cvachet/pdf-chatbot",
         "jupyter-agent/jupyter-agent",
-        "baconnier/prompt-plus-plus",
         "pollen-robotics/Reachy_Mini",
         "embedl/hfviewer",
         "suraj291/Survival_Island_Game",
@@ -51614,7 +51638,9 @@
         "ml-jku/molecularIQ_leaderboard",
         "alexchilton/dnd-rag-g",
         "Mihir1107/TheSnitch",
-        "Dhshshd/Ninqggoai"
+        "Dhshshd/Ninqggoai",
+        "awacke1/ChatStreamlitMultiplayer",
+        "argilla/distilabel-argilla-labeller"
       ],
       "createdAt": "2024-07-18T08:56:00.000Z",
       "safetensors": {
@@ -51628,7 +51654,7 @@
     },
     "mistralai/mistral-nemo": {
       "id": "mistralai/Mistral-Nemo-Instruct-2407",
-      "downloads": 64574,
+      "downloads": 64202,
       "likes": 1714,
       "lastModified": "2025-07-28T17:16:02.000Z",
       "tags": [
@@ -51863,7 +51889,7 @@
     },
     "google/gemma-2-27b-it": {
       "id": "google/gemma-2-27b-it",
-      "downloads": 17350,
+      "downloads": 17349,
       "likes": 575,
       "lastModified": "2024-08-27T19:41:54.000Z",
       "tags": [
