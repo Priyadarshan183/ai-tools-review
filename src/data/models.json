@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-16T14:03:16.402Z",
+  "generated_at": "2026-12-17T09:28:44.206Z",
   "openrouter_source": "fresh",
-  "count": 480,
+  "count": 479,
   "models": [
     {
       "slug": "claude-mythos-preview",
@@ -66,7 +66,7 @@
       },
       "hf_downloads": null,
       "hf_likes": null,
-      "last_updated": "2026-12-16T14:03:16.402Z",
+      "last_updated": "2026-12-17T09:28:44.206Z",
       "last_verified": "2026-05-17",
       "categories": [
         "vision",
@@ -141,7 +141,7 @@
       },
       "hf_downloads": null,
       "hf_likes": null,
-      "last_updated": "2026-12-16T14:03:16.402Z",
+      "last_updated": "2026-12-17T09:28:44.206Z",
       "last_verified": "2026-05-17",
       "categories": [
         "free",
@@ -216,7 +216,7 @@
       },
       "hf_downloads": null,
       "hf_likes": null,
-      "last_updated": "2026-12-16T14:03:16.402Z",
+      "last_updated": "2026-12-17T09:28:44.206Z",
       "last_verified": "2026-05-17",
       "categories": [
         "vision",
@@ -290,7 +290,7 @@
       },
       "hf_downloads": null,
       "hf_likes": null,
-      "last_updated": "2026-12-16T14:03:16.402Z",
+      "last_updated": "2026-12-17T09:28:44.206Z",
       "last_verified": "2026-05-17",
       "categories": [
         "vision",
@@ -357,9 +357,9 @@
           "source": null
         }
       },
-      "hf_downloads": 126307,
+      "hf_downloads": 128108,
       "hf_likes": 1631,
-      "last_updated": "2026-12-16T14:03:16.402Z",
+      "last_updated": "2026-12-17T09:28:44.206Z",
       "last_verified": "2026-05-17",
       "categories": [
         "open_weight",
@@ -429,7 +429,7 @@
       },
       "hf_downloads": null,
       "hf_likes": null,
-      "last_updated": "2026-12-16T14:03:16.402Z",
+      "last_updated": "2026-12-17T09:28:44.206Z",
       "last_verified": "2026-05-17",
       "categories": [
         "long_context",
@@ -496,9 +496,9 @@
           "source": "https://www.clickrank.ai/llm-leaderboard/"
         }
       },
-      "hf_downloads": 14817982,
-      "hf_likes": 1544,
-      "last_updated": "2026-12-16T14:03:16.402Z",
+      "hf_downloads": 14688613,
+      "hf_likes": 1545,
+      "last_updated": "2026-12-17T09:28:44.206Z",
       "last_verified": "2026-05-17",
       "categories": [
         "open_weight",
@@ -544,7 +544,7 @@
       "benchmarks": {},
       "hf_downloads": null,
       "hf_likes": null,
-      "last_updated": "2026-12-16T14:03:16.402Z",
+      "last_updated": "2026-12-17T09:28:44.206Z",
       "last_verified": null,
       "categories": [
         "budget"
@@ -586,7 +586,7 @@
       "benchmarks": {},
       "hf_downloads": null,
       "hf_likes": null,
-      "last_updated": "2026-12-16T14:03:16.402Z",
+      "last_updated": "2026-12-17T09:28:44.206Z",
       "last_verified": null,
       "categories": []
     },
@@ -626,7 +626,7 @@
       "benchmarks": {},
       "hf_downloads": null,
       "hf_likes": null,
-      "last_updated": "2026-12-16T14:03:16.402Z",
+      "last_updated": "2026-12-17T09:28:44.206Z",
       "last_verified": null,
       "categories": [
         "budget"
@@ -669,7 +669,7 @@
       "benchmarks": {},
       "hf_downloads": null,
       "hf_likes": null,
-      "last_updated": "2026-12-16T14:03:16.402Z",
+      "last_updated": "2026-12-17T09:28:44.206Z",
       "last_verified": null,
       "categories": []
     },
@@ -710,7 +710,7 @@
       "benchmarks": {},
       "hf_downloads": null,
       "hf_likes": null,
-      "last_updated": "2026-12-16T14:03:16.402Z",
+      "last_updated": "2026-12-17T09:28:44.206Z",
       "last_verified": null,
       "categories": [
         "budget"
@@ -747,7 +747,7 @@
       "benchmarks": {},
       "hf_downloads": null,
       "hf_likes": null,
-      "last_updated": "2026-12-16T14:03:16.402Z",
+      "last_updated": "2026-12-17T09:28:44.206Z",
       "last_verified": null,
       "categories": [
         "budget"
@@ -757,7 +757,7 @@
       "slug": "auto",
       "name": "Auto Router",
       "provider": "Openrouter",
-      "description": "Auto is OpenRouter’s flagship model router, built for general-purpose usage. It adapts to each request, choosing cost-optimal models and adjusting reasoning effort. It balances task difficulty, benchmark results, live prices,...",
+      "description": "Auto is OpenRouter’s flagship model router, built for general-purpose usage. Each request bills at the routed model's rate (API pricing shows -1). It adapts to each request, choosing cost-optimal models...",
       "website": null,
       "api_docs": null,
       "openrouter_id": "openrouter/auto",
@@ -809,7 +809,7 @@
       "benchmarks": {},
       "hf_downloads": null,
       "hf_likes": null,
-      "last_updated": "2026-12-16T14:03:16.402Z",
+      "last_updated": "2026-12-17T09:28:44.206Z",
       "last_verified": null,
       "categories": [
         "budget",
@@ -822,7 +822,7 @@
       "slug": "auto-beta",
       "name": "Auto Router (Beta)",
       "provider": "Openrouter",
-      "description": "The experimental version of our Auto Router where we test new improvements. Use it to get the latest and greatest version of our general purpose auto router, but expect beta...",
+      "description": "The experimental version of our Auto Router where we test new improvements. Each request bills at the routed model's rate (API pricing shows -1). Use it to get the latest...",
       "website": null,
       "api_docs": null,
       "openrouter_id": "openrouter/auto-beta",
@@ -874,7 +874,7 @@
       "benchmarks": {},
       "hf_downloads": null,
       "hf_likes": null,
-      "last_updated": "2026-12-16T14:03:16.402Z",
+      "last_updated": "2026-12-17T09:28:44.206Z",
       "last_verified": null,
       "categories": [
         "budget",
@@ -887,7 +887,7 @@
       "slug": "auto-code",
       "name": "Auto Code",
       "provider": "Openrouter",
-      "description": "Auto Code is OpenRouter’s router built specifically for coding agents and harnesses. It uses the same routing engine as the [Auto Router](https://openrouter.ai/openrouter/auto), with every request treated as part of an...",
+      "description": "Auto Code is OpenRouter’s router built specifically for coding agents and harnesses. Each request bills at the routed model's rate (API pricing shows -1). It uses the same routing engine...",
       "website": null,
       "api_docs": null,
       "openrouter_id": "openrouter/auto-code",
@@ -939,7 +939,7 @@
       "benchmarks": {},
       "hf_downloads": null,
       "hf_likes": null,
-      "last_updated": "2026-12-16T14:03:16.402Z",
+      "last_updated": "2026-12-17T09:28:44.206Z",
       "last_verified": null,
       "categories": [
         "budget",
@@ -960,7 +960,7 @@
       "is_open_weight": false,
       "license": null,
       "context_window": 1048576,
-      "max_output_tokens": 943718,
+      "max_output_tokens": 131072,
       "modality": [
         "text"
       ],
@@ -987,8 +987,8 @@
         "top_p"
       ],
       "pricing": {
-        "input_per_million": 0.3,
-        "output_per_million": 1,
+        "input_per_million": 0.125,
+        "output_per_million": 0.4,
         "currency": "USD",
         "has_free_tier": false,
         "source": null
@@ -996,7 +996,7 @@
       "benchmarks": {},
       "hf_downloads": null,
       "hf_likes": null,
-      "last_updated": "2026-12-16T14:03:16.402Z",
+      "last_updated": "2026-12-17T09:28:44.206Z",
       "last_verified": null,
       "categories": [
         "budget",
@@ -1030,7 +1030,7 @@
       "benchmarks": {},
       "hf_downloads": null,
       "hf_likes": null,
-      "last_updated": "2026-12-16T14:03:16.402Z",
+      "last_updated": "2026-12-17T09:28:44.206Z",
       "last_verified": null,
       "categories": [
         "budget"
@@ -1077,7 +1077,7 @@
       "benchmarks": {},
       "hf_downloads": null,
       "hf_likes": null,
-      "last_updated": "2026-12-16T14:03:16.402Z",
+      "last_updated": "2026-12-17T09:28:44.206Z",
       "last_verified": null,
       "categories": [
         "long_context",
@@ -1126,7 +1126,7 @@
       "benchmarks": {},
       "hf_downloads": null,
       "hf_likes": null,
-      "last_updated": "2026-12-16T14:03:16.402Z",
+      "last_updated": "2026-12-17T09:28:44.206Z",
       "last_verified": null,
       "categories": [
         "long_context",
@@ -1174,7 +1174,7 @@
       "benchmarks": {},
       "hf_downloads": null,
       "hf_likes": null,
-      "last_updated": "2026-12-16T14:03:16.402Z",
+      "last_updated": "2026-12-17T09:28:44.206Z",
       "last_verified": null,
       "categories": [
         "long_context",
@@ -1223,7 +1223,7 @@
       "benchmarks": {},
       "hf_downloads": null,
       "hf_likes": null,
-      "last_updated": "2026-12-16T14:03:16.402Z",
+      "last_updated": "2026-12-17T09:28:44.206Z",
       "last_verified": null,
       "categories": [
         "long_context",
@@ -1271,7 +1271,7 @@
       "benchmarks": {},
       "hf_downloads": null,
       "hf_likes": null,
-      "last_updated": "2026-12-16T14:03:16.402Z",
+      "last_updated": "2026-12-17T09:28:44.206Z",
       "last_verified": null,
       "categories": [
         "long_context",
@@ -1319,7 +1319,7 @@
       "benchmarks": {},
       "hf_downloads": null,
       "hf_likes": null,
-      "last_updated": "2026-12-16T14:03:16.402Z",
+      "last_updated": "2026-12-17T09:28:44.206Z",
       "last_verified": null,
       "categories": [
         "long_context",
@@ -1368,7 +1368,7 @@
       "benchmarks": {},
       "hf_downloads": null,
       "hf_likes": null,
-      "last_updated": "2026-12-16T14:03:16.402Z",
+      "last_updated": "2026-12-17T09:28:44.206Z",
       "last_verified": null,
       "categories": [
         "long_context",
@@ -1417,7 +1417,7 @@
       "benchmarks": {},
       "hf_downloads": null,
       "hf_likes": null,
-      "last_updated": "2026-12-16T14:03:16.402Z",
+      "last_updated": "2026-12-17T09:28:44.206Z",
       "last_verified": null,
       "categories": [
         "budget",
@@ -1466,7 +1466,7 @@
       "benchmarks": {},
       "hf_downloads": null,
       "hf_likes": null,
-      "last_updated": "2026-12-16T14:03:16.402Z",
+      "last_updated": "2026-12-17T09:28:44.206Z",
       "last_verified": null,
       "categories": [
         "budget",
@@ -1515,7 +1515,7 @@
       "benchmarks": {},
       "hf_downloads": null,
       "hf_likes": null,
-      "last_updated": "2026-12-16T14:03:16.402Z",
+      "last_updated": "2026-12-17T09:28:44.206Z",
       "last_verified": null,
       "categories": [
         "budget",
@@ -1564,7 +1564,7 @@
       "benchmarks": {},
       "hf_downloads": null,
       "hf_likes": null,
-      "last_updated": "2026-12-16T14:03:16.402Z",
+      "last_updated": "2026-12-17T09:28:44.206Z",
       "last_verified": null,
       "categories": [
         "budget",
@@ -1614,7 +1614,7 @@
       "benchmarks": {},
       "hf_downloads": null,
       "hf_likes": null,
-      "last_updated": "2026-12-16T14:03:16.402Z",
+      "last_updated": "2026-12-17T09:28:44.206Z",
       "last_verified": null,
       "categories": [
         "budget",
@@ -1663,7 +1663,7 @@
       "benchmarks": {},
       "hf_downloads": null,
       "hf_likes": null,
-      "last_updated": "2026-12-16T14:03:16.402Z",
+      "last_updated": "2026-12-17T09:28:44.206Z",
       "last_verified": null,
       "categories": [
         "long_context",
@@ -1712,7 +1712,7 @@
       "benchmarks": {},
       "hf_downloads": null,
       "hf_likes": null,
-      "last_updated": "2026-12-16T14:03:16.402Z",
+      "last_updated": "2026-12-17T09:28:44.206Z",
       "last_verified": null,
       "categories": [
         "long_context",
@@ -1760,7 +1760,7 @@
       "benchmarks": {},
       "hf_downloads": null,
       "hf_likes": null,
-      "last_updated": "2026-12-16T14:03:16.402Z",
+      "last_updated": "2026-12-17T09:28:44.206Z",
       "last_verified": null,
       "categories": [
         "long_context",
@@ -1807,7 +1807,7 @@
       "benchmarks": {},
       "hf_downloads": null,
       "hf_likes": null,
-      "last_updated": "2026-12-16T14:03:16.402Z",
+      "last_updated": "2026-12-17T09:28:44.206Z",
       "last_verified": null,
       "categories": [
         "vision",
@@ -1853,7 +1853,7 @@
       "benchmarks": {},
       "hf_downloads": null,
       "hf_likes": null,
-      "last_updated": "2026-12-16T14:03:16.402Z",
+      "last_updated": "2026-12-17T09:28:44.206Z",
       "last_verified": null,
       "categories": [
         "vision",
@@ -1902,7 +1902,7 @@
       "benchmarks": {},
       "hf_downloads": null,
       "hf_likes": null,
-      "last_updated": "2026-12-16T14:03:16.402Z",
+      "last_updated": "2026-12-17T09:28:44.206Z",
       "last_verified": null,
       "categories": [
         "vision",
@@ -1949,7 +1949,7 @@
       "benchmarks": {},
       "hf_downloads": null,
       "hf_likes": null,
-      "last_updated": "2026-12-16T14:03:16.402Z",
+      "last_updated": "2026-12-17T09:28:44.206Z",
       "last_verified": null,
       "categories": [
         "vision",
@@ -2000,7 +2000,7 @@
       "benchmarks": {},
       "hf_downloads": null,
       "hf_likes": null,
-      "last_updated": "2026-12-16T14:03:16.402Z",
+      "last_updated": "2026-12-17T09:28:44.206Z",
       "last_verified": null,
       "categories": [
         "long_context",
@@ -2050,7 +2050,7 @@
       "benchmarks": {},
       "hf_downloads": null,
       "hf_likes": null,
-      "last_updated": "2026-12-16T14:03:16.402Z",
+      "last_updated": "2026-12-17T09:28:44.206Z",
       "last_verified": null,
       "categories": [
         "long_context",
@@ -2098,7 +2098,7 @@
       "benchmarks": {},
       "hf_downloads": null,
       "hf_likes": null,
-      "last_updated": "2026-12-16T14:03:16.402Z",
+      "last_updated": "2026-12-17T09:28:44.206Z",
       "last_verified": null,
       "categories": [
         "long_context",
@@ -2147,7 +2147,7 @@
       "benchmarks": {},
       "hf_downloads": null,
       "hf_likes": null,
-      "last_updated": "2026-12-16T14:03:16.402Z",
+      "last_updated": "2026-12-17T09:28:44.206Z",
       "last_verified": null,
       "categories": [
         "long_context",
@@ -2195,7 +2195,7 @@
       "benchmarks": {},
       "hf_downloads": null,
       "hf_likes": null,
-      "last_updated": "2026-12-16T14:03:16.402Z",
+      "last_updated": "2026-12-17T09:28:44.206Z",
       "last_verified": null,
       "categories": [
         "long_context",
@@ -2244,7 +2244,7 @@
       "benchmarks": {},
       "hf_downloads": null,
       "hf_likes": null,
-      "last_updated": "2026-12-16T14:03:16.402Z",
+      "last_updated": "2026-12-17T09:28:44.206Z",
       "last_verified": null,
       "categories": [
         "long_context",
@@ -2293,7 +2293,7 @@
       "benchmarks": {},
       "hf_downloads": null,
       "hf_likes": null,
-      "last_updated": "2026-12-16T14:03:16.402Z",
+      "last_updated": "2026-12-17T09:28:44.206Z",
       "last_verified": null,
       "categories": [
         "long_context",
@@ -2341,7 +2341,7 @@
       "benchmarks": {},
       "hf_downloads": null,
       "hf_likes": null,
-      "last_updated": "2026-12-16T14:03:16.402Z",
+      "last_updated": "2026-12-17T09:28:44.206Z",
       "last_verified": null,
       "categories": [
         "long_context",
@@ -2389,7 +2389,7 @@
       "benchmarks": {},
       "hf_downloads": null,
       "hf_likes": null,
-      "last_updated": "2026-12-16T14:03:16.402Z",
+      "last_updated": "2026-12-17T09:28:44.206Z",
       "last_verified": null,
       "categories": [
         "long_context",
@@ -2438,7 +2438,7 @@
       "benchmarks": {},
       "hf_downloads": null,
       "hf_likes": null,
-      "last_updated": "2026-12-16T14:03:16.402Z",
+      "last_updated": "2026-12-17T09:28:44.206Z",
       "last_verified": null,
       "categories": [
         "long_context",
@@ -2486,7 +2486,7 @@
       "benchmarks": {},
       "hf_downloads": null,
       "hf_likes": null,
-      "last_updated": "2026-12-16T14:03:16.402Z",
+      "last_updated": "2026-12-17T09:28:44.206Z",
       "last_verified": null,
       "categories": [
         "long_context",
@@ -2556,7 +2556,7 @@
       },
       "hf_downloads": null,
       "hf_likes": null,
-      "last_updated": "2026-12-16T14:03:16.402Z",
+      "last_updated": "2026-12-17T09:28:44.206Z",
       "last_verified": "2026-05-17",
       "categories": [
         "vision",
@@ -2605,7 +2605,7 @@
       "benchmarks": {},
       "hf_downloads": null,
       "hf_likes": null,
-      "last_updated": "2026-12-16T14:03:16.402Z",
+      "last_updated": "2026-12-17T09:28:44.206Z",
       "last_verified": null,
       "categories": [
         "long_context",
@@ -2654,7 +2654,7 @@
       "benchmarks": {},
       "hf_downloads": null,
       "hf_likes": null,
-      "last_updated": "2026-12-16T14:03:16.402Z",
+      "last_updated": "2026-12-17T09:28:44.206Z",
       "last_verified": null,
       "categories": [
         "long_context",
@@ -2703,7 +2703,7 @@
       "benchmarks": {},
       "hf_downloads": null,
       "hf_likes": null,
-      "last_updated": "2026-12-16T14:03:16.402Z",
+      "last_updated": "2026-12-17T09:28:44.206Z",
       "last_verified": null,
       "categories": [
         "long_context",
@@ -2751,7 +2751,7 @@
       "benchmarks": {},
       "hf_downloads": null,
       "hf_likes": null,
-      "last_updated": "2026-12-16T14:03:16.402Z",
+      "last_updated": "2026-12-17T09:28:44.206Z",
       "last_verified": null,
       "categories": [
         "budget",
@@ -2800,7 +2800,7 @@
       "benchmarks": {},
       "hf_downloads": null,
       "hf_likes": null,
-      "last_updated": "2026-12-16T14:03:16.402Z",
+      "last_updated": "2026-12-17T09:28:44.206Z",
       "last_verified": null,
       "categories": [
         "budget",
@@ -2850,7 +2850,7 @@
       "benchmarks": {},
       "hf_downloads": null,
       "hf_likes": null,
-      "last_updated": "2026-12-16T14:03:16.402Z",
+      "last_updated": "2026-12-17T09:28:44.206Z",
       "last_verified": null,
       "categories": [
         "long_context",
@@ -2898,7 +2898,7 @@
       "benchmarks": {},
       "hf_downloads": null,
       "hf_likes": null,
-      "last_updated": "2026-12-16T14:03:16.402Z",
+      "last_updated": "2026-12-17T09:28:44.206Z",
       "last_verified": null,
       "categories": [
         "budget"
@@ -2945,7 +2945,7 @@
       "benchmarks": {},
       "hf_downloads": null,
       "hf_likes": null,
-      "last_updated": "2026-12-16T14:03:16.402Z",
+      "last_updated": "2026-12-17T09:28:44.206Z",
       "last_verified": null,
       "categories": [
         "budget"
@@ -2989,9 +2989,9 @@
         "source": null
       },
       "benchmarks": {},
-      "hf_downloads": 1851,
+      "hf_downloads": 1847,
       "hf_likes": 396,
-      "last_updated": "2026-12-16T14:03:16.402Z",
+      "last_updated": "2026-12-17T09:28:44.206Z",
       "last_verified": null,
       "categories": [
         "open_weight",
@@ -3039,9 +3039,9 @@
         "source": null
       },
       "benchmarks": {},
-      "hf_downloads": 16664,
+      "hf_downloads": 16693,
       "hf_likes": 141,
-      "last_updated": "2026-12-16T14:03:16.402Z",
+      "last_updated": "2026-12-17T09:28:44.206Z",
       "last_verified": null,
       "categories": [
         "open_weight",
@@ -3088,9 +3088,9 @@
         "source": null
       },
       "benchmarks": {},
-      "hf_downloads": 284,
+      "hf_downloads": 282,
       "hf_likes": 176,
-      "last_updated": "2026-12-16T14:03:16.402Z",
+      "last_updated": "2026-12-17T09:28:44.206Z",
       "last_verified": null,
       "categories": [
         "open_weight",
@@ -3136,9 +3136,9 @@
         "source": null
       },
       "benchmarks": {},
-      "hf_downloads": 73,
+      "hf_downloads": 74,
       "hf_likes": 306,
-      "last_updated": "2026-12-16T14:03:16.402Z",
+      "last_updated": "2026-12-17T09:28:44.206Z",
       "last_verified": null,
       "categories": [
         "open_weight",
@@ -3183,9 +3183,9 @@
         "source": null
       },
       "benchmarks": {},
-      "hf_downloads": 884,
+      "hf_downloads": 899,
       "hf_likes": 438,
-      "last_updated": "2026-12-16T14:03:16.402Z",
+      "last_updated": "2026-12-17T09:28:44.206Z",
       "last_verified": null,
       "categories": [
         "open_weight",
@@ -3235,7 +3235,7 @@
       "benchmarks": {},
       "hf_downloads": null,
       "hf_likes": null,
-      "last_updated": "2026-12-16T14:03:16.402Z",
+      "last_updated": "2026-12-17T09:28:44.206Z",
       "last_verified": null,
       "categories": [
         "budget"
@@ -3288,7 +3288,7 @@
       "benchmarks": {},
       "hf_downloads": null,
       "hf_likes": null,
-      "last_updated": "2026-12-16T14:03:16.402Z",
+      "last_updated": "2026-12-17T09:28:44.206Z",
       "last_verified": null,
       "categories": [
         "budget",
@@ -3336,9 +3336,9 @@
         "source": null
       },
       "benchmarks": {},
-      "hf_downloads": 1085794,
-      "hf_likes": 4093,
-      "last_updated": "2026-12-16T14:03:16.402Z",
+      "hf_downloads": 1087926,
+      "hf_likes": 4094,
+      "last_updated": "2026-12-17T09:28:44.206Z",
       "last_verified": null,
       "categories": [
         "open_weight",
@@ -3385,9 +3385,9 @@
         "source": null
       },
       "benchmarks": {},
-      "hf_downloads": 113646,
+      "hf_downloads": 108439,
       "hf_likes": 3147,
-      "last_updated": "2026-12-16T14:03:16.402Z",
+      "last_updated": "2026-12-17T09:28:44.206Z",
       "last_verified": null,
       "categories": [
         "open_weight",
@@ -3437,9 +3437,9 @@
         "source": null
       },
       "benchmarks": {},
-      "hf_downloads": 460280,
-      "hf_likes": 836,
-      "last_updated": "2026-12-16T14:03:16.402Z",
+      "hf_downloads": 460902,
+      "hf_likes": 837,
+      "last_updated": "2026-12-17T09:28:44.206Z",
       "last_verified": null,
       "categories": [
         "open_weight",
@@ -3489,8 +3489,8 @@
         "top_p"
       ],
       "pricing": {
-        "input_per_million": 0.15,
-        "output_per_million": 0.6,
+        "input_per_million": 0.034,
+        "output_per_million": 0.46,
         "currency": "USD",
         "has_free_tier": false,
         "source": null
@@ -3498,7 +3498,7 @@
       "benchmarks": {},
       "hf_downloads": null,
       "hf_likes": null,
-      "last_updated": "2026-12-16T14:03:16.402Z",
+      "last_updated": "2026-12-17T09:28:44.206Z",
       "last_verified": null,
       "categories": [
         "budget",
@@ -3545,7 +3545,7 @@
       "benchmarks": {},
       "hf_downloads": null,
       "hf_likes": null,
-      "last_updated": "2026-12-16T14:03:16.402Z",
+      "last_updated": "2026-12-17T09:28:44.206Z",
       "last_verified": null,
       "categories": [
         "budget",
@@ -3592,8 +3592,8 @@
         "top_p"
       ],
       "pricing": {
-        "input_per_million": 0.66,
-        "output_per_million": 1.98,
+        "input_per_million": 1.32,
+        "output_per_million": 3.96,
         "currency": "USD",
         "has_free_tier": false,
         "source": null
@@ -3601,10 +3601,9 @@
       "benchmarks": {},
       "hf_downloads": null,
       "hf_likes": null,
-      "last_updated": "2026-12-16T14:03:16.402Z",
+      "last_updated": "2026-12-17T09:28:44.206Z",
       "last_verified": null,
       "categories": [
-        "budget",
         "long_context"
       ]
     },
@@ -3653,9 +3652,9 @@
         "source": null
       },
       "benchmarks": {},
-      "hf_downloads": 132474,
+      "hf_downloads": 130388,
       "hf_likes": 2459,
-      "last_updated": "2026-12-16T14:03:16.402Z",
+      "last_updated": "2026-12-17T09:28:44.206Z",
       "last_verified": null,
       "categories": [
         "open_weight",
@@ -3704,7 +3703,7 @@
       "benchmarks": {},
       "hf_downloads": null,
       "hf_likes": null,
-      "last_updated": "2026-12-16T14:03:16.402Z",
+      "last_updated": "2026-12-17T09:28:44.206Z",
       "last_verified": null,
       "categories": [
         "budget"
@@ -3747,9 +3746,9 @@
         "source": null
       },
       "benchmarks": {},
-      "hf_downloads": 6541,
+      "hf_downloads": 6279,
       "hf_likes": 370,
-      "last_updated": "2026-12-16T14:03:16.402Z",
+      "last_updated": "2026-12-17T09:28:44.206Z",
       "last_verified": null,
       "categories": [
         "open_weight",
@@ -3793,9 +3792,9 @@
         "source": null
       },
       "benchmarks": {},
-      "hf_downloads": 77283,
+      "hf_downloads": 76996,
       "hf_likes": 1005,
-      "last_updated": "2026-12-16T14:03:16.402Z",
+      "last_updated": "2026-12-17T09:28:44.206Z",
       "last_verified": null,
       "categories": [
         "open_weight",
@@ -3850,9 +3849,9 @@
         "source": null
       },
       "benchmarks": {},
-      "hf_downloads": 441533,
-      "hf_likes": 5046,
-      "last_updated": "2026-12-16T14:03:16.402Z",
+      "hf_downloads": 438741,
+      "hf_likes": 5072,
+      "last_updated": "2026-12-17T09:28:44.206Z",
       "last_verified": null,
       "categories": [
         "open_weight",
@@ -3911,9 +3910,9 @@
         "source": null
       },
       "benchmarks": {},
-      "hf_downloads": 489715,
-      "hf_likes": 5987,
-      "last_updated": "2026-12-16T14:03:16.402Z",
+      "hf_downloads": 489046,
+      "hf_likes": 6043,
+      "last_updated": "2026-12-17T09:28:44.206Z",
       "last_verified": null,
       "categories": [
         "open_weight",
@@ -3970,9 +3969,9 @@
         "source": null
       },
       "benchmarks": {},
-      "hf_downloads": 489715,
-      "hf_likes": 5987,
-      "last_updated": "2026-12-16T14:03:16.402Z",
+      "hf_downloads": 489046,
+      "hf_likes": 6043,
+      "last_updated": "2026-12-17T09:28:44.206Z",
       "last_verified": null,
       "categories": [
         "open_weight",
@@ -4018,9 +4017,9 @@
         "source": null
       },
       "benchmarks": {},
-      "hf_downloads": 489715,
-      "hf_likes": 5987,
-      "last_updated": "2026-12-16T14:03:16.402Z",
+      "hf_downloads": 489046,
+      "hf_likes": 6043,
+      "last_updated": "2026-12-17T09:28:44.206Z",
       "last_verified": null,
       "categories": [
         "open_weight",
@@ -4072,16 +4071,16 @@
         "top_p"
       ],
       "pricing": {
-        "input_per_million": 0.15,
-        "output_per_million": 0.6,
+        "input_per_million": 0.034,
+        "output_per_million": 0.46,
         "currency": "USD",
         "has_free_tier": false,
         "source": null
       },
       "benchmarks": {},
-      "hf_downloads": 22018,
-      "hf_likes": 2808,
-      "last_updated": "2026-12-16T14:03:16.402Z",
+      "hf_downloads": 44508,
+      "hf_likes": 3389,
+      "last_updated": "2026-12-17T09:28:44.206Z",
       "last_verified": null,
       "categories": [
         "open_weight",
@@ -4102,7 +4101,7 @@
       "is_open_weight": true,
       "license": null,
       "context_window": 1048576,
-      "max_output_tokens": 943718,
+      "max_output_tokens": 384000,
       "modality": [
         "text",
         "vision"
@@ -4125,15 +4124,15 @@
       ],
       "pricing": {
         "input_per_million": 0.05,
-        "output_per_million": 0.2,
+        "output_per_million": 0.15,
         "currency": "USD",
         "has_free_tier": false,
         "source": null
       },
       "benchmarks": {},
-      "hf_downloads": 22018,
-      "hf_likes": 2808,
-      "last_updated": "2026-12-16T14:03:16.402Z",
+      "hf_downloads": 44508,
+      "hf_likes": 3389,
+      "last_updated": "2026-12-17T09:28:44.206Z",
       "last_verified": null,
       "categories": [
         "open_weight",
@@ -4189,9 +4188,9 @@
         "source": null
       },
       "benchmarks": {},
-      "hf_downloads": 441533,
-      "hf_likes": 5046,
-      "last_updated": "2026-12-16T14:03:16.402Z",
+      "hf_downloads": 438741,
+      "hf_likes": 5072,
+      "last_updated": "2026-12-17T09:28:44.206Z",
       "last_verified": null,
       "categories": [
         "open_weight",
@@ -4248,9 +4247,9 @@
         "source": null
       },
       "benchmarks": {},
-      "hf_downloads": 591752,
-      "hf_likes": 2368,
-      "last_updated": "2026-12-16T14:03:16.402Z",
+      "hf_downloads": 583541,
+      "hf_likes": 2369,
+      "last_updated": "2026-12-17T09:28:44.206Z",
       "last_verified": null,
       "categories": [
         "open_weight",
@@ -4305,9 +4304,9 @@
         "source": null
       },
       "benchmarks": {},
-      "hf_downloads": 871241,
+      "hf_downloads": 887353,
       "hf_likes": 3992,
-      "last_updated": "2026-12-16T14:03:16.402Z",
+      "last_updated": "2026-12-17T09:28:44.206Z",
       "last_verified": null,
       "categories": [
         "open_weight",
@@ -4359,9 +4358,9 @@
         "source": null
       },
       "benchmarks": {},
-      "hf_downloads": 871241,
+      "hf_downloads": 887353,
       "hf_likes": 3992,
-      "last_updated": "2026-12-16T14:03:16.402Z",
+      "last_updated": "2026-12-17T09:28:44.206Z",
       "last_verified": null,
       "categories": [
         "open_weight",
@@ -4418,7 +4417,7 @@
       "benchmarks": {},
       "hf_downloads": null,
       "hf_likes": null,
-      "last_updated": "2026-12-16T14:03:16.402Z",
+      "last_updated": "2026-12-17T09:28:44.206Z",
       "last_verified": null,
       "categories": [
         "budget",
@@ -4470,9 +4469,9 @@
         "source": null
       },
       "benchmarks": {},
-      "hf_downloads": 29768,
+      "hf_downloads": 30227,
       "hf_likes": 907,
-      "last_updated": "2026-12-16T14:03:16.402Z",
+      "last_updated": "2026-12-17T09:28:44.206Z",
       "last_verified": null,
       "categories": [
         "open_weight",
@@ -4528,9 +4527,9 @@
         "source": null
       },
       "benchmarks": {},
-      "hf_downloads": 178949,
+      "hf_downloads": 178781,
       "hf_likes": 5662,
-      "last_updated": "2026-12-16T14:03:16.402Z",
+      "last_updated": "2026-12-17T09:28:44.206Z",
       "last_verified": null,
       "categories": [
         "open_weight",
@@ -4577,20 +4576,19 @@
         "top_p"
       ],
       "pricing": {
-        "input_per_million": 0.66,
-        "output_per_million": 1.98,
+        "input_per_million": 1.32,
+        "output_per_million": 3.96,
         "currency": "USD",
         "has_free_tier": false,
         "source": null
       },
       "benchmarks": {},
-      "hf_downloads": 41231,
+      "hf_downloads": 42021,
       "hf_likes": 889,
-      "last_updated": "2026-12-16T14:03:16.402Z",
+      "last_updated": "2026-12-17T09:28:44.206Z",
       "last_verified": null,
       "categories": [
         "open_weight",
-        "budget",
         "long_context"
       ]
     },
@@ -4630,7 +4628,7 @@
       "benchmarks": {},
       "hf_downloads": null,
       "hf_likes": null,
-      "last_updated": "2026-12-16T14:03:16.402Z",
+      "last_updated": "2026-12-17T09:28:44.206Z",
       "last_verified": null,
       "categories": [
         "budget"
@@ -4683,7 +4681,7 @@
       "benchmarks": {},
       "hf_downloads": null,
       "hf_likes": null,
-      "last_updated": "2026-12-16T14:03:16.402Z",
+      "last_updated": "2026-12-17T09:28:44.206Z",
       "last_verified": null,
       "categories": [
         "long_context",
@@ -4738,7 +4736,7 @@
       "benchmarks": {},
       "hf_downloads": null,
       "hf_likes": null,
-      "last_updated": "2026-12-16T14:03:16.402Z",
+      "last_updated": "2026-12-17T09:28:44.206Z",
       "last_verified": null,
       "categories": [
         "budget",
@@ -4790,7 +4788,7 @@
       "benchmarks": {},
       "hf_downloads": null,
       "hf_likes": null,
-      "last_updated": "2026-12-16T14:03:16.402Z",
+      "last_updated": "2026-12-17T09:28:44.206Z",
       "last_verified": null,
       "categories": [
         "budget",
@@ -4835,7 +4833,7 @@
       "benchmarks": {},
       "hf_downloads": null,
       "hf_likes": null,
-      "last_updated": "2026-12-16T14:03:16.402Z",
+      "last_updated": "2026-12-17T09:28:44.206Z",
       "last_verified": null,
       "categories": [
         "budget",
@@ -4880,7 +4878,7 @@
       "benchmarks": {},
       "hf_downloads": null,
       "hf_likes": null,
-      "last_updated": "2026-12-16T14:03:16.402Z",
+      "last_updated": "2026-12-17T09:28:44.206Z",
       "last_verified": null,
       "categories": [
         "long_context"
@@ -4917,7 +4915,7 @@
       "benchmarks": {},
       "hf_downloads": null,
       "hf_likes": null,
-      "last_updated": "2026-12-16T14:03:16.402Z",
+      "last_updated": "2026-12-17T09:28:44.206Z",
       "last_verified": null,
       "categories": [
         "free",
@@ -4965,7 +4963,7 @@
       "benchmarks": {},
       "hf_downloads": null,
       "hf_likes": null,
-      "last_updated": "2026-12-16T14:03:16.402Z",
+      "last_updated": "2026-12-17T09:28:44.206Z",
       "last_verified": null,
       "categories": [
         "free",
@@ -5011,7 +5009,7 @@
       "benchmarks": {},
       "hf_downloads": null,
       "hf_likes": null,
-      "last_updated": "2026-12-16T14:03:16.402Z",
+      "last_updated": "2026-12-17T09:28:44.206Z",
       "last_verified": null,
       "categories": [
         "free",
@@ -5067,7 +5065,7 @@
       "benchmarks": {},
       "hf_downloads": null,
       "hf_likes": null,
-      "last_updated": "2026-12-16T14:03:16.402Z",
+      "last_updated": "2026-12-17T09:28:44.206Z",
       "last_verified": null,
       "categories": [
         "free",
@@ -5112,7 +5110,7 @@
       "benchmarks": {},
       "hf_downloads": null,
       "hf_likes": null,
-      "last_updated": "2026-12-16T14:03:16.402Z",
+      "last_updated": "2026-12-17T09:28:44.206Z",
       "last_verified": null,
       "categories": [
         "long_context",
@@ -5155,7 +5153,7 @@
       "benchmarks": {},
       "hf_downloads": null,
       "hf_likes": null,
-      "last_updated": "2026-12-16T14:03:16.402Z",
+      "last_updated": "2026-12-17T09:28:44.206Z",
       "last_verified": null,
       "categories": [
         "long_context",
@@ -5199,7 +5197,7 @@
       "benchmarks": {},
       "hf_downloads": null,
       "hf_likes": null,
-      "last_updated": "2026-12-16T14:03:16.402Z",
+      "last_updated": "2026-12-17T09:28:44.206Z",
       "last_verified": null,
       "categories": [
         "long_context",
@@ -5210,7 +5208,7 @@
       "slug": "fusion",
       "name": "OpenRouter: Fusion",
       "provider": "Openrouter",
-      "description": "Fusion turns your prompt into a small multi-model deliberation. A panel of expert models (see below) analyzes your prompt in parallel with web search and web fetch enabled, then a...",
+      "description": "Fusion turns your prompt into a small multi-model deliberation. Each request bills at the rates of the models it calls (API pricing shows -1). A panel of expert models (see...",
       "website": null,
       "api_docs": null,
       "openrouter_id": "openrouter/fusion",
@@ -5233,7 +5231,7 @@
       "benchmarks": {},
       "hf_downloads": null,
       "hf_likes": null,
-      "last_updated": "2026-12-16T14:03:16.402Z",
+      "last_updated": "2026-12-17T09:28:44.206Z",
       "last_verified": null,
       "categories": [
         "budget",
@@ -5276,7 +5274,7 @@
       "benchmarks": {},
       "hf_downloads": null,
       "hf_likes": null,
-      "last_updated": "2026-12-16T14:03:16.402Z",
+      "last_updated": "2026-12-17T09:28:44.206Z",
       "last_verified": null,
       "categories": [
         "budget",
@@ -5327,7 +5325,7 @@
       "benchmarks": {},
       "hf_downloads": null,
       "hf_likes": null,
-      "last_updated": "2026-12-16T14:03:16.402Z",
+      "last_updated": "2026-12-17T09:28:44.206Z",
       "last_verified": null,
       "categories": [
         "budget",
@@ -5379,7 +5377,7 @@
       "benchmarks": {},
       "hf_downloads": null,
       "hf_likes": null,
-      "last_updated": "2026-12-16T14:03:16.402Z",
+      "last_updated": "2026-12-17T09:28:44.206Z",
       "last_verified": null,
       "categories": [
         "long_context",
@@ -5426,7 +5424,7 @@
       "benchmarks": {},
       "hf_downloads": null,
       "hf_likes": null,
-      "last_updated": "2026-12-16T14:03:16.402Z",
+      "last_updated": "2026-12-17T09:28:44.206Z",
       "last_verified": null,
       "categories": [
         "budget",
@@ -5472,7 +5470,7 @@
       "benchmarks": {},
       "hf_downloads": null,
       "hf_likes": null,
-      "last_updated": "2026-12-16T14:03:16.402Z",
+      "last_updated": "2026-12-17T09:28:44.206Z",
       "last_verified": null,
       "categories": [
         "budget",
@@ -5524,7 +5522,7 @@
       "benchmarks": {},
       "hf_downloads": null,
       "hf_likes": null,
-      "last_updated": "2026-12-16T14:03:16.402Z",
+      "last_updated": "2026-12-17T09:28:44.206Z",
       "last_verified": null,
       "categories": [
         "budget",
@@ -5578,7 +5576,7 @@
       "benchmarks": {},
       "hf_downloads": null,
       "hf_likes": null,
-      "last_updated": "2026-12-16T14:03:16.402Z",
+      "last_updated": "2026-12-17T09:28:44.206Z",
       "last_verified": null,
       "categories": [
         "budget",
@@ -5625,7 +5623,7 @@
       "benchmarks": {},
       "hf_downloads": null,
       "hf_likes": null,
-      "last_updated": "2026-12-16T14:03:16.402Z",
+      "last_updated": "2026-12-17T09:28:44.206Z",
       "last_verified": null,
       "categories": [
         "budget",
@@ -5670,7 +5668,7 @@
       "benchmarks": {},
       "hf_downloads": null,
       "hf_likes": null,
-      "last_updated": "2026-12-16T14:03:16.402Z",
+      "last_updated": "2026-12-17T09:28:44.206Z",
       "last_verified": null,
       "categories": [
         "budget",
@@ -5721,7 +5719,7 @@
       "benchmarks": {},
       "hf_downloads": null,
       "hf_likes": null,
-      "last_updated": "2026-12-16T14:03:16.402Z",
+      "last_updated": "2026-12-17T09:28:44.206Z",
       "last_verified": null,
       "categories": [
         "budget",
@@ -5775,7 +5773,7 @@
       "benchmarks": {},
       "hf_downloads": null,
       "hf_likes": null,
-      "last_updated": "2026-12-16T14:03:16.402Z",
+      "last_updated": "2026-12-17T09:28:44.206Z",
       "last_verified": null,
       "categories": [
         "long_context",
@@ -5828,7 +5826,7 @@
       "benchmarks": {},
       "hf_downloads": null,
       "hf_likes": null,
-      "last_updated": "2026-12-16T14:03:16.402Z",
+      "last_updated": "2026-12-17T09:28:44.206Z",
       "last_verified": null,
       "categories": [
         "budget",
@@ -5881,7 +5879,7 @@
       "benchmarks": {},
       "hf_downloads": null,
       "hf_likes": null,
-      "last_updated": "2026-12-16T14:03:16.402Z",
+      "last_updated": "2026-12-17T09:28:44.206Z",
       "last_verified": null,
       "categories": [
         "long_context",
@@ -5934,7 +5932,7 @@
       "benchmarks": {},
       "hf_downloads": null,
       "hf_likes": null,
-      "last_updated": "2026-12-16T14:03:16.402Z",
+      "last_updated": "2026-12-17T09:28:44.206Z",
       "last_verified": null,
       "categories": [
         "long_context",
@@ -5987,7 +5985,7 @@
       "benchmarks": {},
       "hf_downloads": null,
       "hf_likes": null,
-      "last_updated": "2026-12-16T14:03:16.402Z",
+      "last_updated": "2026-12-17T09:28:44.206Z",
       "last_verified": null,
       "categories": [
         "budget",
@@ -6041,7 +6039,7 @@
       "benchmarks": {},
       "hf_downloads": null,
       "hf_likes": null,
-      "last_updated": "2026-12-16T14:03:16.402Z",
+      "last_updated": "2026-12-17T09:28:44.206Z",
       "last_verified": null,
       "categories": [
         "budget",
@@ -6093,7 +6091,7 @@
       "benchmarks": {},
       "hf_downloads": null,
       "hf_likes": null,
-      "last_updated": "2026-12-16T14:03:16.402Z",
+      "last_updated": "2026-12-17T09:28:44.206Z",
       "last_verified": null,
       "categories": [
         "budget",
@@ -6147,7 +6145,7 @@
       "benchmarks": {},
       "hf_downloads": null,
       "hf_likes": null,
-      "last_updated": "2026-12-16T14:03:16.402Z",
+      "last_updated": "2026-12-17T09:28:44.206Z",
       "last_verified": null,
       "categories": [
         "budget",
@@ -6199,7 +6197,7 @@
       "benchmarks": {},
       "hf_downloads": null,
       "hf_likes": null,
-      "last_updated": "2026-12-16T14:03:16.402Z",
+      "last_updated": "2026-12-17T09:28:44.206Z",
       "last_verified": null,
       "categories": [
         "budget",
@@ -6253,7 +6251,7 @@
       "benchmarks": {},
       "hf_downloads": null,
       "hf_likes": null,
-      "last_updated": "2026-12-16T14:03:16.402Z",
+      "last_updated": "2026-12-17T09:28:44.206Z",
       "last_verified": null,
       "categories": [
         "budget",
@@ -6305,7 +6303,7 @@
       "benchmarks": {},
       "hf_downloads": null,
       "hf_likes": null,
-      "last_updated": "2026-12-16T14:03:16.402Z",
+      "last_updated": "2026-12-17T09:28:44.206Z",
       "last_verified": null,
       "categories": [
         "budget",
@@ -6359,7 +6357,7 @@
       "benchmarks": {},
       "hf_downloads": null,
       "hf_likes": null,
-      "last_updated": "2026-12-16T14:03:16.402Z",
+      "last_updated": "2026-12-17T09:28:44.206Z",
       "last_verified": null,
       "categories": [
         "budget",
@@ -6411,7 +6409,7 @@
       "benchmarks": {},
       "hf_downloads": null,
       "hf_likes": null,
-      "last_updated": "2026-12-16T14:03:16.402Z",
+      "last_updated": "2026-12-17T09:28:44.206Z",
       "last_verified": null,
       "categories": [
         "budget",
@@ -6486,7 +6484,7 @@
       },
       "hf_downloads": null,
       "hf_likes": null,
-      "last_updated": "2026-12-16T14:03:16.402Z",
+      "last_updated": "2026-12-17T09:28:44.206Z",
       "last_verified": "2026-05-17",
       "categories": [
         "free",
@@ -6542,7 +6540,7 @@
       "benchmarks": {},
       "hf_downloads": null,
       "hf_likes": null,
-      "last_updated": "2026-12-16T14:03:16.402Z",
+      "last_updated": "2026-12-17T09:28:44.206Z",
       "last_verified": null,
       "categories": [
         "budget",
@@ -6596,7 +6594,7 @@
       "benchmarks": {},
       "hf_downloads": null,
       "hf_likes": null,
-      "last_updated": "2026-12-16T14:03:16.402Z",
+      "last_updated": "2026-12-17T09:28:44.206Z",
       "last_verified": null,
       "categories": [
         "budget",
@@ -6646,7 +6644,7 @@
       "benchmarks": {},
       "hf_downloads": null,
       "hf_likes": null,
-      "last_updated": "2026-12-16T14:03:16.402Z",
+      "last_updated": "2026-12-17T09:28:44.206Z",
       "last_verified": null,
       "categories": [
         "vision",
@@ -6691,7 +6689,7 @@
       "benchmarks": {},
       "hf_downloads": null,
       "hf_likes": null,
-      "last_updated": "2026-12-16T14:03:16.402Z",
+      "last_updated": "2026-12-17T09:28:44.206Z",
       "last_verified": null,
       "categories": [
         "vision",
@@ -6742,7 +6740,7 @@
       "benchmarks": {},
       "hf_downloads": null,
       "hf_likes": null,
-      "last_updated": "2026-12-16T14:03:16.402Z",
+      "last_updated": "2026-12-17T09:28:44.206Z",
       "last_verified": null,
       "categories": [
         "long_context",
@@ -6795,7 +6793,7 @@
       "benchmarks": {},
       "hf_downloads": null,
       "hf_likes": null,
-      "last_updated": "2026-12-16T14:03:16.402Z",
+      "last_updated": "2026-12-17T09:28:44.206Z",
       "last_verified": null,
       "categories": [
         "long_context",
@@ -6848,7 +6846,7 @@
       "benchmarks": {},
       "hf_downloads": null,
       "hf_likes": null,
-      "last_updated": "2026-12-16T14:03:16.402Z",
+      "last_updated": "2026-12-17T09:28:44.206Z",
       "last_verified": null,
       "categories": [
         "long_context",
@@ -6901,7 +6899,7 @@
       "benchmarks": {},
       "hf_downloads": null,
       "hf_likes": null,
-      "last_updated": "2026-12-16T14:03:16.402Z",
+      "last_updated": "2026-12-17T09:28:44.206Z",
       "last_verified": null,
       "categories": [
         "long_context",
@@ -6954,7 +6952,7 @@
       "benchmarks": {},
       "hf_downloads": null,
       "hf_likes": null,
-      "last_updated": "2026-12-16T14:03:16.402Z",
+      "last_updated": "2026-12-17T09:28:44.206Z",
       "last_verified": null,
       "categories": [
         "long_context",
@@ -7007,7 +7005,7 @@
       "benchmarks": {},
       "hf_downloads": null,
       "hf_likes": null,
-      "last_updated": "2026-12-16T14:03:16.402Z",
+      "last_updated": "2026-12-17T09:28:44.206Z",
       "last_verified": null,
       "categories": [
         "budget",
@@ -7061,7 +7059,7 @@
       "benchmarks": {},
       "hf_downloads": null,
       "hf_likes": null,
-      "last_updated": "2026-12-16T14:03:16.402Z",
+      "last_updated": "2026-12-17T09:28:44.206Z",
       "last_verified": null,
       "categories": [
         "long_context",
@@ -7114,7 +7112,7 @@
       "benchmarks": {},
       "hf_downloads": null,
       "hf_likes": null,
-      "last_updated": "2026-12-16T14:03:16.402Z",
+      "last_updated": "2026-12-17T09:28:44.206Z",
       "last_verified": null,
       "categories": [
         "long_context",
@@ -7167,7 +7165,7 @@
       "benchmarks": {},
       "hf_downloads": null,
       "hf_likes": null,
-      "last_updated": "2026-12-16T14:03:16.402Z",
+      "last_updated": "2026-12-17T09:28:44.206Z",
       "last_verified": null,
       "categories": [
         "long_context",
@@ -7219,7 +7217,7 @@
       "benchmarks": {},
       "hf_downloads": null,
       "hf_likes": null,
-      "last_updated": "2026-12-16T14:03:16.402Z",
+      "last_updated": "2026-12-17T09:28:44.206Z",
       "last_verified": null,
       "categories": [
         "long_context",
@@ -7271,7 +7269,7 @@
       "benchmarks": {},
       "hf_downloads": null,
       "hf_likes": null,
-      "last_updated": "2026-12-16T14:03:16.402Z",
+      "last_updated": "2026-12-17T09:28:44.206Z",
       "last_verified": null,
       "categories": [
         "long_context",
@@ -7319,7 +7317,7 @@
       "benchmarks": {},
       "hf_downloads": null,
       "hf_likes": null,
-      "last_updated": "2026-12-16T14:03:16.402Z",
+      "last_updated": "2026-12-17T09:28:44.206Z",
       "last_verified": null,
       "categories": [
         "vision",
@@ -7366,7 +7364,7 @@
       "benchmarks": {},
       "hf_downloads": null,
       "hf_likes": null,
-      "last_updated": "2026-12-16T14:03:16.402Z",
+      "last_updated": "2026-12-17T09:28:44.206Z",
       "last_verified": null,
       "categories": [
         "budget",
@@ -7412,7 +7410,7 @@
       "benchmarks": {},
       "hf_downloads": null,
       "hf_likes": null,
-      "last_updated": "2026-12-16T14:03:16.402Z",
+      "last_updated": "2026-12-17T09:28:44.206Z",
       "last_verified": null,
       "categories": [
         "vision",
@@ -7463,7 +7461,7 @@
       "benchmarks": {},
       "hf_downloads": null,
       "hf_likes": null,
-      "last_updated": "2026-12-16T14:03:16.402Z",
+      "last_updated": "2026-12-17T09:28:44.206Z",
       "last_verified": null,
       "categories": [
         "long_context",
@@ -7508,7 +7506,7 @@
       "benchmarks": {},
       "hf_downloads": null,
       "hf_likes": null,
-      "last_updated": "2026-12-16T14:03:16.402Z",
+      "last_updated": "2026-12-17T09:28:44.206Z",
       "last_verified": null,
       "categories": [
         "vision",
@@ -7553,7 +7551,7 @@
       "benchmarks": {},
       "hf_downloads": null,
       "hf_likes": null,
-      "last_updated": "2026-12-16T14:03:16.402Z",
+      "last_updated": "2026-12-17T09:28:44.206Z",
       "last_verified": null,
       "categories": [
         "vision",
@@ -7605,7 +7603,7 @@
       "benchmarks": {},
       "hf_downloads": null,
       "hf_likes": null,
-      "last_updated": "2026-12-16T14:03:16.402Z",
+      "last_updated": "2026-12-17T09:28:44.206Z",
       "last_verified": null,
       "categories": [
         "long_context",
@@ -7649,9 +7647,9 @@
         "source": null
       },
       "benchmarks": {},
-      "hf_downloads": 17305,
+      "hf_downloads": 16354,
       "hf_likes": 575,
-      "last_updated": "2026-12-16T14:03:16.402Z",
+      "last_updated": "2026-12-17T09:28:44.206Z",
       "last_verified": null,
       "categories": [
         "open_weight",
@@ -7700,9 +7698,9 @@
         "source": null
       },
       "benchmarks": {},
-      "hf_downloads": 302366,
-      "hf_likes": 958,
-      "last_updated": "2026-12-16T14:03:16.402Z",
+      "hf_downloads": 294127,
+      "hf_likes": 959,
+      "last_updated": "2026-12-17T09:28:44.206Z",
       "last_verified": null,
       "categories": [
         "open_weight",
@@ -7754,9 +7752,9 @@
         "source": null
       },
       "benchmarks": {},
-      "hf_downloads": 214660,
-      "hf_likes": 2090,
-      "last_updated": "2026-12-16T14:03:16.402Z",
+      "hf_downloads": 220956,
+      "hf_likes": 2091,
+      "last_updated": "2026-12-17T09:28:44.206Z",
       "last_verified": null,
       "categories": [
         "open_weight",
@@ -7806,9 +7804,9 @@
         "source": null
       },
       "benchmarks": {},
-      "hf_downloads": 908585,
-      "hf_likes": 1773,
-      "last_updated": "2026-12-16T14:03:16.402Z",
+      "hf_downloads": 906052,
+      "hf_likes": 1779,
+      "last_updated": "2026-12-17T09:28:44.206Z",
       "last_verified": null,
       "categories": [
         "open_weight",
@@ -7864,9 +7862,9 @@
         "source": null
       },
       "benchmarks": {},
-      "hf_downloads": 3165307,
-      "hf_likes": 1927,
-      "last_updated": "2026-12-16T14:03:16.402Z",
+      "hf_downloads": 3100319,
+      "hf_likes": 1934,
+      "last_updated": "2026-12-17T09:28:44.206Z",
       "last_verified": null,
       "categories": [
         "open_weight",
@@ -7912,9 +7910,9 @@
         "source": null
       },
       "benchmarks": {},
-      "hf_downloads": 3165307,
-      "hf_likes": 1927,
-      "last_updated": "2026-12-16T14:03:16.402Z",
+      "hf_downloads": 3100319,
+      "hf_likes": 1934,
+      "last_updated": "2026-12-17T09:28:44.206Z",
       "last_verified": null,
       "categories": [
         "open_weight",
@@ -7969,9 +7967,9 @@
         "source": null
       },
       "benchmarks": {},
-      "hf_downloads": 3165307,
-      "hf_likes": 1927,
-      "last_updated": "2026-12-16T14:03:16.402Z",
+      "hf_downloads": 3100319,
+      "hf_likes": 1934,
+      "last_updated": "2026-12-17T09:28:44.206Z",
       "last_verified": null,
       "categories": [
         "open_weight",
@@ -8028,9 +8026,9 @@
         "source": null
       },
       "benchmarks": {},
-      "hf_downloads": 5090216,
-      "hf_likes": 4493,
-      "last_updated": "2026-12-16T14:03:16.402Z",
+      "hf_downloads": 5065676,
+      "hf_likes": 4503,
+      "last_updated": "2026-12-17T09:28:44.206Z",
       "last_verified": null,
       "categories": [
         "open_weight",
@@ -8076,9 +8074,9 @@
         "source": null
       },
       "benchmarks": {},
-      "hf_downloads": 5090216,
-      "hf_likes": 4493,
-      "last_updated": "2026-12-16T14:03:16.402Z",
+      "hf_downloads": 5065676,
+      "hf_likes": 4503,
+      "last_updated": "2026-12-17T09:28:44.206Z",
       "last_verified": null,
       "categories": [
         "open_weight",
@@ -8133,9 +8131,9 @@
         "source": null
       },
       "benchmarks": {},
-      "hf_downloads": 5090216,
-      "hf_likes": 4493,
-      "last_updated": "2026-12-16T14:03:16.402Z",
+      "hf_downloads": 5065676,
+      "hf_likes": 4503,
+      "last_updated": "2026-12-17T09:28:44.206Z",
       "last_verified": null,
       "categories": [
         "open_weight",
@@ -8192,7 +8190,7 @@
       "benchmarks": {},
       "hf_downloads": null,
       "hf_likes": null,
-      "last_updated": "2026-12-16T14:03:16.402Z",
+      "last_updated": "2026-12-17T09:28:44.206Z",
       "last_verified": null,
       "categories": [
         "budget",
@@ -8235,9 +8233,9 @@
         "source": null
       },
       "benchmarks": {},
-      "hf_downloads": 196552,
+      "hf_downloads": 196856,
       "hf_likes": 1409,
-      "last_updated": "2026-12-16T14:03:16.402Z",
+      "last_updated": "2026-12-17T09:28:44.206Z",
       "last_verified": null,
       "categories": [
         "open_weight",
@@ -8279,9 +8277,9 @@
         "source": null
       },
       "benchmarks": {},
-      "hf_downloads": 254000,
+      "hf_downloads": 245594,
       "hf_likes": 647,
-      "last_updated": "2026-12-16T14:03:16.402Z",
+      "last_updated": "2026-12-17T09:28:44.206Z",
       "last_verified": null,
       "categories": [
         "open_weight",
@@ -8324,9 +8322,9 @@
         "source": null
       },
       "benchmarks": {},
-      "hf_downloads": 17784,
+      "hf_downloads": 17888,
       "hf_likes": 728,
-      "last_updated": "2026-12-16T14:03:16.402Z",
+      "last_updated": "2026-12-17T09:28:44.206Z",
       "last_verified": null,
       "categories": [
         "open_weight",
@@ -8377,9 +8375,9 @@
         "source": null
       },
       "benchmarks": {},
-      "hf_downloads": 13916,
-      "hf_likes": 1236,
-      "last_updated": "2026-12-16T14:03:16.402Z",
+      "hf_downloads": 13417,
+      "hf_likes": 1235,
+      "last_updated": "2026-12-17T09:28:44.206Z",
       "last_verified": null,
       "categories": [
         "open_weight",
@@ -8422,9 +8420,9 @@
         "source": null
       },
       "benchmarks": {},
-      "hf_downloads": 6474,
+      "hf_downloads": 6588,
       "hf_likes": 399,
-      "last_updated": "2026-12-16T14:03:16.402Z",
+      "last_updated": "2026-12-17T09:28:44.206Z",
       "last_verified": null,
       "categories": [
         "open_weight",
@@ -8492,9 +8490,9 @@
           "source": null
         }
       },
-      "hf_downloads": 40272,
+      "hf_downloads": 38292,
       "hf_likes": 1958,
-      "last_updated": "2026-12-16T14:03:16.402Z",
+      "last_updated": "2026-12-17T09:28:44.206Z",
       "last_verified": "2026-05-17",
       "categories": [
         "open_weight",
@@ -8547,9 +8545,9 @@
         "source": null
       },
       "benchmarks": {},
-      "hf_downloads": 721853,
+      "hf_downloads": 709165,
       "hf_likes": 1870,
-      "last_updated": "2026-12-16T14:03:16.402Z",
+      "last_updated": "2026-12-17T09:28:44.206Z",
       "last_verified": null,
       "categories": [
         "open_weight",
@@ -8599,9 +8597,9 @@
         "source": null
       },
       "benchmarks": {},
-      "hf_downloads": 116777,
+      "hf_downloads": 114534,
       "hf_likes": 2016,
-      "last_updated": "2026-12-16T14:03:16.402Z",
+      "last_updated": "2026-12-17T09:28:44.206Z",
       "last_verified": null,
       "categories": [
         "open_weight",
@@ -8651,9 +8649,9 @@
         "source": null
       },
       "benchmarks": {},
-      "hf_downloads": 75087,
-      "hf_likes": 1848,
-      "last_updated": "2026-12-16T14:03:16.402Z",
+      "hf_downloads": 79091,
+      "hf_likes": 1849,
+      "last_updated": "2026-12-17T09:28:44.206Z",
       "last_verified": null,
       "categories": [
         "open_weight"
@@ -8702,9 +8700,9 @@
         "source": null
       },
       "benchmarks": {},
-      "hf_downloads": 75087,
-      "hf_likes": 1848,
-      "last_updated": "2026-12-16T14:03:16.402Z",
+      "hf_downloads": 79091,
+      "hf_likes": 1849,
+      "last_updated": "2026-12-17T09:28:44.206Z",
       "last_verified": null,
       "categories": [
         "open_weight",
@@ -8757,9 +8755,9 @@
         "source": null
       },
       "benchmarks": {},
-      "hf_downloads": 1284432,
-      "hf_likes": 5115,
-      "last_updated": "2026-12-16T14:03:16.402Z",
+      "hf_downloads": 1307808,
+      "hf_likes": 5114,
+      "last_updated": "2026-12-17T09:28:44.206Z",
       "last_verified": null,
       "categories": [
         "open_weight",
@@ -8815,9 +8813,9 @@
         "source": null
       },
       "benchmarks": {},
-      "hf_downloads": 615351,
-      "hf_likes": 2613,
-      "last_updated": "2026-12-16T14:03:16.402Z",
+      "hf_downloads": 632293,
+      "hf_likes": 2639,
+      "last_updated": "2026-12-17T09:28:44.206Z",
       "last_verified": null,
       "categories": [
         "open_weight",
@@ -8872,9 +8870,9 @@
         "source": null
       },
       "benchmarks": {},
-      "hf_downloads": 615351,
-      "hf_likes": 2613,
-      "last_updated": "2026-12-16T14:03:16.402Z",
+      "hf_downloads": 632293,
+      "hf_likes": 2639,
+      "last_updated": "2026-12-17T09:28:44.206Z",
       "last_verified": null,
       "categories": [
         "open_weight",
@@ -8931,9 +8929,9 @@
         "source": null
       },
       "benchmarks": {},
-      "hf_downloads": 4282729,
-      "hf_likes": 3324,
-      "last_updated": "2026-12-16T14:03:16.402Z",
+      "hf_downloads": 4090457,
+      "hf_likes": 3330,
+      "last_updated": "2026-12-17T09:28:44.206Z",
       "last_verified": null,
       "categories": [
         "open_weight",
@@ -8991,9 +8989,9 @@
         "source": null
       },
       "benchmarks": {},
-      "hf_downloads": 4282729,
-      "hf_likes": 3324,
-      "last_updated": "2026-12-16T14:03:16.402Z",
+      "hf_downloads": 4090457,
+      "hf_likes": 3330,
+      "last_updated": "2026-12-17T09:28:44.206Z",
       "last_verified": null,
       "categories": [
         "open_weight",
@@ -9051,9 +9049,9 @@
         "source": null
       },
       "benchmarks": {},
-      "hf_downloads": 4282729,
-      "hf_likes": 3324,
-      "last_updated": "2026-12-16T14:03:16.402Z",
+      "hf_downloads": 4090457,
+      "hf_likes": 3330,
+      "last_updated": "2026-12-17T09:28:44.206Z",
       "last_verified": null,
       "categories": [
         "open_weight",
@@ -9104,7 +9102,7 @@
       "benchmarks": {},
       "hf_downloads": null,
       "hf_likes": null,
-      "last_updated": "2026-12-16T14:03:16.402Z",
+      "last_updated": "2026-12-17T09:28:44.206Z",
       "last_verified": null,
       "categories": [
         "budget",
@@ -9154,7 +9152,7 @@
       "benchmarks": {},
       "hf_downloads": null,
       "hf_likes": null,
-      "last_updated": "2026-12-16T14:03:16.402Z",
+      "last_updated": "2026-12-17T09:28:44.206Z",
       "last_verified": null,
       "categories": [
         "budget",
@@ -9206,9 +9204,9 @@
         "source": null
       },
       "benchmarks": {},
-      "hf_downloads": 615351,
-      "hf_likes": 2613,
-      "last_updated": "2026-12-16T14:03:16.402Z",
+      "hf_downloads": 632293,
+      "hf_likes": 2639,
+      "last_updated": "2026-12-17T09:28:44.206Z",
       "last_verified": null,
       "categories": [
         "open_weight",
@@ -9261,7 +9259,7 @@
       "benchmarks": {},
       "hf_downloads": null,
       "hf_likes": null,
-      "last_updated": "2026-12-16T14:03:16.402Z",
+      "last_updated": "2026-12-17T09:28:44.206Z",
       "last_verified": null,
       "categories": [
         "long_context"
@@ -9318,7 +9316,7 @@
       "benchmarks": {},
       "hf_downloads": null,
       "hf_likes": null,
-      "last_updated": "2026-12-16T14:03:16.402Z",
+      "last_updated": "2026-12-17T09:28:44.206Z",
       "last_verified": null,
       "categories": [
         "long_context",
@@ -9363,7 +9361,7 @@
       "benchmarks": {},
       "hf_downloads": null,
       "hf_likes": null,
-      "last_updated": "2026-12-16T14:03:16.402Z",
+      "last_updated": "2026-12-17T09:28:44.206Z",
       "last_verified": null,
       "categories": []
     },
@@ -9406,7 +9404,7 @@
       "benchmarks": {},
       "hf_downloads": null,
       "hf_likes": null,
-      "last_updated": "2026-12-16T14:03:16.402Z",
+      "last_updated": "2026-12-17T09:28:44.206Z",
       "last_verified": null,
       "categories": [
         "vision",
@@ -9464,7 +9462,7 @@
       "benchmarks": {},
       "hf_downloads": null,
       "hf_likes": null,
-      "last_updated": "2026-12-16T14:03:16.402Z",
+      "last_updated": "2026-12-17T09:28:44.206Z",
       "last_verified": null,
       "categories": [
         "budget",
@@ -9523,7 +9521,7 @@
       "benchmarks": {},
       "hf_downloads": null,
       "hf_likes": null,
-      "last_updated": "2026-12-16T14:03:16.402Z",
+      "last_updated": "2026-12-17T09:28:44.206Z",
       "last_verified": null,
       "categories": [
         "budget",
@@ -9583,7 +9581,7 @@
       "benchmarks": {},
       "hf_downloads": null,
       "hf_likes": null,
-      "last_updated": "2026-12-16T14:03:16.402Z",
+      "last_updated": "2026-12-17T09:28:44.206Z",
       "last_verified": null,
       "categories": [
         "long_context",
@@ -9636,7 +9634,7 @@
       "benchmarks": {},
       "hf_downloads": null,
       "hf_likes": null,
-      "last_updated": "2026-12-16T14:03:16.402Z",
+      "last_updated": "2026-12-17T09:28:44.206Z",
       "last_verified": null,
       "categories": [
         "free",
@@ -9683,7 +9681,7 @@
       "benchmarks": {},
       "hf_downloads": null,
       "hf_likes": null,
-      "last_updated": "2026-12-16T14:03:16.402Z",
+      "last_updated": "2026-12-17T09:28:44.206Z",
       "last_verified": null,
       "categories": [
         "long_context",
@@ -9729,7 +9727,7 @@
       "benchmarks": {},
       "hf_downloads": null,
       "hf_likes": null,
-      "last_updated": "2026-12-16T14:03:16.402Z",
+      "last_updated": "2026-12-17T09:28:44.206Z",
       "last_verified": null,
       "categories": [
         "budget",
@@ -9777,7 +9775,7 @@
       "benchmarks": {},
       "hf_downloads": null,
       "hf_likes": null,
-      "last_updated": "2026-12-16T14:03:16.402Z",
+      "last_updated": "2026-12-17T09:28:44.206Z",
       "last_verified": null,
       "categories": [
         "budget",
@@ -9824,7 +9822,7 @@
       "benchmarks": {},
       "hf_downloads": null,
       "hf_likes": null,
-      "last_updated": "2026-12-16T14:03:16.402Z",
+      "last_updated": "2026-12-17T09:28:44.206Z",
       "last_verified": null,
       "categories": [
         "budget",
@@ -9871,7 +9869,7 @@
       "benchmarks": {},
       "hf_downloads": null,
       "hf_likes": null,
-      "last_updated": "2026-12-16T14:03:16.402Z",
+      "last_updated": "2026-12-17T09:28:44.206Z",
       "last_verified": null,
       "categories": [
         "budget",
@@ -9927,7 +9925,7 @@
       "benchmarks": {},
       "hf_downloads": null,
       "hf_likes": null,
-      "last_updated": "2026-12-16T14:03:16.402Z",
+      "last_updated": "2026-12-17T09:28:44.206Z",
       "last_verified": null,
       "categories": [
         "vision",
@@ -9979,7 +9977,7 @@
       "benchmarks": {},
       "hf_downloads": null,
       "hf_likes": null,
-      "last_updated": "2026-12-16T14:03:16.402Z",
+      "last_updated": "2026-12-17T09:28:44.206Z",
       "last_verified": null,
       "categories": [
         "vision",
@@ -10033,7 +10031,7 @@
       "benchmarks": {},
       "hf_downloads": null,
       "hf_likes": null,
-      "last_updated": "2026-12-16T14:03:16.402Z",
+      "last_updated": "2026-12-17T09:28:44.206Z",
       "last_verified": null,
       "categories": [
         "vision",
@@ -10086,7 +10084,7 @@
       "benchmarks": {},
       "hf_downloads": null,
       "hf_likes": null,
-      "last_updated": "2026-12-16T14:03:16.402Z",
+      "last_updated": "2026-12-17T09:28:44.206Z",
       "last_verified": null,
       "categories": [
         "vision",
@@ -10139,7 +10137,7 @@
       "benchmarks": {},
       "hf_downloads": null,
       "hf_likes": null,
-      "last_updated": "2026-12-16T14:03:16.402Z",
+      "last_updated": "2026-12-17T09:28:44.206Z",
       "last_verified": null,
       "categories": [
         "vision",
@@ -10193,7 +10191,7 @@
       "benchmarks": {},
       "hf_downloads": null,
       "hf_likes": null,
-      "last_updated": "2026-12-16T14:03:16.402Z",
+      "last_updated": "2026-12-17T09:28:44.206Z",
       "last_verified": null,
       "categories": [
         "budget",
@@ -10247,7 +10245,7 @@
       "benchmarks": {},
       "hf_downloads": null,
       "hf_likes": null,
-      "last_updated": "2026-12-16T14:03:16.402Z",
+      "last_updated": "2026-12-17T09:28:44.206Z",
       "last_verified": null,
       "categories": [
         "budget",
@@ -10301,7 +10299,7 @@
       "benchmarks": {},
       "hf_downloads": null,
       "hf_likes": null,
-      "last_updated": "2026-12-16T14:03:16.402Z",
+      "last_updated": "2026-12-17T09:28:44.206Z",
       "last_verified": null,
       "categories": [
         "budget",
@@ -10349,7 +10347,7 @@
       "benchmarks": {},
       "hf_downloads": null,
       "hf_likes": null,
-      "last_updated": "2026-12-16T14:03:16.402Z",
+      "last_updated": "2026-12-17T09:28:44.206Z",
       "last_verified": null,
       "categories": [
         "vision",
@@ -10397,7 +10395,7 @@
       "benchmarks": {},
       "hf_downloads": null,
       "hf_likes": null,
-      "last_updated": "2026-12-16T14:03:16.402Z",
+      "last_updated": "2026-12-17T09:28:44.206Z",
       "last_verified": null,
       "categories": [
         "vision",
@@ -10444,7 +10442,7 @@
       "benchmarks": {},
       "hf_downloads": null,
       "hf_likes": null,
-      "last_updated": "2026-12-16T14:03:16.402Z",
+      "last_updated": "2026-12-17T09:28:44.206Z",
       "last_verified": null,
       "categories": [
         "budget",
@@ -10491,7 +10489,7 @@
       "benchmarks": {},
       "hf_downloads": null,
       "hf_likes": null,
-      "last_updated": "2026-12-16T14:03:16.402Z",
+      "last_updated": "2026-12-17T09:28:44.206Z",
       "last_verified": null,
       "categories": [
         "vision",
@@ -10537,7 +10535,7 @@
       "benchmarks": {},
       "hf_downloads": null,
       "hf_likes": null,
-      "last_updated": "2026-12-16T14:03:16.402Z",
+      "last_updated": "2026-12-17T09:28:44.206Z",
       "last_verified": null,
       "categories": [
         "vision",
@@ -10583,7 +10581,7 @@
       "benchmarks": {},
       "hf_downloads": null,
       "hf_likes": null,
-      "last_updated": "2026-12-16T14:03:16.402Z",
+      "last_updated": "2026-12-17T09:28:44.206Z",
       "last_verified": null,
       "categories": [
         "budget",
@@ -10632,7 +10630,7 @@
       "benchmarks": {},
       "hf_downloads": null,
       "hf_likes": null,
-      "last_updated": "2026-12-16T14:03:16.402Z",
+      "last_updated": "2026-12-17T09:28:44.206Z",
       "last_verified": null,
       "categories": [
         "vision",
@@ -10679,7 +10677,7 @@
       "benchmarks": {},
       "hf_downloads": null,
       "hf_likes": null,
-      "last_updated": "2026-12-16T14:03:16.402Z",
+      "last_updated": "2026-12-17T09:28:44.206Z",
       "last_verified": null,
       "categories": [
         "budget",
@@ -10724,7 +10722,7 @@
       "benchmarks": {},
       "hf_downloads": null,
       "hf_likes": null,
-      "last_updated": "2026-12-16T14:03:16.402Z",
+      "last_updated": "2026-12-17T09:28:44.206Z",
       "last_verified": null,
       "categories": [
         "vision",
@@ -10770,7 +10768,7 @@
       "benchmarks": {},
       "hf_downloads": null,
       "hf_likes": null,
-      "last_updated": "2026-12-16T14:03:16.402Z",
+      "last_updated": "2026-12-17T09:28:44.206Z",
       "last_verified": null,
       "categories": [
         "vision",
@@ -10817,7 +10815,7 @@
       "benchmarks": {},
       "hf_downloads": null,
       "hf_likes": null,
-      "last_updated": "2026-12-16T14:03:16.402Z",
+      "last_updated": "2026-12-17T09:28:44.206Z",
       "last_verified": null,
       "categories": [
         "vision",
@@ -10864,7 +10862,7 @@
       "benchmarks": {},
       "hf_downloads": null,
       "hf_likes": null,
-      "last_updated": "2026-12-16T14:03:16.402Z",
+      "last_updated": "2026-12-17T09:28:44.206Z",
       "last_verified": null,
       "categories": [
         "vision",
@@ -10912,7 +10910,7 @@
       "benchmarks": {},
       "hf_downloads": null,
       "hf_likes": null,
-      "last_updated": "2026-12-16T14:03:16.402Z",
+      "last_updated": "2026-12-17T09:28:44.206Z",
       "last_verified": null,
       "categories": [
         "vision",
@@ -10960,7 +10958,7 @@
       "benchmarks": {},
       "hf_downloads": null,
       "hf_likes": null,
-      "last_updated": "2026-12-16T14:03:16.402Z",
+      "last_updated": "2026-12-17T09:28:44.206Z",
       "last_verified": null,
       "categories": [
         "long_context",
@@ -11008,7 +11006,7 @@
       "benchmarks": {},
       "hf_downloads": null,
       "hf_likes": null,
-      "last_updated": "2026-12-16T14:03:16.402Z",
+      "last_updated": "2026-12-17T09:28:44.206Z",
       "last_verified": null,
       "categories": [
         "long_context",
@@ -11056,7 +11054,7 @@
       "benchmarks": {},
       "hf_downloads": null,
       "hf_likes": null,
-      "last_updated": "2026-12-16T14:03:16.402Z",
+      "last_updated": "2026-12-17T09:28:44.206Z",
       "last_verified": null,
       "categories": [
         "vision",
@@ -11104,7 +11102,7 @@
       "benchmarks": {},
       "hf_downloads": null,
       "hf_likes": null,
-      "last_updated": "2026-12-16T14:03:16.402Z",
+      "last_updated": "2026-12-17T09:28:44.206Z",
       "last_verified": null,
       "categories": [
         "budget",
@@ -11152,7 +11150,7 @@
       "benchmarks": {},
       "hf_downloads": null,
       "hf_likes": null,
-      "last_updated": "2026-12-16T14:03:16.402Z",
+      "last_updated": "2026-12-17T09:28:44.206Z",
       "last_verified": null,
       "categories": [
         "budget",
@@ -11201,7 +11199,7 @@
       "benchmarks": {},
       "hf_downloads": null,
       "hf_likes": null,
-      "last_updated": "2026-12-16T14:03:16.402Z",
+      "last_updated": "2026-12-17T09:28:44.206Z",
       "last_verified": null,
       "categories": [
         "budget",
@@ -11249,7 +11247,7 @@
       "benchmarks": {},
       "hf_downloads": null,
       "hf_likes": null,
-      "last_updated": "2026-12-16T14:03:16.402Z",
+      "last_updated": "2026-12-17T09:28:44.206Z",
       "last_verified": null,
       "categories": [
         "budget",
@@ -11298,7 +11296,7 @@
       "benchmarks": {},
       "hf_downloads": null,
       "hf_likes": null,
-      "last_updated": "2026-12-16T14:03:16.402Z",
+      "last_updated": "2026-12-17T09:28:44.206Z",
       "last_verified": null,
       "categories": [
         "long_context",
@@ -11346,7 +11344,7 @@
       "benchmarks": {},
       "hf_downloads": null,
       "hf_likes": null,
-      "last_updated": "2026-12-16T14:03:16.402Z",
+      "last_updated": "2026-12-17T09:28:44.206Z",
       "last_verified": null,
       "categories": [
         "long_context",
@@ -11394,7 +11392,7 @@
       "benchmarks": {},
       "hf_downloads": null,
       "hf_likes": null,
-      "last_updated": "2026-12-16T14:03:16.402Z",
+      "last_updated": "2026-12-17T09:28:44.206Z",
       "last_verified": null,
       "categories": [
         "long_context",
@@ -11442,7 +11440,7 @@
       "benchmarks": {},
       "hf_downloads": null,
       "hf_likes": null,
-      "last_updated": "2026-12-16T14:03:16.402Z",
+      "last_updated": "2026-12-17T09:28:44.206Z",
       "last_verified": null,
       "categories": [
         "long_context",
@@ -11490,7 +11488,7 @@
       "benchmarks": {},
       "hf_downloads": null,
       "hf_likes": null,
-      "last_updated": "2026-12-16T14:03:16.402Z",
+      "last_updated": "2026-12-17T09:28:44.206Z",
       "last_verified": null,
       "categories": [
         "long_context",
@@ -11537,7 +11535,7 @@
       "benchmarks": {},
       "hf_downloads": null,
       "hf_likes": null,
-      "last_updated": "2026-12-16T14:03:16.402Z",
+      "last_updated": "2026-12-17T09:28:44.206Z",
       "last_verified": null,
       "categories": [
         "vision",
@@ -11585,7 +11583,7 @@
       "benchmarks": {},
       "hf_downloads": null,
       "hf_likes": null,
-      "last_updated": "2026-12-16T14:03:16.402Z",
+      "last_updated": "2026-12-17T09:28:44.206Z",
       "last_verified": null,
       "categories": [
         "budget",
@@ -11634,7 +11632,7 @@
       "benchmarks": {},
       "hf_downloads": null,
       "hf_likes": null,
-      "last_updated": "2026-12-16T14:03:16.402Z",
+      "last_updated": "2026-12-17T09:28:44.206Z",
       "last_verified": null,
       "categories": [
         "budget",
@@ -11684,7 +11682,7 @@
       "benchmarks": {},
       "hf_downloads": null,
       "hf_likes": null,
-      "last_updated": "2026-12-16T14:03:16.402Z",
+      "last_updated": "2026-12-17T09:28:44.206Z",
       "last_verified": null,
       "categories": [
         "budget",
@@ -11733,7 +11731,7 @@
       "benchmarks": {},
       "hf_downloads": null,
       "hf_likes": null,
-      "last_updated": "2026-12-16T14:03:16.402Z",
+      "last_updated": "2026-12-17T09:28:44.206Z",
       "last_verified": null,
       "categories": [
         "budget",
@@ -11783,7 +11781,7 @@
       "benchmarks": {},
       "hf_downloads": null,
       "hf_likes": null,
-      "last_updated": "2026-12-16T14:03:16.402Z",
+      "last_updated": "2026-12-17T09:28:44.206Z",
       "last_verified": null,
       "categories": [
         "long_context",
@@ -11831,7 +11829,7 @@
       "benchmarks": {},
       "hf_downloads": null,
       "hf_likes": null,
-      "last_updated": "2026-12-16T14:03:16.402Z",
+      "last_updated": "2026-12-17T09:28:44.206Z",
       "last_verified": null,
       "categories": [
         "long_context",
@@ -11880,7 +11878,7 @@
       "benchmarks": {},
       "hf_downloads": null,
       "hf_likes": null,
-      "last_updated": "2026-12-16T14:03:16.402Z",
+      "last_updated": "2026-12-17T09:28:44.206Z",
       "last_verified": null,
       "categories": [
         "long_context",
@@ -11928,7 +11926,7 @@
       "benchmarks": {},
       "hf_downloads": null,
       "hf_likes": null,
-      "last_updated": "2026-12-16T14:03:16.402Z",
+      "last_updated": "2026-12-17T09:28:44.206Z",
       "last_verified": null,
       "categories": [
         "long_context",
@@ -11977,7 +11975,7 @@
       "benchmarks": {},
       "hf_downloads": null,
       "hf_likes": null,
-      "last_updated": "2026-12-16T14:03:16.402Z",
+      "last_updated": "2026-12-17T09:28:44.206Z",
       "last_verified": null,
       "categories": [
         "long_context",
@@ -12025,7 +12023,7 @@
       "benchmarks": {},
       "hf_downloads": null,
       "hf_likes": null,
-      "last_updated": "2026-12-16T14:03:16.402Z",
+      "last_updated": "2026-12-17T09:28:44.206Z",
       "last_verified": null,
       "categories": [
         "budget",
@@ -12075,7 +12073,7 @@
       "benchmarks": {},
       "hf_downloads": null,
       "hf_likes": null,
-      "last_updated": "2026-12-16T14:03:16.402Z",
+      "last_updated": "2026-12-17T09:28:44.206Z",
       "last_verified": null,
       "categories": [
         "long_context",
@@ -12123,7 +12121,7 @@
       "benchmarks": {},
       "hf_downloads": null,
       "hf_likes": null,
-      "last_updated": "2026-12-16T14:03:16.402Z",
+      "last_updated": "2026-12-17T09:28:44.206Z",
       "last_verified": null,
       "categories": [
         "budget",
@@ -12193,7 +12191,7 @@
       },
       "hf_downloads": null,
       "hf_likes": null,
-      "last_updated": "2026-12-16T14:03:16.402Z",
+      "last_updated": "2026-12-17T09:28:44.206Z",
       "last_verified": "2026-05-17",
       "categories": [
         "budget",
@@ -12242,7 +12240,7 @@
       "benchmarks": {},
       "hf_downloads": null,
       "hf_likes": null,
-      "last_updated": "2026-12-16T14:03:16.402Z",
+      "last_updated": "2026-12-17T09:28:44.206Z",
       "last_verified": null,
       "categories": [
         "budget",
@@ -12291,7 +12289,7 @@
       "benchmarks": {},
       "hf_downloads": null,
       "hf_likes": null,
-      "last_updated": "2026-12-16T14:03:16.402Z",
+      "last_updated": "2026-12-17T09:28:44.206Z",
       "last_verified": null,
       "categories": [
         "long_context",
@@ -12339,7 +12337,7 @@
       "benchmarks": {},
       "hf_downloads": null,
       "hf_likes": null,
-      "last_updated": "2026-12-16T14:03:16.402Z",
+      "last_updated": "2026-12-17T09:28:44.206Z",
       "last_verified": null,
       "categories": [
         "budget",
@@ -12389,7 +12387,7 @@
       "benchmarks": {},
       "hf_downloads": null,
       "hf_likes": null,
-      "last_updated": "2026-12-16T14:03:16.402Z",
+      "last_updated": "2026-12-17T09:28:44.206Z",
       "last_verified": null,
       "categories": [
         "long_context",
@@ -12437,7 +12435,7 @@
       "benchmarks": {},
       "hf_downloads": null,
       "hf_likes": null,
-      "last_updated": "2026-12-16T14:03:16.402Z",
+      "last_updated": "2026-12-17T09:28:44.206Z",
       "last_verified": null,
       "categories": [
         "budget",
@@ -12487,7 +12485,7 @@
       "benchmarks": {},
       "hf_downloads": null,
       "hf_likes": null,
-      "last_updated": "2026-12-16T14:03:16.402Z",
+      "last_updated": "2026-12-17T09:28:44.206Z",
       "last_verified": null,
       "categories": [
         "budget",
@@ -12536,7 +12534,7 @@
       "benchmarks": {},
       "hf_downloads": null,
       "hf_likes": null,
-      "last_updated": "2026-12-16T14:03:16.402Z",
+      "last_updated": "2026-12-17T09:28:44.206Z",
       "last_verified": null,
       "categories": [
         "budget",
@@ -12586,7 +12584,7 @@
       "benchmarks": {},
       "hf_downloads": null,
       "hf_likes": null,
-      "last_updated": "2026-12-16T14:03:16.402Z",
+      "last_updated": "2026-12-17T09:28:44.206Z",
       "last_verified": null,
       "categories": [
         "budget",
@@ -12635,7 +12633,7 @@
       "benchmarks": {},
       "hf_downloads": null,
       "hf_likes": null,
-      "last_updated": "2026-12-16T14:03:16.402Z",
+      "last_updated": "2026-12-17T09:28:44.206Z",
       "last_verified": null,
       "categories": [
         "budget",
@@ -12685,7 +12683,7 @@
       "benchmarks": {},
       "hf_downloads": null,
       "hf_likes": null,
-      "last_updated": "2026-12-16T14:03:16.402Z",
+      "last_updated": "2026-12-17T09:28:44.206Z",
       "last_verified": null,
       "categories": [
         "long_context",
@@ -12733,7 +12731,7 @@
       "benchmarks": {},
       "hf_downloads": null,
       "hf_likes": null,
-      "last_updated": "2026-12-16T14:03:16.402Z",
+      "last_updated": "2026-12-17T09:28:44.206Z",
       "last_verified": null,
       "categories": [
         "long_context",
@@ -12782,7 +12780,7 @@
       "benchmarks": {},
       "hf_downloads": null,
       "hf_likes": null,
-      "last_updated": "2026-12-16T14:03:16.402Z",
+      "last_updated": "2026-12-17T09:28:44.206Z",
       "last_verified": null,
       "categories": [
         "long_context",
@@ -12830,7 +12828,7 @@
       "benchmarks": {},
       "hf_downloads": null,
       "hf_likes": null,
-      "last_updated": "2026-12-16T14:03:16.402Z",
+      "last_updated": "2026-12-17T09:28:44.206Z",
       "last_verified": null,
       "categories": [
         "long_context",
@@ -12879,7 +12877,7 @@
       "benchmarks": {},
       "hf_downloads": null,
       "hf_likes": null,
-      "last_updated": "2026-12-16T14:03:16.402Z",
+      "last_updated": "2026-12-17T09:28:44.206Z",
       "last_verified": null,
       "categories": [
         "long_context",
@@ -12927,7 +12925,7 @@
       "benchmarks": {},
       "hf_downloads": null,
       "hf_likes": null,
-      "last_updated": "2026-12-16T14:03:16.402Z",
+      "last_updated": "2026-12-17T09:28:44.206Z",
       "last_verified": null,
       "categories": [
         "budget",
@@ -12977,7 +12975,7 @@
       "benchmarks": {},
       "hf_downloads": null,
       "hf_likes": null,
-      "last_updated": "2026-12-16T14:03:16.402Z",
+      "last_updated": "2026-12-17T09:28:44.206Z",
       "last_verified": null,
       "categories": [
         "long_context",
@@ -13025,7 +13023,7 @@
       "benchmarks": {},
       "hf_downloads": null,
       "hf_likes": null,
-      "last_updated": "2026-12-16T14:03:16.402Z",
+      "last_updated": "2026-12-17T09:28:44.206Z",
       "last_verified": null,
       "categories": [
         "budget",
@@ -13055,6 +13053,7 @@
       ],
       "supported_features": [
         "include_reasoning",
+        "max_completion_tokens",
         "max_tokens",
         "reasoning",
         "reasoning_effort",
@@ -13075,7 +13074,7 @@
       "benchmarks": {},
       "hf_downloads": null,
       "hf_likes": null,
-      "last_updated": "2026-12-16T14:03:16.402Z",
+      "last_updated": "2026-12-17T09:28:44.206Z",
       "last_verified": null,
       "categories": [
         "long_context",
@@ -13125,7 +13124,7 @@
       "benchmarks": {},
       "hf_downloads": null,
       "hf_likes": null,
-      "last_updated": "2026-12-16T14:03:16.402Z",
+      "last_updated": "2026-12-17T09:28:44.206Z",
       "last_verified": null,
       "categories": [
         "long_context",
@@ -13175,7 +13174,7 @@
       "benchmarks": {},
       "hf_downloads": null,
       "hf_likes": null,
-      "last_updated": "2026-12-16T14:03:16.402Z",
+      "last_updated": "2026-12-17T09:28:44.206Z",
       "last_verified": null,
       "categories": [
         "long_context",
@@ -13223,7 +13222,7 @@
       "benchmarks": {},
       "hf_downloads": null,
       "hf_likes": null,
-      "last_updated": "2026-12-16T14:03:16.402Z",
+      "last_updated": "2026-12-17T09:28:44.206Z",
       "last_verified": null,
       "categories": [
         "long_context",
@@ -13272,7 +13271,7 @@
       "benchmarks": {},
       "hf_downloads": null,
       "hf_likes": null,
-      "last_updated": "2026-12-16T14:03:16.402Z",
+      "last_updated": "2026-12-17T09:28:44.206Z",
       "last_verified": null,
       "categories": [
         "long_context",
@@ -13320,7 +13319,7 @@
       "benchmarks": {},
       "hf_downloads": null,
       "hf_likes": null,
-      "last_updated": "2026-12-16T14:03:16.402Z",
+      "last_updated": "2026-12-17T09:28:44.206Z",
       "last_verified": null,
       "categories": [
         "long_context",
@@ -13369,7 +13368,7 @@
       "benchmarks": {},
       "hf_downloads": null,
       "hf_likes": null,
-      "last_updated": "2026-12-16T14:03:16.402Z",
+      "last_updated": "2026-12-17T09:28:44.206Z",
       "last_verified": null,
       "categories": [
         "budget",
@@ -13418,7 +13417,7 @@
       "benchmarks": {},
       "hf_downloads": null,
       "hf_likes": null,
-      "last_updated": "2026-12-16T14:03:16.402Z",
+      "last_updated": "2026-12-17T09:28:44.206Z",
       "last_verified": null,
       "categories": [
         "budget",
@@ -13468,7 +13467,7 @@
       "benchmarks": {},
       "hf_downloads": null,
       "hf_likes": null,
-      "last_updated": "2026-12-16T14:03:16.402Z",
+      "last_updated": "2026-12-17T09:28:44.206Z",
       "last_verified": null,
       "categories": [
         "budget",
@@ -13517,7 +13516,7 @@
       "benchmarks": {},
       "hf_downloads": null,
       "hf_likes": null,
-      "last_updated": "2026-12-16T14:03:16.402Z",
+      "last_updated": "2026-12-17T09:28:44.206Z",
       "last_verified": null,
       "categories": [
         "budget",
@@ -13567,7 +13566,7 @@
       "benchmarks": {},
       "hf_downloads": null,
       "hf_likes": null,
-      "last_updated": "2026-12-16T14:03:16.402Z",
+      "last_updated": "2026-12-17T09:28:44.206Z",
       "last_verified": null,
       "categories": [
         "long_context",
@@ -13615,7 +13614,7 @@
       "benchmarks": {},
       "hf_downloads": null,
       "hf_likes": null,
-      "last_updated": "2026-12-16T14:03:16.402Z",
+      "last_updated": "2026-12-17T09:28:44.206Z",
       "last_verified": null,
       "categories": [
         "budget",
@@ -13665,7 +13664,7 @@
       "benchmarks": {},
       "hf_downloads": null,
       "hf_likes": null,
-      "last_updated": "2026-12-16T14:03:16.402Z",
+      "last_updated": "2026-12-17T09:28:44.206Z",
       "last_verified": null,
       "categories": [
         "long_context",
@@ -13713,7 +13712,7 @@
       "benchmarks": {},
       "hf_downloads": null,
       "hf_likes": null,
-      "last_updated": "2026-12-16T14:03:16.402Z",
+      "last_updated": "2026-12-17T09:28:44.206Z",
       "last_verified": null,
       "categories": [
         "budget",
@@ -13743,6 +13742,7 @@
       ],
       "supported_features": [
         "include_reasoning",
+        "max_completion_tokens",
         "max_tokens",
         "reasoning",
         "reasoning_effort",
@@ -13763,7 +13763,7 @@
       "benchmarks": {},
       "hf_downloads": null,
       "hf_likes": null,
-      "last_updated": "2026-12-16T14:03:16.402Z",
+      "last_updated": "2026-12-17T09:28:44.206Z",
       "last_verified": null,
       "categories": [
         "long_context",
@@ -13814,7 +13814,7 @@
       "benchmarks": {},
       "hf_downloads": null,
       "hf_likes": null,
-      "last_updated": "2026-12-16T14:03:16.402Z",
+      "last_updated": "2026-12-17T09:28:44.206Z",
       "last_verified": null,
       "categories": [
         "multimodal",
@@ -13864,7 +13864,7 @@
       "benchmarks": {},
       "hf_downloads": null,
       "hf_likes": null,
-      "last_updated": "2026-12-16T14:03:16.402Z",
+      "last_updated": "2026-12-17T09:28:44.206Z",
       "last_verified": null,
       "categories": [
         "budget",
@@ -13908,7 +13908,7 @@
       "benchmarks": {},
       "hf_downloads": null,
       "hf_likes": null,
-      "last_updated": "2026-12-16T14:03:16.402Z",
+      "last_updated": "2026-12-17T09:28:44.206Z",
       "last_verified": null,
       "categories": [
         "vision",
@@ -13956,7 +13956,7 @@
       "benchmarks": {},
       "hf_downloads": null,
       "hf_likes": null,
-      "last_updated": "2026-12-16T14:03:16.402Z",
+      "last_updated": "2026-12-17T09:28:44.206Z",
       "last_verified": null,
       "categories": [
         "budget",
@@ -14005,7 +14005,7 @@
       "benchmarks": {},
       "hf_downloads": null,
       "hf_likes": null,
-      "last_updated": "2026-12-16T14:03:16.402Z",
+      "last_updated": "2026-12-17T09:28:44.206Z",
       "last_verified": null,
       "categories": [
         "budget",
@@ -14061,7 +14061,7 @@
       "benchmarks": {},
       "hf_downloads": null,
       "hf_likes": null,
-      "last_updated": "2026-12-16T14:03:16.402Z",
+      "last_updated": "2026-12-17T09:28:44.206Z",
       "last_verified": null,
       "categories": [
         "budget",
@@ -14114,7 +14114,7 @@
       "benchmarks": {},
       "hf_downloads": null,
       "hf_likes": null,
-      "last_updated": "2026-12-16T14:03:16.402Z",
+      "last_updated": "2026-12-17T09:28:44.206Z",
       "last_verified": null,
       "categories": [
         "budget",
@@ -14169,7 +14169,7 @@
       "benchmarks": {},
       "hf_downloads": null,
       "hf_likes": null,
-      "last_updated": "2026-12-16T14:03:16.402Z",
+      "last_updated": "2026-12-17T09:28:44.206Z",
       "last_verified": null,
       "categories": [
         "budget",
@@ -14222,7 +14222,7 @@
       "benchmarks": {},
       "hf_downloads": null,
       "hf_likes": null,
-      "last_updated": "2026-12-16T14:03:16.402Z",
+      "last_updated": "2026-12-17T09:28:44.206Z",
       "last_verified": null,
       "categories": [
         "budget",
@@ -14269,7 +14269,7 @@
       "benchmarks": {},
       "hf_downloads": null,
       "hf_likes": null,
-      "last_updated": "2026-12-16T14:03:16.402Z",
+      "last_updated": "2026-12-17T09:28:44.206Z",
       "last_verified": null,
       "categories": [
         "budget",
@@ -14317,7 +14317,7 @@
       "benchmarks": {},
       "hf_downloads": null,
       "hf_likes": null,
-      "last_updated": "2026-12-16T14:03:16.402Z",
+      "last_updated": "2026-12-17T09:28:44.206Z",
       "last_verified": null,
       "categories": [
         "long_context",
@@ -14365,7 +14365,7 @@
       "benchmarks": {},
       "hf_downloads": null,
       "hf_likes": null,
-      "last_updated": "2026-12-16T14:03:16.402Z",
+      "last_updated": "2026-12-17T09:28:44.206Z",
       "last_verified": null,
       "categories": [
         "budget",
@@ -14419,7 +14419,7 @@
       "benchmarks": {},
       "hf_downloads": null,
       "hf_likes": null,
-      "last_updated": "2026-12-16T14:03:16.402Z",
+      "last_updated": "2026-12-17T09:28:44.206Z",
       "last_verified": null,
       "categories": [
         "budget"
@@ -14467,7 +14467,7 @@
       "benchmarks": {},
       "hf_downloads": null,
       "hf_likes": null,
-      "last_updated": "2026-12-16T14:03:16.402Z",
+      "last_updated": "2026-12-17T09:28:44.206Z",
       "last_verified": null,
       "categories": [
         "long_context",
@@ -14515,7 +14515,7 @@
       "benchmarks": {},
       "hf_downloads": null,
       "hf_likes": null,
-      "last_updated": "2026-12-16T14:03:16.402Z",
+      "last_updated": "2026-12-17T09:28:44.206Z",
       "last_verified": null,
       "categories": [
         "long_context",
@@ -14565,7 +14565,7 @@
       "benchmarks": {},
       "hf_downloads": null,
       "hf_likes": null,
-      "last_updated": "2026-12-16T14:03:16.402Z",
+      "last_updated": "2026-12-17T09:28:44.206Z",
       "last_verified": null,
       "categories": [
         "long_context",
@@ -14615,7 +14615,7 @@
       "benchmarks": {},
       "hf_downloads": null,
       "hf_likes": null,
-      "last_updated": "2026-12-16T14:03:16.402Z",
+      "last_updated": "2026-12-17T09:28:44.206Z",
       "last_verified": null,
       "categories": [
         "budget",
@@ -14666,7 +14666,7 @@
       "benchmarks": {},
       "hf_downloads": null,
       "hf_likes": null,
-      "last_updated": "2026-12-16T14:03:16.402Z",
+      "last_updated": "2026-12-17T09:28:44.206Z",
       "last_verified": null,
       "categories": [
         "long_context",
@@ -14718,7 +14718,7 @@
       "benchmarks": {},
       "hf_downloads": null,
       "hf_likes": null,
-      "last_updated": "2026-12-16T14:03:16.402Z",
+      "last_updated": "2026-12-17T09:28:44.206Z",
       "last_verified": null,
       "categories": [
         "long_context",
@@ -14768,7 +14768,7 @@
       "benchmarks": {},
       "hf_downloads": null,
       "hf_likes": null,
-      "last_updated": "2026-12-16T14:03:16.402Z",
+      "last_updated": "2026-12-17T09:28:44.206Z",
       "last_verified": null,
       "categories": [
         "long_context",
@@ -14820,7 +14820,7 @@
       "benchmarks": {},
       "hf_downloads": null,
       "hf_likes": null,
-      "last_updated": "2026-12-16T14:03:16.402Z",
+      "last_updated": "2026-12-17T09:28:44.206Z",
       "last_verified": null,
       "categories": [
         "long_context",
@@ -14870,7 +14870,7 @@
       "benchmarks": {},
       "hf_downloads": null,
       "hf_likes": null,
-      "last_updated": "2026-12-16T14:03:16.402Z",
+      "last_updated": "2026-12-17T09:28:44.206Z",
       "last_verified": null,
       "categories": [
         "long_context",
@@ -14922,7 +14922,7 @@
       "benchmarks": {},
       "hf_downloads": null,
       "hf_likes": null,
-      "last_updated": "2026-12-16T14:03:16.402Z",
+      "last_updated": "2026-12-17T09:28:44.206Z",
       "last_verified": null,
       "categories": [
         "long_context",
@@ -14971,9 +14971,9 @@
         "source": null
       },
       "benchmarks": {},
-      "hf_downloads": 3565,
+      "hf_downloads": 3585,
       "hf_likes": 99,
-      "last_updated": "2026-12-16T14:03:16.402Z",
+      "last_updated": "2026-12-17T09:28:44.206Z",
       "last_verified": null,
       "categories": [
         "open_weight",
@@ -15012,7 +15012,7 @@
       "benchmarks": {},
       "hf_downloads": null,
       "hf_likes": null,
-      "last_updated": "2026-12-16T14:03:16.402Z",
+      "last_updated": "2026-12-17T09:28:44.206Z",
       "last_verified": null,
       "categories": [
         "budget"
@@ -15052,7 +15052,7 @@
       "benchmarks": {},
       "hf_downloads": null,
       "hf_likes": null,
-      "last_updated": "2026-12-16T14:03:16.402Z",
+      "last_updated": "2026-12-17T09:28:44.206Z",
       "last_verified": null,
       "categories": [
         "budget"
@@ -15092,7 +15092,7 @@
       "benchmarks": {},
       "hf_downloads": null,
       "hf_likes": null,
-      "last_updated": "2026-12-16T14:03:16.402Z",
+      "last_updated": "2026-12-17T09:28:44.206Z",
       "last_verified": null,
       "categories": [
         "budget"
@@ -15148,7 +15148,7 @@
       "benchmarks": {},
       "hf_downloads": null,
       "hf_likes": null,
-      "last_updated": "2026-12-16T14:03:16.402Z",
+      "last_updated": "2026-12-17T09:28:44.206Z",
       "last_verified": null,
       "categories": [
         "budget",
@@ -15205,7 +15205,7 @@
       "benchmarks": {},
       "hf_downloads": null,
       "hf_likes": null,
-      "last_updated": "2026-12-16T14:03:16.402Z",
+      "last_updated": "2026-12-17T09:28:44.206Z",
       "last_verified": null,
       "categories": [
         "budget",
@@ -15232,22 +15232,14 @@
         "vision"
       ],
       "supported_features": [
-        "frequency_penalty",
         "include_reasoning",
-        "logit_bias",
-        "logprobs",
         "max_tokens",
-        "min_p",
-        "presence_penalty",
         "reasoning",
         "reasoning_effort",
-        "repetition_penalty",
         "stop",
         "temperature",
         "tool_choice",
         "tools",
-        "top_k",
-        "top_logprobs",
         "top_p"
       ],
       "pricing": {
@@ -15260,7 +15252,7 @@
       "benchmarks": {},
       "hf_downloads": null,
       "hf_likes": null,
-      "last_updated": "2026-12-16T14:03:16.402Z",
+      "last_updated": "2026-12-17T09:28:44.206Z",
       "last_verified": null,
       "categories": [
         "long_context",
@@ -15319,7 +15311,7 @@
       "benchmarks": {},
       "hf_downloads": null,
       "hf_likes": null,
-      "last_updated": "2026-12-16T14:03:16.402Z",
+      "last_updated": "2026-12-17T09:28:44.206Z",
       "last_verified": null,
       "categories": [
         "budget",
@@ -15374,7 +15366,7 @@
       "benchmarks": {},
       "hf_downloads": null,
       "hf_likes": null,
-      "last_updated": "2026-12-16T14:03:16.402Z",
+      "last_updated": "2026-12-17T09:28:44.206Z",
       "last_verified": null,
       "categories": [
         "budget",
@@ -15430,7 +15422,7 @@
       "benchmarks": {},
       "hf_downloads": null,
       "hf_likes": null,
-      "last_updated": "2026-12-16T14:03:16.402Z",
+      "last_updated": "2026-12-17T09:28:44.206Z",
       "last_verified": null,
       "categories": [
         "budget",
@@ -15484,7 +15476,7 @@
       "benchmarks": {},
       "hf_downloads": null,
       "hf_likes": null,
-      "last_updated": "2026-12-16T14:03:16.402Z",
+      "last_updated": "2026-12-17T09:28:44.206Z",
       "last_verified": null,
       "categories": [
         "budget",
@@ -15539,7 +15531,7 @@
       "benchmarks": {},
       "hf_downloads": null,
       "hf_likes": null,
-      "last_updated": "2026-12-16T14:03:16.402Z",
+      "last_updated": "2026-12-17T09:28:44.206Z",
       "last_verified": null,
       "categories": [
         "budget",
@@ -15604,7 +15596,7 @@
       "benchmarks": {},
       "hf_downloads": null,
       "hf_likes": null,
-      "last_updated": "2026-12-16T14:03:16.402Z",
+      "last_updated": "2026-12-17T09:28:44.206Z",
       "last_verified": null,
       "categories": [
         "budget",
@@ -15632,8 +15624,8 @@
       ],
       "supported_features": [],
       "pricing": {
-        "input_per_million": 4,
-        "output_per_million": 22,
+        "input_per_million": 3.2,
+        "output_per_million": 17.6,
         "currency": "USD",
         "has_free_tier": false,
         "source": null
@@ -15641,7 +15633,7 @@
       "benchmarks": {},
       "hf_downloads": null,
       "hf_likes": null,
-      "last_updated": "2026-12-16T14:03:16.402Z",
+      "last_updated": "2026-12-17T09:28:44.206Z",
       "last_verified": null,
       "categories": [
         "vision"
@@ -15667,6 +15659,7 @@
       "supported_features": [
         "frequency_penalty",
         "include_reasoning",
+        "max_completion_tokens",
         "max_tokens",
         "reasoning",
         "response_format",
@@ -15687,9 +15680,9 @@
         "source": null
       },
       "benchmarks": {},
-      "hf_downloads": 252878,
+      "hf_downloads": 251638,
       "hf_likes": 2580,
-      "last_updated": "2026-12-16T14:03:16.402Z",
+      "last_updated": "2026-12-17T09:28:44.206Z",
       "last_verified": null,
       "categories": [
         "open_weight",
@@ -15719,6 +15712,7 @@
         "include_reasoning",
         "logit_bias",
         "logprobs",
+        "max_completion_tokens",
         "max_tokens",
         "parallel_tool_calls",
         "presence_penalty",
@@ -15743,9 +15737,9 @@
         "source": null
       },
       "benchmarks": {},
-      "hf_downloads": 82653,
-      "hf_likes": 1420,
-      "last_updated": "2026-12-16T14:03:16.402Z",
+      "hf_downloads": 81142,
+      "hf_likes": 1419,
+      "last_updated": "2026-12-17T09:28:44.206Z",
       "last_verified": null,
       "categories": [
         "open_weight",
@@ -15802,9 +15796,9 @@
         "source": null
       },
       "benchmarks": {},
-      "hf_downloads": 362483,
-      "hf_likes": 11945,
-      "last_updated": "2026-12-16T14:03:16.402Z",
+      "hf_downloads": 358355,
+      "hf_likes": 11946,
+      "last_updated": "2026-12-17T09:28:44.206Z",
       "last_verified": null,
       "categories": [
         "open_weight",
@@ -15837,6 +15831,7 @@
         "include_reasoning",
         "logit_bias",
         "logprobs",
+        "max_completion_tokens",
         "max_tokens",
         "min_p",
         "parallel_tool_calls",
@@ -15856,16 +15851,16 @@
         "top_p"
       ],
       "pricing": {
-        "input_per_million": 0.21,
+        "input_per_million": 0.207,
         "output_per_million": 8.1,
         "currency": "USD",
         "has_free_tier": false,
         "source": null
       },
       "benchmarks": {},
-      "hf_downloads": 168382,
-      "hf_likes": 2262,
-      "last_updated": "2026-12-16T14:03:16.402Z",
+      "hf_downloads": 171146,
+      "hf_likes": 2325,
+      "last_updated": "2026-12-17T09:28:44.206Z",
       "last_verified": null,
       "categories": [
         "open_weight",
@@ -15921,9 +15916,9 @@
         "source": null
       },
       "benchmarks": {},
-      "hf_downloads": 168382,
-      "hf_likes": 2262,
-      "last_updated": "2026-12-16T14:03:16.402Z",
+      "hf_downloads": 171146,
+      "hf_likes": 2325,
+      "last_updated": "2026-12-17T09:28:44.206Z",
       "last_verified": null,
       "categories": [
         "open_weight",
@@ -15979,9 +15974,9 @@
         "source": null
       },
       "benchmarks": {},
-      "hf_downloads": 362483,
-      "hf_likes": 11945,
-      "last_updated": "2026-12-16T14:03:16.402Z",
+      "hf_downloads": 358355,
+      "hf_likes": 11946,
+      "last_updated": "2026-12-17T09:28:44.206Z",
       "last_verified": null,
       "categories": [
         "open_weight",
@@ -16041,7 +16036,7 @@
       "benchmarks": {},
       "hf_downloads": null,
       "hf_likes": null,
-      "last_updated": "2026-12-16T14:03:16.402Z",
+      "last_updated": "2026-12-17T09:28:44.206Z",
       "last_verified": null,
       "categories": [
         "budget",
@@ -16073,6 +16068,7 @@
         "include_reasoning",
         "logit_bias",
         "logprobs",
+        "max_completion_tokens",
         "max_tokens",
         "min_p",
         "parallel_tool_calls",
@@ -16092,7 +16088,7 @@
         "top_p"
       ],
       "pricing": {
-        "input_per_million": 0.21,
+        "input_per_million": 0.207,
         "output_per_million": 8.1,
         "currency": "USD",
         "has_free_tier": false,
@@ -16101,7 +16097,7 @@
       "benchmarks": {},
       "hf_downloads": null,
       "hf_likes": null,
-      "last_updated": "2026-12-16T14:03:16.402Z",
+      "last_updated": "2026-12-17T09:28:44.206Z",
       "last_verified": null,
       "categories": [
         "budget",
@@ -16152,7 +16148,7 @@
       "benchmarks": {},
       "hf_downloads": null,
       "hf_likes": null,
-      "last_updated": "2026-12-16T14:03:16.402Z",
+      "last_updated": "2026-12-17T09:28:44.206Z",
       "last_verified": null,
       "categories": [
         "budget"
@@ -16205,7 +16201,7 @@
       "benchmarks": {},
       "hf_downloads": null,
       "hf_likes": null,
-      "last_updated": "2026-12-16T14:03:16.402Z",
+      "last_updated": "2026-12-17T09:28:44.206Z",
       "last_verified": null,
       "categories": [
         "budget"
@@ -16258,7 +16254,7 @@
       "benchmarks": {},
       "hf_downloads": null,
       "hf_likes": null,
-      "last_updated": "2026-12-16T14:03:16.402Z",
+      "last_updated": "2026-12-17T09:28:44.206Z",
       "last_verified": null,
       "categories": [
         "budget"
@@ -16311,7 +16307,7 @@
       "benchmarks": {},
       "hf_downloads": null,
       "hf_likes": null,
-      "last_updated": "2026-12-16T14:03:16.402Z",
+      "last_updated": "2026-12-17T09:28:44.206Z",
       "last_verified": null,
       "categories": [
         "free",
@@ -16362,7 +16358,7 @@
       "benchmarks": {},
       "hf_downloads": null,
       "hf_likes": null,
-      "last_updated": "2026-12-16T14:03:16.402Z",
+      "last_updated": "2026-12-17T09:28:44.206Z",
       "last_verified": null,
       "categories": [
         "budget"
@@ -16412,7 +16408,7 @@
       "benchmarks": {},
       "hf_downloads": null,
       "hf_likes": null,
-      "last_updated": "2026-12-16T14:03:16.402Z",
+      "last_updated": "2026-12-17T09:28:44.206Z",
       "last_verified": null,
       "categories": [
         "budget",
@@ -16462,7 +16458,7 @@
       "benchmarks": {},
       "hf_downloads": null,
       "hf_likes": null,
-      "last_updated": "2026-12-16T14:03:16.402Z",
+      "last_updated": "2026-12-17T09:28:44.206Z",
       "last_verified": null,
       "categories": [
         "budget",
@@ -16515,7 +16511,7 @@
       "benchmarks": {},
       "hf_downloads": null,
       "hf_likes": null,
-      "last_updated": "2026-12-16T14:03:16.402Z",
+      "last_updated": "2026-12-17T09:28:44.206Z",
       "last_verified": null,
       "categories": [
         "budget",
@@ -16568,7 +16564,7 @@
       "benchmarks": {},
       "hf_downloads": null,
       "hf_likes": null,
-      "last_updated": "2026-12-16T14:03:16.402Z",
+      "last_updated": "2026-12-17T09:28:44.206Z",
       "last_verified": null,
       "categories": [
         "budget",
@@ -16608,9 +16604,9 @@
         "source": null
       },
       "benchmarks": {},
-      "hf_downloads": 382149,
+      "hf_downloads": 407677,
       "hf_likes": 1035,
-      "last_updated": "2026-12-16T14:03:16.402Z",
+      "last_updated": "2026-12-17T09:28:44.206Z",
       "last_verified": null,
       "categories": [
         "open_weight",
@@ -16660,9 +16656,9 @@
         "source": null
       },
       "benchmarks": {},
-      "hf_downloads": 3453081,
-      "hf_likes": 8411,
-      "last_updated": "2026-12-16T14:03:16.402Z",
+      "hf_downloads": 3545715,
+      "hf_likes": 8425,
+      "last_updated": "2026-12-17T09:28:44.206Z",
       "last_verified": null,
       "categories": [
         "open_weight",
@@ -16708,9 +16704,9 @@
         "source": null
       },
       "benchmarks": {},
-      "hf_downloads": 583391,
-      "hf_likes": 3218,
-      "last_updated": "2026-12-16T14:03:16.402Z",
+      "hf_downloads": 575943,
+      "hf_likes": 3223,
+      "last_updated": "2026-12-17T09:28:44.206Z",
       "last_verified": null,
       "categories": [
         "open_weight",
@@ -16760,9 +16756,9 @@
         "source": null
       },
       "benchmarks": {},
-      "hf_downloads": 366135,
-      "hf_likes": 3205,
-      "last_updated": "2026-12-16T14:03:16.402Z",
+      "hf_downloads": 364297,
+      "hf_likes": 3206,
+      "last_updated": "2026-12-17T09:28:44.206Z",
       "last_verified": null,
       "categories": [
         "open_weight",
@@ -16812,9 +16808,9 @@
         "source": null
       },
       "benchmarks": {},
-      "hf_downloads": 21297,
-      "hf_likes": 536,
-      "last_updated": "2026-12-16T14:03:16.402Z",
+      "hf_downloads": 21111,
+      "hf_likes": 537,
+      "last_updated": "2026-12-17T09:28:44.206Z",
       "last_verified": null,
       "categories": [
         "open_weight",
@@ -16888,9 +16884,9 @@
           "note": "tokens per second"
         }
       },
-      "hf_downloads": 102884,
+      "hf_downloads": 101776,
       "hf_likes": 1412,
-      "last_updated": "2026-12-16T14:03:16.402Z",
+      "last_updated": "2026-12-17T09:28:44.206Z",
       "last_verified": "2026-05-17",
       "categories": [
         "open_weight",
@@ -16939,9 +16935,9 @@
         "source": null
       },
       "benchmarks": {},
-      "hf_downloads": 113683,
+      "hf_downloads": 114932,
       "hf_likes": 144,
-      "last_updated": "2026-12-16T14:03:16.402Z",
+      "last_updated": "2026-12-17T09:28:44.206Z",
       "last_verified": null,
       "categories": [
         "open_weight",
@@ -16984,7 +16980,7 @@
       "benchmarks": {},
       "hf_downloads": null,
       "hf_likes": null,
-      "last_updated": "2026-12-16T14:03:16.402Z",
+      "last_updated": "2026-12-17T09:28:44.206Z",
       "last_verified": null,
       "categories": [
         "free",
@@ -17029,7 +17025,7 @@
       "benchmarks": {},
       "hf_downloads": null,
       "hf_likes": null,
-      "last_updated": "2026-12-16T14:03:16.402Z",
+      "last_updated": "2026-12-17T09:28:44.206Z",
       "last_verified": null,
       "categories": [
         "free",
@@ -17073,7 +17069,7 @@
       "benchmarks": {},
       "hf_downloads": null,
       "hf_likes": null,
-      "last_updated": "2026-12-16T14:03:16.402Z",
+      "last_updated": "2026-12-17T09:28:44.206Z",
       "last_verified": null,
       "categories": [
         "free",
@@ -17125,7 +17121,7 @@
       "benchmarks": {},
       "hf_downloads": null,
       "hf_likes": null,
-      "last_updated": "2026-12-16T14:03:16.402Z",
+      "last_updated": "2026-12-17T09:28:44.206Z",
       "last_verified": null,
       "categories": [
         "budget"
@@ -17182,7 +17178,7 @@
       "benchmarks": {},
       "hf_downloads": null,
       "hf_likes": null,
-      "last_updated": "2026-12-16T14:03:16.402Z",
+      "last_updated": "2026-12-17T09:28:44.206Z",
       "last_verified": null,
       "categories": [
         "budget",
@@ -17238,7 +17234,7 @@
       "benchmarks": {},
       "hf_downloads": null,
       "hf_likes": null,
-      "last_updated": "2026-12-16T14:03:16.402Z",
+      "last_updated": "2026-12-17T09:28:44.206Z",
       "last_verified": null,
       "categories": [
         "budget",
@@ -17297,7 +17293,7 @@
       "benchmarks": {},
       "hf_downloads": null,
       "hf_likes": null,
-      "last_updated": "2026-12-16T14:03:16.402Z",
+      "last_updated": "2026-12-17T09:28:44.206Z",
       "last_verified": null,
       "categories": [
         "budget",
@@ -17349,7 +17345,7 @@
       "benchmarks": {},
       "hf_downloads": null,
       "hf_likes": null,
-      "last_updated": "2026-12-16T14:03:16.402Z",
+      "last_updated": "2026-12-17T09:28:44.206Z",
       "last_verified": null,
       "categories": [
         "long_context",
@@ -17396,7 +17392,7 @@
       "benchmarks": {},
       "hf_downloads": null,
       "hf_likes": null,
-      "last_updated": "2026-12-16T14:03:16.402Z",
+      "last_updated": "2026-12-17T09:28:44.206Z",
       "last_verified": null,
       "categories": [
         "budget"
@@ -17439,7 +17435,7 @@
       "benchmarks": {},
       "hf_downloads": null,
       "hf_likes": null,
-      "last_updated": "2026-12-16T14:03:16.402Z",
+      "last_updated": "2026-12-17T09:28:44.206Z",
       "last_verified": null,
       "categories": [
         "budget"
@@ -17494,7 +17490,7 @@
       "benchmarks": {},
       "hf_downloads": null,
       "hf_likes": null,
-      "last_updated": "2026-12-16T14:03:16.402Z",
+      "last_updated": "2026-12-17T09:28:44.206Z",
       "last_verified": null,
       "categories": [
         "budget",
@@ -17554,7 +17550,7 @@
       "benchmarks": {},
       "hf_downloads": null,
       "hf_likes": null,
-      "last_updated": "2026-12-16T14:03:16.402Z",
+      "last_updated": "2026-12-17T09:28:44.206Z",
       "last_verified": null,
       "categories": [
         "budget",
@@ -17609,7 +17605,7 @@
       "benchmarks": {},
       "hf_downloads": null,
       "hf_likes": null,
-      "last_updated": "2026-12-16T14:03:16.402Z",
+      "last_updated": "2026-12-17T09:28:44.206Z",
       "last_verified": null,
       "categories": [
         "budget",
@@ -17657,7 +17653,7 @@
       "benchmarks": {},
       "hf_downloads": null,
       "hf_likes": null,
-      "last_updated": "2026-12-16T14:03:16.402Z",
+      "last_updated": "2026-12-17T09:28:44.206Z",
       "last_verified": null,
       "categories": [
         "budget",
@@ -17704,9 +17700,9 @@
         "source": null
       },
       "benchmarks": {},
-      "hf_downloads": 234099,
-      "hf_likes": 358,
-      "last_updated": "2026-12-16T14:03:16.402Z",
+      "hf_downloads": 233845,
+      "hf_likes": 359,
+      "last_updated": "2026-12-17T09:28:44.206Z",
       "last_verified": null,
       "categories": [
         "open_weight",
@@ -17752,9 +17748,9 @@
         "source": null
       },
       "benchmarks": {},
-      "hf_downloads": 82420,
-      "hf_likes": 315,
-      "last_updated": "2026-12-16T14:03:16.402Z",
+      "hf_downloads": 84009,
+      "hf_likes": 317,
+      "last_updated": "2026-12-17T09:28:44.206Z",
       "last_verified": null,
       "categories": [
         "open_weight",
@@ -17800,9 +17796,9 @@
         "source": null
       },
       "benchmarks": {},
-      "hf_downloads": 57278,
-      "hf_likes": 232,
-      "last_updated": "2026-12-16T14:03:16.402Z",
+      "hf_downloads": 57055,
+      "hf_likes": 233,
+      "last_updated": "2026-12-17T09:28:44.206Z",
       "last_verified": null,
       "categories": [
         "open_weight",
@@ -17848,9 +17844,9 @@
         "source": null
       },
       "benchmarks": {},
-      "hf_downloads": 57278,
-      "hf_likes": 232,
-      "last_updated": "2026-12-16T14:03:16.402Z",
+      "hf_downloads": 57055,
+      "hf_likes": 233,
+      "last_updated": "2026-12-17T09:28:44.206Z",
       "last_verified": null,
       "categories": [
         "open_weight",
@@ -17898,9 +17894,9 @@
         "source": null
       },
       "benchmarks": {},
-      "hf_downloads": 3575,
+      "hf_downloads": 3659,
       "hf_likes": 253,
-      "last_updated": "2026-12-16T14:03:16.402Z",
+      "last_updated": "2026-12-17T09:28:44.206Z",
       "last_verified": null,
       "categories": [
         "open_weight",
@@ -17948,9 +17944,9 @@
         "source": null
       },
       "benchmarks": {},
-      "hf_downloads": 3575,
+      "hf_downloads": 3659,
       "hf_likes": 253,
-      "last_updated": "2026-12-16T14:03:16.402Z",
+      "last_updated": "2026-12-17T09:28:44.206Z",
       "last_verified": null,
       "categories": [
         "open_weight",
@@ -18020,7 +18016,7 @@
       },
       "hf_downloads": null,
       "hf_likes": null,
-      "last_updated": "2026-12-16T14:03:16.402Z",
+      "last_updated": "2026-12-17T09:28:44.206Z",
       "last_verified": "2026-05-17",
       "categories": [
         "vision",
@@ -18070,9 +18066,9 @@
         "source": null
       },
       "benchmarks": {},
-      "hf_downloads": 389849,
-      "hf_likes": 1688,
-      "last_updated": "2026-12-16T14:03:16.402Z",
+      "hf_downloads": 460977,
+      "hf_likes": 1690,
+      "last_updated": "2026-12-17T09:28:44.206Z",
       "last_verified": null,
       "categories": [
         "open_weight",
@@ -18124,9 +18120,9 @@
         "source": null
       },
       "benchmarks": {},
-      "hf_downloads": 17576,
-      "hf_likes": 486,
-      "last_updated": "2026-12-16T14:03:16.402Z",
+      "hf_downloads": 17843,
+      "hf_likes": 487,
+      "last_updated": "2026-12-17T09:28:44.206Z",
       "last_verified": null,
       "categories": [
         "open_weight",
@@ -18175,9 +18171,9 @@
         "source": null
       },
       "benchmarks": {},
-      "hf_downloads": 17576,
-      "hf_likes": 486,
-      "last_updated": "2026-12-16T14:03:16.402Z",
+      "hf_downloads": 17843,
+      "hf_likes": 487,
+      "last_updated": "2026-12-17T09:28:44.206Z",
       "last_verified": null,
       "categories": [
         "open_weight",
@@ -18228,9 +18224,9 @@
         "source": null
       },
       "benchmarks": {},
-      "hf_downloads": 59966,
+      "hf_downloads": 58211,
       "hf_likes": 1718,
-      "last_updated": "2026-12-16T14:03:16.402Z",
+      "last_updated": "2026-12-17T09:28:44.206Z",
       "last_verified": null,
       "categories": [
         "open_weight",
@@ -18277,9 +18273,9 @@
         "source": null
       },
       "benchmarks": {},
-      "hf_downloads": 78226,
+      "hf_downloads": 78224,
       "hf_likes": 969,
-      "last_updated": "2026-12-16T14:03:16.402Z",
+      "last_updated": "2026-12-17T09:28:44.206Z",
       "last_verified": null,
       "categories": [
         "open_weight",
@@ -18327,9 +18323,9 @@
         "source": null
       },
       "benchmarks": {},
-      "hf_downloads": 46388,
-      "hf_likes": 492,
-      "last_updated": "2026-12-16T14:03:16.402Z",
+      "hf_downloads": 46114,
+      "hf_likes": 493,
+      "last_updated": "2026-12-17T09:28:44.206Z",
       "last_verified": null,
       "categories": [
         "open_weight",
@@ -18378,9 +18374,9 @@
         "source": null
       },
       "benchmarks": {},
-      "hf_downloads": 46388,
-      "hf_likes": 492,
-      "last_updated": "2026-12-16T14:03:16.402Z",
+      "hf_downloads": 46114,
+      "hf_likes": 493,
+      "last_updated": "2026-12-17T09:28:44.206Z",
       "last_verified": null,
       "categories": [
         "open_weight",
@@ -18431,9 +18427,9 @@
         "source": null
       },
       "benchmarks": {},
-      "hf_downloads": 192061,
+      "hf_downloads": 194721,
       "hf_likes": 1383,
-      "last_updated": "2026-12-16T14:03:16.402Z",
+      "last_updated": "2026-12-17T09:28:44.206Z",
       "last_verified": null,
       "categories": [
         "open_weight",
@@ -18485,9 +18481,9 @@
         "source": null
       },
       "benchmarks": {},
-      "hf_downloads": 95671,
+      "hf_downloads": 91558,
       "hf_likes": 631,
-      "last_updated": "2026-12-16T14:03:16.402Z",
+      "last_updated": "2026-12-17T09:28:44.206Z",
       "last_verified": null,
       "categories": [
         "open_weight",
@@ -18530,7 +18526,7 @@
       "benchmarks": {},
       "hf_downloads": null,
       "hf_likes": null,
-      "last_updated": "2026-12-16T14:03:16.402Z",
+      "last_updated": "2026-12-17T09:28:44.206Z",
       "last_verified": null,
       "categories": [
         "budget"
@@ -18567,7 +18563,7 @@
       "benchmarks": {},
       "hf_downloads": null,
       "hf_likes": null,
-      "last_updated": "2026-12-16T14:03:16.402Z",
+      "last_updated": "2026-12-17T09:28:44.206Z",
       "last_verified": null,
       "categories": [
         "budget"
@@ -18608,7 +18604,7 @@
       "benchmarks": {},
       "hf_downloads": null,
       "hf_likes": null,
-      "last_updated": "2026-12-16T14:03:16.402Z",
+      "last_updated": "2026-12-17T09:28:44.206Z",
       "last_verified": null,
       "categories": [
         "budget"
@@ -18649,7 +18645,7 @@
       "benchmarks": {},
       "hf_downloads": null,
       "hf_likes": null,
-      "last_updated": "2026-12-16T14:03:16.402Z",
+      "last_updated": "2026-12-17T09:28:44.206Z",
       "last_verified": null,
       "categories": [
         "budget"
@@ -18698,7 +18694,7 @@
       "benchmarks": {},
       "hf_downloads": null,
       "hf_likes": null,
-      "last_updated": "2026-12-16T14:03:16.402Z",
+      "last_updated": "2026-12-17T09:28:44.206Z",
       "last_verified": null,
       "categories": [
         "budget"
@@ -18749,7 +18745,7 @@
       "benchmarks": {},
       "hf_downloads": null,
       "hf_likes": null,
-      "last_updated": "2026-12-16T14:03:16.402Z",
+      "last_updated": "2026-12-17T09:28:44.206Z",
       "last_verified": null,
       "categories": [
         "budget",
@@ -18803,7 +18799,7 @@
       "benchmarks": {},
       "hf_downloads": null,
       "hf_likes": null,
-      "last_updated": "2026-12-16T14:03:16.402Z",
+      "last_updated": "2026-12-17T09:28:44.206Z",
       "last_verified": null,
       "categories": [
         "budget",
@@ -18861,7 +18857,7 @@
       "benchmarks": {},
       "hf_downloads": null,
       "hf_likes": null,
-      "last_updated": "2026-12-16T14:03:16.402Z",
+      "last_updated": "2026-12-17T09:28:44.206Z",
       "last_verified": null,
       "categories": [
         "budget",
@@ -18915,7 +18911,7 @@
       "benchmarks": {},
       "hf_downloads": null,
       "hf_likes": null,
-      "last_updated": "2026-12-16T14:03:16.402Z",
+      "last_updated": "2026-12-17T09:28:44.206Z",
       "last_verified": null,
       "categories": [
         "budget",
@@ -18965,7 +18961,7 @@
       "benchmarks": {},
       "hf_downloads": null,
       "hf_likes": null,
-      "last_updated": "2026-12-16T14:03:16.402Z",
+      "last_updated": "2026-12-17T09:28:44.206Z",
       "last_verified": null,
       "categories": [
         "long_context",
@@ -19016,7 +19012,7 @@
       "benchmarks": {},
       "hf_downloads": null,
       "hf_likes": null,
-      "last_updated": "2026-12-16T14:03:16.402Z",
+      "last_updated": "2026-12-17T09:28:44.206Z",
       "last_verified": null,
       "categories": [
         "long_context",
@@ -19067,7 +19063,7 @@
       "benchmarks": {},
       "hf_downloads": null,
       "hf_likes": null,
-      "last_updated": "2026-12-16T14:03:16.402Z",
+      "last_updated": "2026-12-17T09:28:44.206Z",
       "last_verified": null,
       "categories": [
         "budget",
@@ -19120,7 +19116,7 @@
       "benchmarks": {},
       "hf_downloads": null,
       "hf_likes": null,
-      "last_updated": "2026-12-16T14:03:16.402Z",
+      "last_updated": "2026-12-17T09:28:44.206Z",
       "last_verified": null,
       "categories": [
         "long_context",
@@ -19171,7 +19167,7 @@
       "benchmarks": {},
       "hf_downloads": null,
       "hf_likes": null,
-      "last_updated": "2026-12-16T14:03:16.402Z",
+      "last_updated": "2026-12-17T09:28:44.206Z",
       "last_verified": null,
       "categories": [
         "budget",
@@ -19232,7 +19228,7 @@
       "benchmarks": {},
       "hf_downloads": null,
       "hf_likes": null,
-      "last_updated": "2026-12-16T14:03:16.402Z",
+      "last_updated": "2026-12-17T09:28:44.206Z",
       "last_verified": null,
       "categories": [
         "long_context",
@@ -19285,7 +19281,7 @@
       "benchmarks": {},
       "hf_downloads": null,
       "hf_likes": null,
-      "last_updated": "2026-12-16T14:03:16.402Z",
+      "last_updated": "2026-12-17T09:28:44.206Z",
       "last_verified": null,
       "categories": [
         "long_context",
@@ -19334,7 +19330,7 @@
       "benchmarks": {},
       "hf_downloads": null,
       "hf_likes": null,
-      "last_updated": "2026-12-16T14:03:16.402Z",
+      "last_updated": "2026-12-17T09:28:44.206Z",
       "last_verified": null,
       "categories": [
         "budget"
@@ -19387,7 +19383,7 @@
       "benchmarks": {},
       "hf_downloads": null,
       "hf_likes": null,
-      "last_updated": "2026-12-16T14:03:16.402Z",
+      "last_updated": "2026-12-17T09:28:44.206Z",
       "last_verified": null,
       "categories": [
         "budget",
@@ -19430,7 +19426,7 @@
       "benchmarks": {},
       "hf_downloads": null,
       "hf_likes": null,
-      "last_updated": "2026-12-16T14:03:16.402Z",
+      "last_updated": "2026-12-17T09:28:44.206Z",
       "last_verified": null,
       "categories": [
         "free",
@@ -19487,7 +19483,7 @@
       "benchmarks": {},
       "hf_downloads": null,
       "hf_likes": null,
-      "last_updated": "2026-12-16T14:03:16.402Z",
+      "last_updated": "2026-12-17T09:28:44.206Z",
       "last_verified": null,
       "categories": [
         "budget",
@@ -19536,7 +19532,7 @@
       "benchmarks": {},
       "hf_downloads": null,
       "hf_likes": null,
-      "last_updated": "2026-12-16T14:03:16.402Z",
+      "last_updated": "2026-12-17T09:28:44.206Z",
       "last_verified": null,
       "categories": [
         "free",
@@ -19590,7 +19586,7 @@
       "benchmarks": {},
       "hf_downloads": null,
       "hf_likes": null,
-      "last_updated": "2026-12-16T14:03:16.402Z",
+      "last_updated": "2026-12-17T09:28:44.206Z",
       "last_verified": null,
       "categories": [
         "budget"
@@ -19635,7 +19631,7 @@
       "benchmarks": {},
       "hf_downloads": null,
       "hf_likes": null,
-      "last_updated": "2026-12-16T14:03:16.402Z",
+      "last_updated": "2026-12-17T09:28:44.206Z",
       "last_verified": null,
       "categories": [
         "free",
@@ -19690,7 +19686,7 @@
       "benchmarks": {},
       "hf_downloads": null,
       "hf_likes": null,
-      "last_updated": "2026-12-16T14:03:16.402Z",
+      "last_updated": "2026-12-17T09:28:44.206Z",
       "last_verified": null,
       "categories": [
         "budget"
@@ -19708,7 +19704,7 @@
       "is_open_weight": false,
       "license": null,
       "context_window": 262144,
-      "max_output_tokens": 16384,
+      "max_output_tokens": 235929,
       "modality": [
         "text"
       ],
@@ -19735,8 +19731,8 @@
         "top_p"
       ],
       "pricing": {
-        "input_per_million": 0.5,
-        "output_per_million": 2.2,
+        "input_per_million": 0.3,
+        "output_per_million": 1.2,
         "currency": "USD",
         "has_free_tier": false,
         "source": null
@@ -19744,7 +19740,7 @@
       "benchmarks": {},
       "hf_downloads": null,
       "hf_likes": null,
-      "last_updated": "2026-12-16T14:03:16.402Z",
+      "last_updated": "2026-12-17T09:28:44.206Z",
       "last_verified": null,
       "categories": [
         "budget"
@@ -19787,7 +19783,7 @@
       "benchmarks": {},
       "hf_downloads": null,
       "hf_likes": null,
-      "last_updated": "2026-12-16T14:03:16.402Z",
+      "last_updated": "2026-12-17T09:28:44.206Z",
       "last_verified": null,
       "categories": [
         "free",
@@ -19835,7 +19831,7 @@
       "benchmarks": {},
       "hf_downloads": null,
       "hf_likes": null,
-      "last_updated": "2026-12-16T14:03:16.402Z",
+      "last_updated": "2026-12-17T09:28:44.206Z",
       "last_verified": null,
       "categories": [
         "budget",
@@ -19879,7 +19875,7 @@
       "benchmarks": {},
       "hf_downloads": null,
       "hf_likes": null,
-      "last_updated": "2026-12-16T14:03:16.402Z",
+      "last_updated": "2026-12-17T09:28:44.206Z",
       "last_verified": null,
       "categories": [
         "budget",
@@ -19920,7 +19916,7 @@
       "benchmarks": {},
       "hf_downloads": null,
       "hf_likes": null,
-      "last_updated": "2026-12-16T14:03:16.402Z",
+      "last_updated": "2026-12-17T09:28:44.206Z",
       "last_verified": null,
       "categories": [
         "budget"
@@ -19961,7 +19957,7 @@
       "benchmarks": {},
       "hf_downloads": null,
       "hf_likes": null,
-      "last_updated": "2026-12-16T14:03:16.402Z",
+      "last_updated": "2026-12-17T09:28:44.206Z",
       "last_verified": null,
       "categories": [
         "budget",
@@ -20001,7 +19997,7 @@
       "benchmarks": {},
       "hf_downloads": null,
       "hf_likes": null,
-      "last_updated": "2026-12-16T14:03:16.402Z",
+      "last_updated": "2026-12-17T09:28:44.206Z",
       "last_verified": null,
       "categories": [
         "budget",
@@ -20012,7 +20008,7 @@
       "slug": "pareto-code",
       "name": "Pareto Code Router",
       "provider": "Openrouter",
-      "description": "The Pareto Router maintains a tiered shortlist of strong coding models, ranked by [Artificial Analysis](https://artificialanalysis.ai/) coding percentiles. Set min_coding_score between 0 and 1 on the [pareto-router plugin](https://openrouter.ai/docs/guides/routing/routers/pareto-router#the-min_coding_score-parameter) to control how...",
+      "description": "The Pareto Router maintains a tiered shortlist of strong coding models, ranked by [Artificial Analysis](https://artificialanalysis.ai/) coding percentiles. Each request bills at the routed model's rate (API pricing shows -1). Set...",
       "website": null,
       "api_docs": null,
       "openrouter_id": "openrouter/pareto-code",
@@ -20059,7 +20055,7 @@
       "benchmarks": {},
       "hf_downloads": null,
       "hf_likes": null,
-      "last_updated": "2026-12-16T14:03:16.402Z",
+      "last_updated": "2026-12-17T09:28:44.206Z",
       "last_verified": null,
       "categories": [
         "budget",
@@ -20094,7 +20090,7 @@
       "benchmarks": {},
       "hf_downloads": null,
       "hf_likes": null,
-      "last_updated": "2026-12-16T14:03:16.402Z",
+      "last_updated": "2026-12-17T09:28:44.206Z",
       "last_verified": null,
       "categories": [
         "budget",
@@ -20125,6 +20121,7 @@
         "logprobs",
         "max_tokens",
         "min_p",
+        "parallel_tool_calls",
         "presence_penalty",
         "reasoning",
         "reasoning_effort",
@@ -20150,7 +20147,7 @@
       "benchmarks": {},
       "hf_downloads": null,
       "hf_likes": null,
-      "last_updated": "2026-12-16T14:03:16.402Z",
+      "last_updated": "2026-12-17T09:28:44.206Z",
       "last_verified": null,
       "categories": [
         "budget",
@@ -20197,7 +20194,7 @@
       "benchmarks": {},
       "hf_downloads": null,
       "hf_likes": null,
-      "last_updated": "2026-12-16T14:03:16.402Z",
+      "last_updated": "2026-12-17T09:28:44.206Z",
       "last_verified": null,
       "categories": [
         "budget",
@@ -20248,7 +20245,7 @@
       "benchmarks": {},
       "hf_downloads": null,
       "hf_likes": null,
-      "last_updated": "2026-12-16T14:03:16.402Z",
+      "last_updated": "2026-12-17T09:28:44.206Z",
       "last_verified": null,
       "categories": [
         "budget",
@@ -20297,7 +20294,7 @@
       "benchmarks": {},
       "hf_downloads": null,
       "hf_likes": null,
-      "last_updated": "2026-12-16T14:03:16.402Z",
+      "last_updated": "2026-12-17T09:28:44.206Z",
       "last_verified": null,
       "categories": [
         "budget"
@@ -20337,7 +20334,7 @@
       "benchmarks": {},
       "hf_downloads": null,
       "hf_likes": null,
-      "last_updated": "2026-12-16T14:03:16.402Z",
+      "last_updated": "2026-12-17T09:28:44.206Z",
       "last_verified": null,
       "categories": [
         "vision"
@@ -20384,9 +20381,9 @@
         "source": null
       },
       "benchmarks": {},
-      "hf_downloads": 164542,
+      "hf_downloads": 162210,
       "hf_likes": 1053,
-      "last_updated": "2026-12-16T14:03:16.402Z",
+      "last_updated": "2026-12-17T09:28:44.206Z",
       "last_verified": null,
       "categories": [
         "open_weight",
@@ -20431,9 +20428,9 @@
         "source": null
       },
       "benchmarks": {},
-      "hf_downloads": 417764,
-      "hf_likes": 2221,
-      "last_updated": "2026-12-16T14:03:16.402Z",
+      "hf_downloads": 418397,
+      "hf_likes": 2222,
+      "last_updated": "2026-12-17T09:28:44.206Z",
       "last_verified": null,
       "categories": [
         "open_weight",
@@ -20498,7 +20495,7 @@
       },
       "hf_downloads": null,
       "hf_likes": null,
-      "last_updated": "2026-12-16T14:03:16.402Z",
+      "last_updated": "2026-12-17T09:28:44.206Z",
       "last_verified": "2026-05-17",
       "categories": [
         "open_weight",
@@ -20549,7 +20546,7 @@
       "benchmarks": {},
       "hf_downloads": null,
       "hf_likes": null,
-      "last_updated": "2026-12-16T14:03:16.402Z",
+      "last_updated": "2026-12-17T09:28:44.206Z",
       "last_verified": null,
       "categories": [
         "budget",
@@ -20597,9 +20594,9 @@
         "source": null
       },
       "benchmarks": {},
-      "hf_downloads": 15397,
+      "hf_downloads": 14679,
       "hf_likes": 663,
-      "last_updated": "2026-12-16T14:03:16.402Z",
+      "last_updated": "2026-12-17T09:28:44.206Z",
       "last_verified": null,
       "categories": [
         "open_weight",
@@ -20652,9 +20649,9 @@
         "source": null
       },
       "benchmarks": {},
-      "hf_downloads": 12553906,
-      "hf_likes": 578,
-      "last_updated": "2026-12-16T14:03:16.402Z",
+      "hf_downloads": 12465947,
+      "hf_likes": 580,
+      "last_updated": "2026-12-17T09:28:44.206Z",
       "last_verified": null,
       "categories": [
         "open_weight",
@@ -20704,9 +20701,9 @@
         "source": null
       },
       "benchmarks": {},
-      "hf_downloads": 22917,
+      "hf_downloads": 21993,
       "hf_likes": 810,
-      "last_updated": "2026-12-16T14:03:16.402Z",
+      "last_updated": "2026-12-17T09:28:44.206Z",
       "last_verified": null,
       "categories": [
         "open_weight",
@@ -20756,9 +20753,9 @@
         "source": null
       },
       "benchmarks": {},
-      "hf_downloads": 1039101,
-      "hf_likes": 978,
-      "last_updated": "2026-12-16T14:03:16.402Z",
+      "hf_downloads": 1041169,
+      "hf_likes": 980,
+      "last_updated": "2026-12-17T09:28:44.206Z",
       "last_verified": null,
       "categories": [
         "open_weight",
@@ -20805,9 +20802,9 @@
         "source": null
       },
       "benchmarks": {},
-      "hf_downloads": 698253,
-      "hf_likes": 848,
-      "last_updated": "2026-12-16T14:03:16.402Z",
+      "hf_downloads": 697351,
+      "hf_likes": 849,
+      "last_updated": "2026-12-17T09:28:44.206Z",
       "last_verified": null,
       "categories": [
         "open_weight",
@@ -20861,9 +20858,9 @@
         "source": null
       },
       "benchmarks": {},
-      "hf_downloads": 4256902,
+      "hf_downloads": 4188204,
       "hf_likes": 770,
-      "last_updated": "2026-12-16T14:03:16.402Z",
+      "last_updated": "2026-12-17T09:28:44.206Z",
       "last_verified": null,
       "categories": [
         "open_weight",
@@ -20914,9 +20911,9 @@
         "source": null
       },
       "benchmarks": {},
-      "hf_downloads": 117649,
+      "hf_downloads": 117026,
       "hf_likes": 612,
-      "last_updated": "2026-12-16T14:03:16.402Z",
+      "last_updated": "2026-12-17T09:28:44.206Z",
       "last_verified": null,
       "categories": [
         "open_weight",
@@ -20972,9 +20969,9 @@
         "source": null
       },
       "benchmarks": {},
-      "hf_downloads": 1417636,
-      "hf_likes": 1094,
-      "last_updated": "2026-12-16T14:03:16.402Z",
+      "hf_downloads": 1411522,
+      "hf_likes": 1095,
+      "last_updated": "2026-12-17T09:28:44.206Z",
       "last_verified": null,
       "categories": [
         "open_weight",
@@ -21028,9 +21025,9 @@
         "source": null
       },
       "benchmarks": {},
-      "hf_downloads": 1417636,
-      "hf_likes": 1094,
-      "last_updated": "2026-12-16T14:03:16.402Z",
+      "hf_downloads": 1411522,
+      "hf_likes": 1095,
+      "last_updated": "2026-12-17T09:28:44.206Z",
       "last_verified": null,
       "categories": [
         "open_weight",
@@ -21086,9 +21083,9 @@
         "source": null
       },
       "benchmarks": {},
-      "hf_downloads": 710857,
+      "hf_downloads": 699294,
       "hf_likes": 1567,
-      "last_updated": "2026-12-16T14:03:16.402Z",
+      "last_updated": "2026-12-17T09:28:44.206Z",
       "last_verified": null,
       "categories": [
         "open_weight",
@@ -21109,7 +21106,7 @@
       "is_open_weight": true,
       "license": null,
       "context_window": 262144,
-      "max_output_tokens": 64000,
+      "max_output_tokens": 81920,
       "modality": [
         "text",
         "video",
@@ -21137,16 +21134,16 @@
         "top_p"
       ],
       "pricing": {
-        "input_per_million": 0.6,
-        "output_per_million": 3.6,
+        "input_per_million": 0.45,
+        "output_per_million": 3,
         "currency": "USD",
         "has_free_tier": false,
         "source": null
       },
       "benchmarks": {},
-      "hf_downloads": 117413,
+      "hf_downloads": 116631,
       "hf_likes": 1578,
-      "last_updated": "2026-12-16T14:03:16.402Z",
+      "last_updated": "2026-12-17T09:28:44.206Z",
       "last_verified": null,
       "categories": [
         "open_weight",
@@ -21203,9 +21200,9 @@
         "source": null
       },
       "benchmarks": {},
-      "hf_downloads": 4417132,
-      "hf_likes": 2506,
-      "last_updated": "2026-12-16T14:03:16.402Z",
+      "hf_downloads": 4289804,
+      "hf_likes": 2522,
+      "last_updated": "2026-12-17T09:28:44.206Z",
       "last_verified": null,
       "categories": [
         "open_weight",
@@ -21258,7 +21255,7 @@
       "benchmarks": {},
       "hf_downloads": null,
       "hf_likes": null,
-      "last_updated": "2026-12-16T14:03:16.402Z",
+      "last_updated": "2026-12-17T09:28:44.206Z",
       "last_verified": null,
       "categories": [
         "budget",
@@ -21313,7 +21310,7 @@
       "benchmarks": {},
       "hf_downloads": null,
       "hf_likes": null,
-      "last_updated": "2026-12-16T14:03:16.402Z",
+      "last_updated": "2026-12-17T09:28:44.206Z",
       "last_verified": null,
       "categories": [
         "budget",
@@ -21368,7 +21365,7 @@
       "benchmarks": {},
       "hf_downloads": null,
       "hf_likes": null,
-      "last_updated": "2026-12-16T14:03:16.402Z",
+      "last_updated": "2026-12-17T09:28:44.206Z",
       "last_verified": null,
       "categories": [
         "budget",
@@ -21424,9 +21421,9 @@
         "source": null
       },
       "benchmarks": {},
-      "hf_downloads": 1498706,
+      "hf_downloads": 1448568,
       "hf_likes": 2348,
-      "last_updated": "2026-12-16T14:03:16.402Z",
+      "last_updated": "2026-12-17T09:28:44.206Z",
       "last_verified": null,
       "categories": [
         "open_weight",
@@ -21480,9 +21477,9 @@
         "source": null
       },
       "benchmarks": {},
-      "hf_downloads": 1498706,
+      "hf_downloads": 1448568,
       "hf_likes": 2348,
-      "last_updated": "2026-12-16T14:03:16.402Z",
+      "last_updated": "2026-12-17T09:28:44.206Z",
       "last_verified": null,
       "categories": [
         "open_weight",
@@ -21539,9 +21536,9 @@
         "source": null
       },
       "benchmarks": {},
-      "hf_downloads": 3273377,
-      "hf_likes": 3247,
-      "last_updated": "2026-12-16T14:03:16.402Z",
+      "hf_downloads": 3303344,
+      "hf_likes": 3248,
+      "last_updated": "2026-12-17T09:28:44.206Z",
       "last_verified": null,
       "categories": [
         "open_weight",
@@ -21596,7 +21593,7 @@
       "benchmarks": {},
       "hf_downloads": null,
       "hf_likes": null,
-      "last_updated": "2026-12-16T14:03:16.402Z",
+      "last_updated": "2026-12-17T09:28:44.206Z",
       "last_verified": null,
       "categories": [
         "budget",
@@ -21651,7 +21648,7 @@
       "benchmarks": {},
       "hf_downloads": null,
       "hf_likes": null,
-      "last_updated": "2026-12-16T14:03:16.402Z",
+      "last_updated": "2026-12-17T09:28:44.206Z",
       "last_verified": null,
       "categories": [
         "budget",
@@ -21702,7 +21699,7 @@
       "benchmarks": {},
       "hf_downloads": null,
       "hf_likes": null,
-      "last_updated": "2026-12-16T14:03:16.402Z",
+      "last_updated": "2026-12-17T09:28:44.206Z",
       "last_verified": null,
       "categories": [
         "budget",
@@ -21755,7 +21752,7 @@
       "benchmarks": {},
       "hf_downloads": null,
       "hf_likes": null,
-      "last_updated": "2026-12-16T14:03:16.402Z",
+      "last_updated": "2026-12-17T09:28:44.206Z",
       "last_verified": null,
       "categories": [
         "long_context"
@@ -21806,7 +21803,7 @@
       "benchmarks": {},
       "hf_downloads": null,
       "hf_likes": null,
-      "last_updated": "2026-12-16T14:03:16.402Z",
+      "last_updated": "2026-12-17T09:28:44.206Z",
       "last_verified": null,
       "categories": [
         "budget",
@@ -21859,7 +21856,7 @@
       "benchmarks": {},
       "hf_downloads": null,
       "hf_likes": null,
-      "last_updated": "2026-12-16T14:03:16.402Z",
+      "last_updated": "2026-12-17T09:28:44.206Z",
       "last_verified": null,
       "categories": [
         "budget",
@@ -21911,9 +21908,9 @@
         "source": null
       },
       "benchmarks": {},
-      "hf_downloads": 27264,
+      "hf_downloads": 27365,
       "hf_likes": 1413,
-      "last_updated": "2026-12-16T14:03:16.402Z",
+      "last_updated": "2026-12-17T09:28:44.206Z",
       "last_verified": null,
       "categories": [
         "open_weight",
@@ -21971,9 +21968,9 @@
         "source": null
       },
       "benchmarks": {},
-      "hf_downloads": 3544406,
-      "hf_likes": 21529,
-      "last_updated": "2026-12-16T14:03:16.402Z",
+      "hf_downloads": 3226837,
+      "hf_likes": 21597,
+      "last_updated": "2026-12-17T09:28:44.206Z",
       "last_verified": null,
       "categories": [
         "open_weight",
@@ -22030,9 +22027,9 @@
         "source": null
       },
       "benchmarks": {},
-      "hf_downloads": 3544406,
-      "hf_likes": 21529,
-      "last_updated": "2026-12-16T14:03:16.402Z",
+      "hf_downloads": 3226837,
+      "hf_likes": 21597,
+      "last_updated": "2026-12-17T09:28:44.206Z",
       "last_verified": null,
       "categories": [
         "open_weight",
@@ -22088,9 +22085,9 @@
         "source": null
       },
       "benchmarks": {},
-      "hf_downloads": 3544406,
-      "hf_likes": 21529,
-      "last_updated": "2026-12-16T14:03:16.402Z",
+      "hf_downloads": 3226837,
+      "hf_likes": 21597,
+      "last_updated": "2026-12-17T09:28:44.206Z",
       "last_verified": null,
       "categories": [
         "open_weight",
@@ -22122,10 +22119,8 @@
         "include_reasoning",
         "logprobs",
         "max_tokens",
-        "min_p",
         "presence_penalty",
         "reasoning",
-        "repetition_penalty",
         "response_format",
         "seed",
         "stop",
@@ -22147,66 +22142,11 @@
       "benchmarks": {},
       "hf_downloads": null,
       "hf_likes": null,
-      "last_updated": "2026-12-16T14:03:16.402Z",
+      "last_updated": "2026-12-17T09:28:44.206Z",
       "last_verified": null,
       "categories": [
         "budget",
         "long_context",
-        "vision",
-        "multimodal"
-      ]
-    },
-    {
-      "slug": "qwen3-8-flash-next",
-      "name": "Qwen: Qwen3.8 Flash Next",
-      "provider": "Qwen",
-      "description": "Qwen3.8-Flash-Next is the open-weight multimodal reasoning model from Alibaba's Qwen team that the hosted Qwen3.8 Flash is built on. It accepts text, image, and video input and has a native...",
-      "website": null,
-      "api_docs": null,
-      "openrouter_id": "qwen/qwen3.8-flash-next",
-      "release_date": "2026-12-15",
-      "is_open_weight": true,
-      "license": null,
-      "context_window": 262144,
-      "max_output_tokens": 32768,
-      "modality": [
-        "text",
-        "video",
-        "vision"
-      ],
-      "supported_features": [
-        "frequency_penalty",
-        "include_reasoning",
-        "max_tokens",
-        "min_p",
-        "presence_penalty",
-        "reasoning",
-        "repetition_penalty",
-        "response_format",
-        "seed",
-        "stop",
-        "structured_outputs",
-        "temperature",
-        "tool_choice",
-        "tools",
-        "top_k",
-        "top_p"
-      ],
-      "pricing": {
-        "input_per_million": 0.15,
-        "output_per_million": 0.5,
-        "currency": "USD",
-        "has_free_tier": false,
-        "source": null
-      },
-      "benchmarks": {},
-      "hf_downloads": 382784,
-      "hf_likes": 7443,
-      "last_updated": "2026-12-16T14:03:16.402Z",
-      "last_verified": null,
-      "categories": [
-        "open_weight",
-        "budget",
         "vision",
         "multimodal"
       ]
@@ -22258,7 +22198,7 @@
       "benchmarks": {},
       "hf_downloads": null,
       "hf_likes": null,
-      "last_updated": "2026-12-16T14:03:16.402Z",
+      "last_updated": "2026-12-17T09:28:44.206Z",
       "last_verified": null,
       "categories": [
         "long_context",
@@ -22313,7 +22253,7 @@
       "benchmarks": {},
       "hf_downloads": null,
       "hf_likes": null,
-      "last_updated": "2026-12-16T14:03:16.402Z",
+      "last_updated": "2026-12-17T09:28:44.206Z",
       "last_verified": null,
       "categories": [
         "vision",
@@ -22367,7 +22307,7 @@
       "benchmarks": {},
       "hf_downloads": null,
       "hf_likes": null,
-      "last_updated": "2026-12-16T14:03:16.402Z",
+      "last_updated": "2026-12-17T09:28:44.206Z",
       "last_verified": null,
       "categories": [
         "long_context",
@@ -22422,7 +22362,7 @@
       "benchmarks": {},
       "hf_downloads": null,
       "hf_likes": null,
-      "last_updated": "2026-12-16T14:03:16.402Z",
+      "last_updated": "2026-12-17T09:28:44.206Z",
       "last_verified": null,
       "categories": [
         "budget",
@@ -22472,9 +22412,9 @@
         "source": null
       },
       "benchmarks": {},
-      "hf_downloads": 51179,
-      "hf_likes": 1391,
-      "last_updated": "2026-12-16T14:03:16.402Z",
+      "hf_downloads": 50253,
+      "hf_likes": 1392,
+      "last_updated": "2026-12-17T09:28:44.206Z",
       "last_verified": null,
       "categories": [
         "open_weight",
@@ -22517,9 +22457,9 @@
         "source": null
       },
       "benchmarks": {},
-      "hf_downloads": 1675487,
+      "hf_downloads": 1639046,
       "hf_likes": 1375,
-      "last_updated": "2026-12-16T14:03:16.402Z",
+      "last_updated": "2026-12-17T09:28:44.206Z",
       "last_verified": null,
       "categories": [
         "open_weight",
@@ -22586,7 +22526,7 @@
       },
       "hf_downloads": null,
       "hf_likes": null,
-      "last_updated": "2026-12-16T14:03:16.402Z",
+      "last_updated": "2026-12-17T09:28:44.206Z",
       "last_verified": "2026-05-17",
       "categories": [
         "open_weight",
@@ -22635,7 +22575,7 @@
       "benchmarks": {},
       "hf_downloads": null,
       "hf_likes": null,
-      "last_updated": "2026-12-16T14:03:16.402Z",
+      "last_updated": "2026-12-17T09:28:44.206Z",
       "last_verified": null,
       "categories": [
         "budget",
@@ -22684,9 +22624,9 @@
         "source": null
       },
       "benchmarks": {},
-      "hf_downloads": 378154,
-      "hf_likes": 1769,
-      "last_updated": "2026-12-16T14:03:16.402Z",
+      "hf_downloads": 377312,
+      "hf_likes": 1771,
+      "last_updated": "2026-12-17T09:28:44.206Z",
       "last_verified": null,
       "categories": [
         "open_weight",
@@ -22705,7 +22645,7 @@
       "is_open_weight": true,
       "license": null,
       "context_window": 262144,
-      "max_output_tokens": 16384,
+      "max_output_tokens": 235929,
       "modality": [
         "text"
       ],
@@ -22729,16 +22669,16 @@
         "top_p"
       ],
       "pricing": {
-        "input_per_million": 0.09,
+        "input_per_million": 0.1,
         "output_per_million": 1.1,
         "currency": "USD",
         "has_free_tier": false,
         "source": null
       },
       "benchmarks": {},
-      "hf_downloads": 122201,
+      "hf_downloads": 122717,
       "hf_likes": 1025,
-      "last_updated": "2026-12-16T14:03:16.402Z",
+      "last_updated": "2026-12-17T09:28:44.206Z",
       "last_verified": null,
       "categories": [
         "open_weight",
@@ -22757,7 +22697,7 @@
       "is_open_weight": true,
       "license": null,
       "context_window": 262144,
-      "max_output_tokens": 16384,
+      "max_output_tokens": 32768,
       "modality": [
         "text",
         "vision"
@@ -22782,16 +22722,16 @@
         "top_p"
       ],
       "pricing": {
-        "input_per_million": 0.2,
-        "output_per_million": 0.88,
+        "input_per_million": 0.21,
+        "output_per_million": 1.9,
         "currency": "USD",
         "has_free_tier": false,
         "source": null
       },
       "benchmarks": {},
-      "hf_downloads": 177343,
+      "hf_downloads": 167818,
       "hf_likes": 426,
-      "last_updated": "2026-12-16T14:03:16.402Z",
+      "last_updated": "2026-12-17T09:28:44.206Z",
       "last_verified": null,
       "categories": [
         "open_weight",
@@ -22841,9 +22781,9 @@
         "source": null
       },
       "benchmarks": {},
-      "hf_downloads": 240097,
+      "hf_downloads": 235587,
       "hf_likes": 627,
-      "last_updated": "2026-12-16T14:03:16.402Z",
+      "last_updated": "2026-12-17T09:28:44.206Z",
       "last_verified": null,
       "categories": [
         "open_weight",
@@ -22894,9 +22834,9 @@
         "source": null
       },
       "benchmarks": {},
-      "hf_downloads": 3075225,
-      "hf_likes": 1245,
-      "last_updated": "2026-12-16T14:03:16.402Z",
+      "hf_downloads": 3077352,
+      "hf_likes": 1248,
+      "last_updated": "2026-12-17T09:28:44.206Z",
       "last_verified": null,
       "categories": [
         "open_weight",
@@ -22946,16 +22886,16 @@
         "top_p"
       ],
       "pricing": {
-        "input_per_million": 0.024,
-        "output_per_million": 0.144,
+        "input_per_million": 0.02,
+        "output_per_million": 0.15,
         "currency": "USD",
         "has_free_tier": false,
         "source": null
       },
       "benchmarks": {},
-      "hf_downloads": 331870,
-      "hf_likes": 9906,
-      "last_updated": "2026-12-16T14:03:16.402Z",
+      "hf_downloads": 355962,
+      "hf_likes": 10252,
+      "last_updated": "2026-12-17T09:28:44.206Z",
       "last_verified": null,
       "categories": [
         "open_weight",
@@ -23011,9 +22951,9 @@
         "source": null
       },
       "benchmarks": {},
-      "hf_downloads": 331870,
-      "hf_likes": 9906,
-      "last_updated": "2026-12-16T14:03:16.402Z",
+      "hf_downloads": 355962,
+      "hf_likes": 10252,
+      "last_updated": "2026-12-17T09:28:44.206Z",
       "last_verified": null,
       "categories": [
         "open_weight",
@@ -23070,7 +23010,7 @@
       "benchmarks": {},
       "hf_downloads": null,
       "hf_likes": null,
-      "last_updated": "2026-12-16T14:03:16.402Z",
+      "last_updated": "2026-12-17T09:28:44.206Z",
       "last_verified": null,
       "categories": [
         "long_context",
@@ -23121,7 +23061,7 @@
       "benchmarks": {},
       "hf_downloads": null,
       "hf_likes": null,
-      "last_updated": "2026-12-16T14:03:16.402Z",
+      "last_updated": "2026-12-17T09:28:44.206Z",
       "last_verified": null,
       "categories": [
         "budget",
@@ -23170,7 +23110,7 @@
       "benchmarks": {},
       "hf_downloads": null,
       "hf_likes": null,
-      "last_updated": "2026-12-16T14:03:16.402Z",
+      "last_updated": "2026-12-17T09:28:44.206Z",
       "last_verified": null,
       "categories": [
         "budget"
@@ -23207,7 +23147,7 @@
       "benchmarks": {},
       "hf_downloads": null,
       "hf_likes": null,
-      "last_updated": "2026-12-16T14:03:16.402Z",
+      "last_updated": "2026-12-17T09:28:44.206Z",
       "last_verified": null,
       "categories": [
         "budget"
@@ -23249,7 +23189,7 @@
       "benchmarks": {},
       "hf_downloads": null,
       "hf_likes": null,
-      "last_updated": "2026-12-16T14:03:16.402Z",
+      "last_updated": "2026-12-17T09:28:44.206Z",
       "last_verified": null,
       "categories": [
         "budget"
@@ -23299,7 +23239,7 @@
       "benchmarks": {},
       "hf_downloads": null,
       "hf_likes": null,
-      "last_updated": "2026-12-16T14:03:16.402Z",
+      "last_updated": "2026-12-17T09:28:44.206Z",
       "last_verified": null,
       "categories": [
         "budget"
@@ -23342,7 +23282,7 @@
       "benchmarks": {},
       "hf_downloads": null,
       "hf_likes": null,
-      "last_updated": "2026-12-16T14:03:16.402Z",
+      "last_updated": "2026-12-17T09:28:44.206Z",
       "last_verified": null,
       "categories": [
         "vision"
@@ -23389,7 +23329,7 @@
       "benchmarks": {},
       "hf_downloads": null,
       "hf_likes": null,
-      "last_updated": "2026-12-16T14:03:16.402Z",
+      "last_updated": "2026-12-17T09:28:44.206Z",
       "last_verified": null,
       "categories": [
         "budget"
@@ -23436,7 +23376,7 @@
       "benchmarks": {},
       "hf_downloads": null,
       "hf_likes": null,
-      "last_updated": "2026-12-16T14:03:16.402Z",
+      "last_updated": "2026-12-17T09:28:44.206Z",
       "last_verified": null,
       "categories": [
         "budget"
@@ -23484,7 +23424,7 @@
       "benchmarks": {},
       "hf_downloads": null,
       "hf_likes": null,
-      "last_updated": "2026-12-16T14:03:16.402Z",
+      "last_updated": "2026-12-17T09:28:44.206Z",
       "last_verified": null,
       "categories": [
         "budget",
@@ -23534,7 +23474,7 @@
       "benchmarks": {},
       "hf_downloads": null,
       "hf_likes": null,
-      "last_updated": "2026-12-16T14:03:16.402Z",
+      "last_updated": "2026-12-17T09:28:44.206Z",
       "last_verified": null,
       "categories": [
         "budget",
@@ -23583,7 +23523,7 @@
       "benchmarks": {},
       "hf_downloads": null,
       "hf_likes": null,
-      "last_updated": "2026-12-16T14:03:16.402Z",
+      "last_updated": "2026-12-17T09:28:44.206Z",
       "last_verified": null,
       "categories": [
         "budget",
@@ -23633,7 +23573,7 @@
       "benchmarks": {},
       "hf_downloads": null,
       "hf_likes": null,
-      "last_updated": "2026-12-16T14:03:16.402Z",
+      "last_updated": "2026-12-17T09:28:44.206Z",
       "last_verified": null,
       "categories": [
         "budget"
@@ -23680,7 +23620,7 @@
       "benchmarks": {},
       "hf_downloads": null,
       "hf_likes": null,
-      "last_updated": "2026-12-16T14:03:16.402Z",
+      "last_updated": "2026-12-17T09:28:44.206Z",
       "last_verified": null,
       "categories": [
         "budget",
@@ -23728,7 +23668,7 @@
       "benchmarks": {},
       "hf_downloads": null,
       "hf_likes": null,
-      "last_updated": "2026-12-16T14:03:16.402Z",
+      "last_updated": "2026-12-17T09:28:44.206Z",
       "last_verified": null,
       "categories": [
         "budget",
@@ -23780,7 +23720,7 @@
       "benchmarks": {},
       "hf_downloads": null,
       "hf_likes": null,
-      "last_updated": "2026-12-16T14:03:16.402Z",
+      "last_updated": "2026-12-17T09:28:44.206Z",
       "last_verified": null,
       "categories": [
         "budget",
@@ -23823,7 +23763,7 @@
       "benchmarks": {},
       "hf_downloads": null,
       "hf_likes": null,
-      "last_updated": "2026-12-16T14:03:16.402Z",
+      "last_updated": "2026-12-17T09:28:44.206Z",
       "last_verified": null,
       "categories": [
         "budget",
@@ -23867,7 +23807,7 @@
       "benchmarks": {},
       "hf_downloads": null,
       "hf_likes": null,
-      "last_updated": "2026-12-16T14:03:16.402Z",
+      "last_updated": "2026-12-17T09:28:44.206Z",
       "last_verified": null,
       "categories": []
     },
@@ -23907,7 +23847,7 @@
       "benchmarks": {},
       "hf_downloads": null,
       "hf_likes": null,
-      "last_updated": "2026-12-16T14:03:16.402Z",
+      "last_updated": "2026-12-17T09:28:44.206Z",
       "last_verified": null,
       "categories": [
         "vision"
@@ -23952,7 +23892,7 @@
       "benchmarks": {},
       "hf_downloads": null,
       "hf_likes": null,
-      "last_updated": "2026-12-16T14:03:16.402Z",
+      "last_updated": "2026-12-17T09:28:44.206Z",
       "last_verified": null,
       "categories": [
         "vision"
@@ -23996,7 +23936,7 @@
       "benchmarks": {},
       "hf_downloads": null,
       "hf_likes": null,
-      "last_updated": "2026-12-16T14:03:16.402Z",
+      "last_updated": "2026-12-17T09:28:44.206Z",
       "last_verified": null,
       "categories": [
         "vision"
@@ -24046,7 +23986,7 @@
       "benchmarks": {},
       "hf_downloads": null,
       "hf_likes": null,
-      "last_updated": "2026-12-16T14:03:16.402Z",
+      "last_updated": "2026-12-17T09:28:44.206Z",
       "last_verified": null,
       "categories": [
         "budget",
@@ -24103,7 +24043,7 @@
       "benchmarks": {},
       "hf_downloads": null,
       "hf_likes": null,
-      "last_updated": "2026-12-16T14:03:16.402Z",
+      "last_updated": "2026-12-17T09:28:44.206Z",
       "last_verified": null,
       "categories": [
         "budget",
@@ -24143,7 +24083,7 @@
       "benchmarks": {},
       "hf_downloads": null,
       "hf_likes": null,
-      "last_updated": "2026-12-16T14:03:16.402Z",
+      "last_updated": "2026-12-17T09:28:44.206Z",
       "last_verified": null,
       "categories": [
         "free",
@@ -24179,7 +24119,7 @@
       "benchmarks": {},
       "hf_downloads": null,
       "hf_likes": null,
-      "last_updated": "2026-12-16T14:03:16.402Z",
+      "last_updated": "2026-12-17T09:28:44.206Z",
       "last_verified": null,
       "categories": [
         "budget",
@@ -24233,7 +24173,7 @@
       "benchmarks": {},
       "hf_downloads": null,
       "hf_likes": null,
-      "last_updated": "2026-12-16T14:03:16.402Z",
+      "last_updated": "2026-12-17T09:28:44.206Z",
       "last_verified": null,
       "categories": [
         "budget",
@@ -24286,7 +24226,7 @@
       "benchmarks": {},
       "hf_downloads": null,
       "hf_likes": null,
-      "last_updated": "2026-12-16T14:03:16.402Z",
+      "last_updated": "2026-12-17T09:28:44.206Z",
       "last_verified": null,
       "categories": [
         "budget",
@@ -24323,7 +24263,7 @@
       "benchmarks": {},
       "hf_downloads": null,
       "hf_likes": null,
-      "last_updated": "2026-12-16T14:03:16.402Z",
+      "last_updated": "2026-12-17T09:28:44.206Z",
       "last_verified": null,
       "categories": [
         "free",
@@ -24360,7 +24300,7 @@
       "benchmarks": {},
       "hf_downloads": null,
       "hf_likes": null,
-      "last_updated": "2026-12-16T14:03:16.402Z",
+      "last_updated": "2026-12-17T09:28:44.206Z",
       "last_verified": null,
       "categories": [
         "free",
@@ -24410,7 +24350,7 @@
       "benchmarks": {},
       "hf_downloads": null,
       "hf_likes": null,
-      "last_updated": "2026-12-16T14:03:16.402Z",
+      "last_updated": "2026-12-17T09:28:44.206Z",
       "last_verified": null,
       "categories": [
         "budget",
@@ -24458,7 +24398,7 @@
       "benchmarks": {},
       "hf_downloads": null,
       "hf_likes": null,
-      "last_updated": "2026-12-16T14:03:16.402Z",
+      "last_updated": "2026-12-17T09:28:44.206Z",
       "last_verified": null,
       "categories": [
         "budget",
@@ -24504,9 +24444,9 @@
         "source": null
       },
       "benchmarks": {},
-      "hf_downloads": 7455,
-      "hf_likes": 552,
-      "last_updated": "2026-12-16T14:03:16.402Z",
+      "hf_downloads": 7352,
+      "hf_likes": 553,
+      "last_updated": "2026-12-17T09:28:44.206Z",
       "last_verified": null,
       "categories": [
         "open_weight",
